@@ -1,0 +1,1372 @@
+1
+00:00:32,020 --> 00:00:36,020
+you're still on mute. On the other hand the camera is working today.
+
+2
+00:00:36,740 --> 00:00:42,259
+My camera is working. Yes, you know these are the small successes in life we also have to
+
+3
+00:00:43,060 --> 00:00:51,780
+appreciate. Exactly, you know one of my friends, he's very close, I mean very close friend of mine,
+
+4
+00:00:52,500 --> 00:00:59,619
+you got operated last week and it was sort of an important shoulder operation.
+
+5
+00:01:01,259 --> 00:01:11,260
+Anyway, so now he's able to wear his t-shirt or shirt alone by himself and I mean he was,
+
+6
+00:01:11,260 --> 00:01:17,260
+he just called me very early in the morning and said you know what I can wear my t-shirt alone
+
+7
+00:01:17,260 --> 00:01:24,459
+by myself after a week and he was so happy and he said this is this is the gift of life.
+
+8
+00:01:24,459 --> 00:01:35,310
+I can now start sort of re-operating myself. It's very true. It is very important. I remember
+
+9
+00:01:35,310 --> 00:01:40,590
+I one time had a very bad or stupidly broken finger and I couldn't do anything with my hand
+
+10
+00:01:40,590 --> 00:01:44,510
+because you always need your finger and I couldn't do dishes, I couldn't do anything and I realized
+
+11
+00:01:44,510 --> 00:01:50,349
+how much you need the small things. Small things are quite important in life and you have to appreciate
+
+12
+00:01:50,349 --> 00:01:58,030
+them. I agree. You haven't met Alex on our side I think maybe we can do a very quick introduction
+
+13
+00:01:58,030 --> 00:02:07,170
+for everyone's sake and yeah if you want to go ahead Alex. So nice to meet you I'm Alex. I'm
+
+14
+00:02:07,170 --> 00:02:13,490
+in the same as Christian in the parametric NAPCA team responsible for all times of claims,
+
+15
+00:02:13,569 --> 00:02:21,650
+calculations, structuring, pricing of parametric products and not as much as an expert in earthquake
+
+16
+00:02:21,650 --> 00:02:30,340
+as Marco. Very nice. Alex is very humble and what he does in reality is to translate
+
+17
+00:02:30,340 --> 00:02:36,340
+parametric structures and parametric insurance into all kinds of modeling and make sure that
+
+18
+00:02:36,340 --> 00:02:41,219
+we are able to actually do that mechanically and from an IT perspective so he has a very good
+
+19
+00:02:41,219 --> 00:02:46,900
+view on a global scale on everything and he's also helping us a lot with the streamlining
+
+20
+00:02:46,900 --> 00:02:52,740
+of structures and structuring so we have a global approach. Okay very nice to meet you Alex.
+
+21
+00:02:57,419 --> 00:03:04,699
+I am actually Sinan, my name is Sinan, I'm the head cat modeler in T-Rubb and Nurullah.
+
+22
+00:03:06,110 --> 00:03:11,789
+It's Nurullah, I am also working in Catarse of modeling department in T-Rubb.
+
+23
+00:03:12,509 --> 00:03:19,840
+I'm responsible for the risk side of our project. Nice to meet you.
+
+24
+00:03:22,449 --> 00:03:29,569
+Good to meet you. I've maybe just as a 20 second recap, we wanted to reconvene today
+
+25
+00:03:29,569 --> 00:03:33,569
+following the conversation that we had last week. Thank you again for the conversation last week
+
+26
+00:03:33,569 --> 00:03:37,729
+and the presentation you provided in addition to that as a follow-up. I think we went through
+
+27
+00:03:37,729 --> 00:03:45,330
+in details and tried to understand maybe discrepancies that we may see and also to fully
+
+28
+00:03:45,330 --> 00:03:50,530
+understand your view on the underlying risk. I think it is quite important and all this comes from
+
+29
+00:03:50,530 --> 00:03:57,169
+the underlying idea that parametric insurance structure could work or re-insurance structure
+
+30
+00:03:57,169 --> 00:04:02,689
+could work for TCIP in order to capture events. I think there was an underlying concern that
+
+31
+00:04:02,689 --> 00:04:09,250
+some events may not be caught. In other words, there is an event which leads to large losses
+
+32
+00:04:09,250 --> 00:04:15,729
+on the ground and the PGA structure simply doesn't attach and doesn't pay out. I think this was the
+
+33
+00:04:15,729 --> 00:04:22,050
+underlying concern and we looked further into especially your Istanbul scenario where we
+
+34
+00:04:22,050 --> 00:04:27,250
+looked at scenario 1, 2, 3 and 4 and tried to understand also from our perspective what does
+
+35
+00:04:27,250 --> 00:04:33,410
+that actually mean, how do we see that and would that or be aligned on that view so to gain a
+
+36
+00:04:33,410 --> 00:04:40,610
+common understanding and then as a second step to see if we can integrate that sort of
+
+37
+00:04:40,610 --> 00:04:46,129
+technical thinking into an insurance structure and whether we can support that from an on the
+
+38
+00:04:46,129 --> 00:04:50,610
+writing and risk perspective. Maybe to give you the conclusion up front and then I will
+
+39
+00:04:50,689 --> 00:04:58,449
+allow Marco and Alex who looked into details of the modeling. I think from our perspective
+
+40
+00:04:58,449 --> 00:05:05,649
+there is no I would say commercial concern around adding a polygon around Istanbul
+
+41
+00:05:05,649 --> 00:05:10,529
+to make sure that there is any potential loss or event that we don't capture.
+
+42
+00:05:11,439 --> 00:05:20,800
+With other words, we would see a PGA plus PGA structure as is attaching a 25G or 35G.
+
+43
+00:05:20,800 --> 00:05:25,600
+I think that's that's maybe a question also in terms of pricing where to find the balance
+
+44
+00:05:25,600 --> 00:05:31,199
+but then adding a polygon around Istanbul and I believe Istanbul is the main concern
+
+45
+00:05:31,759 --> 00:05:35,519
+also in terms of exposure there of course you showed us some historic events where there
+
+46
+00:05:35,519 --> 00:05:40,399
+could also be similar concerns but Istanbul is probably the main concern so I think from
+
+47
+00:05:40,480 --> 00:05:47,519
+a commercial perspective there's no concern around adding a polygon around Istanbul with other words
+
+48
+00:05:47,519 --> 00:05:55,120
+Munich we would support a PGA plus polygon with other words this would mean that we would always
+
+49
+00:05:55,120 --> 00:06:02,800
+look at the maximum of the two. The two would basically accumulate towards the same aggregate
+
+50
+00:06:02,800 --> 00:06:08,959
+limit so this is the way we would look at it and say whichever has the highest payout
+
+51
+00:06:09,920 --> 00:06:17,250
+equals the actual payout on the insurance claim or the parametric insurance claim so that is that
+
+52
+00:06:17,250 --> 00:06:22,689
+is maybe to give you the conclusion first and I think maybe we can go into the conversation from
+
+53
+00:06:22,689 --> 00:06:29,490
+there especially Marco and Alex were discussing to what depth you use as a modeling when you
+
+54
+00:06:29,490 --> 00:06:33,410
+take the when you only look at the magnitude and those would be things that would be very
+
+55
+00:06:33,410 --> 00:06:38,209
+interesting to us to understand how you exactly arrived at the output of your scenario one two
+
+56
+00:06:38,209 --> 00:06:57,699
+three and four look thank you very much where's the words I mean we are eager to listen to you Marco
+
+57
+00:06:57,699 --> 00:07:03,779
+okay so uh honestly I don't have too much to hunter to what Christian said in the sense that uh we
+
+58
+00:07:03,779 --> 00:07:09,379
+can quote everything this is not such a big deal for me because at the end the methodology that
+
+59
+00:07:09,379 --> 00:07:16,740
+we got as you can easily guess we can basically have the box only the box we can have the index
+
+60
+00:07:16,740 --> 00:07:23,139
+only the index we can make a mixture between the two so in that respect we are pretty much flexible
+
+61
+00:07:24,420 --> 00:07:29,860
+from the modeling that we are doing and this is something I don't think that I'm gonna spoil
+
+62
+00:07:29,860 --> 00:07:34,579
+anything so the point is just that all the times that we are making this kind of
+
+63
+00:07:35,699 --> 00:07:43,300
+BGA PSA or whatever kind of promotion components we are using calculation obviously we take into
+
+64
+00:07:43,300 --> 00:07:50,500
+account what is the third party agency that we are going to use and uh if I have to tell you the
+
+65
+00:07:50,500 --> 00:07:56,180
+truth in reality this was the largest amount of the job that myself and Alex we were doing for
+
+66
+00:07:56,180 --> 00:08:05,939
+quite a while try to find out the proper fitting with what is the agency saying with uh even uh
+
+67
+00:08:05,939 --> 00:08:11,860
+bigger question mark not only what's said in the past but what is gonna hopefully say in the
+
+68
+00:08:11,860 --> 00:08:18,259
+future because I think that the real challenge is not really only to say okay in the past we saw that
+
+69
+00:08:18,259 --> 00:08:26,740
+according to the USGS in that specific country USGS produce this kind of shape map but we all know that
+
+70
+00:08:27,620 --> 00:08:33,779
+because of the did you feel it because of the seismic station this picture is gonna change
+
+71
+00:08:33,779 --> 00:08:40,340
+in time and so we have always to be a little bit like a step ahead and thinking even if in the
+
+72
+00:08:40,340 --> 00:08:47,700
+past it was something like that we cannot only rely on what has occurred in the sense of what
+
+73
+00:08:48,659 --> 00:08:52,899
+let's say let's use USGS but honestly in that respect we are totally agnostic
+
+74
+00:08:52,899 --> 00:08:58,340
+in the sense that whenever there is a reliable third party agency we can take that into account
+
+75
+00:08:58,340 --> 00:09:04,500
+but what USGS say in the past is not always what is going to be in the future in some country it
+
+76
+00:09:04,500 --> 00:09:10,419
+is because the situation was not changed that much let's imagine a country like Ecuador
+
+77
+00:09:11,460 --> 00:09:17,620
+the seismic stations that they got are not that many compared to what has been installed in recent
+
+78
+00:09:17,620 --> 00:09:23,779
+times there are other countries like for example Colombia where now there is a better seismic
+
+79
+00:09:23,779 --> 00:09:29,940
+network and definitely more did you feel it actually I said Colombia because there was this
+
+80
+00:09:29,940 --> 00:09:39,139
+event this summer around August as far as I remember and there was actually a very big discrepancy
+
+81
+00:09:39,139 --> 00:09:47,059
+between what USGS said and what the servicio geologico colombiano was saying so the two
+
+82
+00:09:47,059 --> 00:09:54,820
+institutions deliver two very different picture of what was for example the pga reason why
+
+83
+00:09:54,820 --> 00:10:01,620
+they both use the same seismic station but USGS included did you feel it so the long story short is
+
+84
+00:10:02,179 --> 00:10:09,059
+yes we are capable to make out a quotation yes we see that anyway the box is gonna change
+
+85
+00:10:10,100 --> 00:10:17,139
+the picture because there are certain kind of events that only based on the ground motion index
+
+86
+00:10:18,100 --> 00:10:24,340
+could trigger a certain payment but other situation in which the promotion index we
+
+87
+00:10:24,340 --> 00:10:30,659
+are going to use is not having basically the full payment or a partial payment but the other yes
+
+88
+00:10:30,659 --> 00:10:40,340
+so a long story short for us is just very important to have a clear picture as good as possible
+
+89
+00:10:40,340 --> 00:10:47,549
+about what we imagine is going to happen and I can frankly tell you that I still believe that
+
+90
+00:10:47,549 --> 00:10:54,740
+only the ground motion median prediction is not so fair as it should because I got the feeling that
+
+91
+00:10:54,740 --> 00:11:03,470
+anyway there will be a certain amount of uncertainty that obviously uncertainty doesn't mean per se
+
+92
+00:11:03,470 --> 00:11:09,259
+that they are all biased towards the worst they can be biased word better or to board the worst
+
+93
+00:11:10,379 --> 00:11:16,460
+still we think that these should be taken into account and this is exactly what myself and Alex
+
+94
+00:11:16,460 --> 00:11:23,580
+was doing is trying to find uh I don't want to say that now you have always to use the three sigma
+
+95
+00:11:23,580 --> 00:11:30,220
+you have always to do everything like that but try to mimic and I use really the word mimic because
+
+96
+00:11:30,220 --> 00:11:36,379
+I cannot reproduce exactly USGS due to the fact that I don't know what really they are gonna
+
+97
+00:11:36,379 --> 00:11:42,059
+deliver in the future but the ingredients that we were putting were on the one end the seismic
+
+98
+00:11:42,059 --> 00:11:50,299
+station and including a certain amount of uncertainty uh limited frankly speaking because we also that
+
+99
+00:11:50,299 --> 00:11:56,539
+we cannot take into account the full uncertainty that you would use in a standard seismic hazard analysis
+
+100
+00:11:57,419 --> 00:12:12,190
+on the other hand sorry just a second that I have to relieve no problem uh on the other
+
+101
+00:12:12,190 --> 00:12:19,179
+hand we were trying also to have an idea about what can be the effect of did you feel it and in
+
+102
+00:12:19,179 --> 00:12:27,179
+that respect together with Alex we tried to have let's say a density of population that is
+
+103
+00:12:27,179 --> 00:12:32,860
+taking into account where there is the largest probability of having a did you feel modification
+
+104
+00:12:34,059 --> 00:12:41,019
+inside the shake map so this is the long story short but I don't know if I have to
+
+105
+00:12:41,019 --> 00:12:47,580
+add anything or that's it but in a nutshell we are trying to do our best in order to
+
+106
+00:12:47,580 --> 00:12:55,059
+follow really from what we consider a physical point of view what is going to happen and I totally
+
+107
+00:12:55,059 --> 00:13:01,460
+agree with you that if you only have a ground motion medium prediction then the picture might
+
+108
+00:13:01,460 --> 00:13:07,460
+change quite significantly from what would be something that aims to take into account
+
+109
+00:13:07,460 --> 00:13:17,299
+also these components and the big secret is how you carefully tune let's say this uncertainty
+
+110
+00:13:17,299 --> 00:13:26,769
+within the shake map we we believe more or less out of the experience that we were doing in the past
+
+111
+00:13:27,330 --> 00:13:34,769
+at least five six years and that we have a good balance but still it's a moving target and I
+
+112
+00:13:34,769 --> 00:13:43,970
+can tell you that in different countries of the world like United States or Indonesia or Japan
+
+113
+00:13:43,970 --> 00:13:52,450
+you have really completely different settings somehow because we already saw what is the effect
+
+114
+00:13:52,450 --> 00:14:03,549
+for example in Indonesia of a few stations including the did you feel it or not including them and
+
+115
+00:14:03,549 --> 00:14:11,870
+again all the times we got this kind of evidence we need to be careful about this kind of calibration
+
+116
+00:14:11,870 --> 00:14:18,179
+for the different countries and frankly speaking even within a country we try to be
+
+117
+00:14:19,700 --> 00:14:26,289
+how can I say as granular as possible because it's very clear to us that if you are in Istanbul
+
+118
+00:14:26,289 --> 00:14:35,090
+you have a certain picture if you are in the middle of nowhere in some area of Turkey obviously the
+
+119
+00:14:35,090 --> 00:14:42,769
+chance that you get a did you feel is is completely different that's that's it I hope I was clear
+
+120
+00:14:44,929 --> 00:14:51,759
+if there is any question just please let me know Marco did you thank you very much first
+
+121
+00:14:51,759 --> 00:14:59,940
+thing are you going to now share your findings with those calibration calibrations I'm not so
+
+122
+00:14:59,940 --> 00:15:10,450
+sure how much is possible just to share honestly I have really to consult a little bit together
+
+123
+00:15:10,450 --> 00:15:17,330
+with the others so typically we are doing the kind of calculation but I don't know what is from a
+
+124
+00:15:17,330 --> 00:15:23,250
+commercial point of view from a technical point of view feasible and so on so I'm not so sure how
+
+125
+00:15:24,210 --> 00:15:30,450
+we can really share honestly and to be fair Sinan we we did prepare a little bit in the background so
+
+126
+00:15:31,169 --> 00:15:35,730
+Alex and Marco shared also with media findings and what they had discussed but we didn't
+
+127
+00:15:36,289 --> 00:15:42,210
+prepare to share with you all that being said on this call we are sharing very openly with you
+
+128
+00:15:42,210 --> 00:15:47,009
+what we think and so but I maybe there is a question mark as to what I'm sure you have
+
+129
+00:15:47,009 --> 00:15:52,289
+the same what we can actually share I think firstly I totally agree with Marco that
+
+130
+00:15:52,289 --> 00:16:00,210
+the pure median ground motion estimations or predictions will not really mimic the
+
+131
+00:16:02,129 --> 00:16:09,889
+USJS shake maps that are likely to be built in the future for the future event I mean this is
+
+132
+00:16:09,889 --> 00:16:16,610
+for certain and I'm quite a bit aware of the fact that USJS not only uses its ground
+
+133
+00:16:16,610 --> 00:16:24,289
+motion model but also it they use the did you feel it statistics as well as the
+
+134
+00:16:25,730 --> 00:16:31,649
+recorded ground motions from the strong motion stations or whatever I mean these are the facts
+
+135
+00:16:32,370 --> 00:16:43,490
+and now in our analysis actually we are very much aware of that we are sort of on the lower side
+
+136
+00:16:44,700 --> 00:16:56,029
+of USJS shake map estimations but the question here is that what should be the I would say Marco
+
+137
+00:16:56,669 --> 00:17:06,990
+sigma or epsilon times sigma that we should be using to mimic a future event being reported by
+
+138
+00:17:07,710 --> 00:17:17,630
+USJS so that's the question yeah so I mean yeah so the thing is that if I mean
+
+139
+00:17:19,470 --> 00:17:30,109
+I mean that you can sort of include that uncertainty in the model but then it should be stated I mean
+
+140
+00:17:30,109 --> 00:17:38,220
+in a clear way it should be stated in a very clear way that the current say payout structure
+
+141
+00:17:40,670 --> 00:17:51,039
+works or can function if we assume that they see the ground motion levels in this location in that
+
+142
+00:17:51,039 --> 00:17:59,650
+location and that location is that I mean I mean there should be some sort of informative reporting
+
+143
+00:18:00,210 --> 00:18:12,700
+in my opinion from Luckton to to give a clear picture on this issue because you know I mean we
+
+144
+00:18:12,700 --> 00:18:18,819
+have done you know Marco we have done several analysis like what if happens if we now add
+
+145
+00:18:19,539 --> 00:18:31,619
+one sigma over median and see how much of the payout structure will work and then we do
+
+146
+00:18:31,619 --> 00:18:41,410
+we did also several analysis like what if happens if we have plus minus point five sigma over median
+
+147
+00:18:41,410 --> 00:18:48,049
+and randomly distributed several times to see how much the payout structure is paying
+
+148
+00:18:49,099 --> 00:18:55,890
+so we have those analysis we do have those analysis but I mean all of them are speculative so that's
+
+149
+00:18:55,890 --> 00:19:08,880
+why we used the already sort of occurred cases from USGS historical cases from USGS and then sorry
+
+150
+00:19:09,759 --> 00:19:17,759
+and then reported it to you as well as to the management of Turkey now my understanding is that
+
+151
+00:19:18,559 --> 00:19:28,140
+you are quite sure I mean not sure I would say you are confident that the proposed payout structure
+
+152
+00:19:28,140 --> 00:19:35,339
+even the threshold is point 35 or 25 it's a matter of pricing as you as Christian indicated
+
+153
+00:19:36,140 --> 00:19:45,150
+will work for a future event in Istanbul I mean for a future event that will occur in the
+
+154
+00:19:45,710 --> 00:19:57,579
+sea that's what I mean so we out of our analysis I can tell you that we see a difference between
+
+155
+00:19:57,579 --> 00:20:04,220
+let's say the analysis okay obviously if you use 25 or 35 you see a clear difference that's clear
+
+156
+00:20:04,220 --> 00:20:12,220
+but then you also see a difference if you have or not the box meaning if I had the box there is
+
+157
+00:20:12,220 --> 00:20:19,970
+an obvious contribution of the box that certain event will not reach these thresholds of the ground
+
+158
+00:20:19,970 --> 00:20:27,730
+motion in the location that we are using and the box anyway will provide a payment okay so to me
+
+159
+00:20:27,730 --> 00:20:37,490
+sounds like the box is a sort of last instance to say pay attention we all know that after a certain
+
+160
+00:20:37,490 --> 00:20:44,450
+level of magnitude no matter what your shake map will say in Istanbul there will be problems
+
+161
+00:20:45,329 --> 00:20:53,970
+and these money need to be anyway paid so we also see basically this kind of effect
+
+162
+00:20:55,569 --> 00:21:03,250
+and that's clear so independently let's say from our calibration of the additional uncertainty
+
+163
+00:21:03,329 --> 00:21:10,799
+obviously the more I introduce uncertainty the less is the effect of the box the more I
+
+164
+00:21:10,799 --> 00:21:18,190
+target the median the more important is the effect of the box because again there are plenty
+
+165
+00:21:18,190 --> 00:21:25,390
+of scenario taking into account only the median that will not have a payment only out of the
+
+166
+00:21:25,390 --> 00:21:36,450
+PGA but they will pay out of the box so for us it's clear I would say that if there is a clear
+
+167
+00:21:36,450 --> 00:21:43,410
+threshold on the magnitude and we want to be sure because we most likely all know that after a
+
+168
+00:21:43,410 --> 00:21:50,450
+certain magnitude there will be anyway problem and troubles then the box has this kind of function
+
+169
+00:21:50,529 --> 00:21:58,099
+like pay attention this I think that one of the argument probably that is also worth to consider
+
+170
+00:21:58,099 --> 00:22:05,019
+is a little bit okay the geometry of the pocket cell but also the depth yeah because I really
+
+171
+00:22:05,019 --> 00:22:12,140
+believe that this is also one of the fundamental ingredients as a matter of fact we all know that
+
+172
+00:22:12,140 --> 00:22:18,619
+the historical catalog at least of what I was looking not only jam but I was trying a little bit to
+
+173
+00:22:18,619 --> 00:22:25,500
+look a little bit deeper inside the Turkish catalog so the whole point is it is very rarely
+
+174
+00:22:26,140 --> 00:22:35,789
+an event below certain depth so let's say the largest majority as a hypo center is between
+
+175
+00:22:35,789 --> 00:22:40,750
+zero and 15 kilometers I would say that's more or less you would expect from the barbarous
+
+176
+00:22:41,710 --> 00:22:52,049
+exactly so the more I get deeper the less let's say the boxer bring really what we want to bring
+
+177
+00:22:52,049 --> 00:23:00,930
+so a payment out of problems troubles so I think one of the important setting is also about what
+
+178
+00:23:00,930 --> 00:23:08,529
+should be the depth of that boxer in order to avoid that you have a 50 kilometers event obviously
+
+179
+00:23:08,529 --> 00:23:16,210
+it's very unlikely I know but nobody would like to have a 50 kilometer event and then having a full
+
+180
+00:23:16,210 --> 00:23:25,390
+payment because we all know that then will be yeah yeah in most of the time I mean the the seismogenic
+
+181
+00:23:25,390 --> 00:23:36,539
+crust depth in the Marmaras is like up up to 18 kilometers maximum I mean I know that there
+
+182
+00:23:36,539 --> 00:23:42,859
+is creep and and those kind of things but essentially there's soft layers soft crust
+
+183
+00:23:44,299 --> 00:23:51,099
+in between some of the say layers in the seismogenic crust but most most of the time
+
+184
+00:23:51,099 --> 00:23:59,980
+when you model a earthquake under the Marmaras sea you would assume a hypo central depth ranging
+
+185
+00:24:00,059 --> 00:24:06,859
+between say two kilometers to say 18 15 kilometers that's it yeah but one point that I would like to
+
+186
+00:24:06,859 --> 00:24:13,180
+emphasize I mean I really thank you appreciate your explanations one point I would like to emphasize
+
+187
+00:24:13,180 --> 00:24:23,420
+in 2025 you know there was an earthquake of 6.2 in the offshore close to Silivri town
+
+188
+00:24:25,299 --> 00:24:37,630
+and there is zero damage there's zero damage I mean I'm not talking about the USGS maps no no no
+
+189
+00:24:37,630 --> 00:24:52,529
+this is what happened in fact I also remember I think now I don't recall exactly the year that
+
+190
+00:24:52,529 --> 00:25:04,740
+was a minor event possibly 19 or something like that that was creating the collapse of one minaret
+
+191
+00:25:04,740 --> 00:25:13,170
+it was on the east a western side of Istanbul it was really a minor event but I just remember
+
+192
+00:25:13,170 --> 00:25:19,410
+that because we used for the calibration of the 3d modeling of the area because there were
+
+193
+00:25:19,410 --> 00:25:25,490
+already quite some good seismogram very very limited acceleration so again as you say so the
+
+194
+00:25:25,490 --> 00:25:31,170
+problem is that so the problem that I got with the box is that we have to be a little bit careful
+
+195
+00:25:31,170 --> 00:25:37,569
+because it all depends about magnitude and distance because we all know that those are two parameters
+
+196
+00:25:37,569 --> 00:25:44,289
+that are very rough so any engineers know that ground motion is better but what is the problem
+
+197
+00:25:44,289 --> 00:25:52,609
+with the ground motion that then we got this threshold and we say 25 or 35 and then we pay
+
+198
+00:25:52,609 --> 00:25:59,970
+otherwise not so again we got also another problem so the idea of having a mixture between the two
+
+199
+00:26:00,529 --> 00:26:09,170
+is not for us such a big problem and we understand even the reason behind because it could happen
+
+200
+00:26:09,809 --> 00:26:16,130
+exactly because of the nature of this kind of protection with a certain given magnitude at a
+
+201
+00:26:16,130 --> 00:26:23,970
+certain depth it might be that the shaking will not trigger but anyway you have problems all around
+
+202
+00:26:25,250 --> 00:26:30,450
+so and just to give you an example we we have this kind of constellation in other existing
+
+203
+00:26:30,450 --> 00:26:37,809
+parametric policies as well we call it a near miss box for example so the box is really designed
+
+204
+00:26:37,809 --> 00:26:43,650
+to catch all those events which may be missed by any other so whether it's for wind or for earthquake
+
+205
+00:26:43,650 --> 00:26:50,930
+so we have these kind of combinations of triggers okay again thank you very much I mean we are
+
+206
+00:26:52,289 --> 00:27:02,130
+I have understood your points and very valuable in my opinion from the parametric payout
+
+207
+00:27:02,130 --> 00:27:10,369
+perspective I mean I think you will be conveying this to lockdown and to free for their
+
+208
+00:27:13,700 --> 00:27:22,660
+to understand the viewpoint we I mean we will be working on this issue actually we have
+
+209
+00:27:22,660 --> 00:27:29,940
+quite a bit of work done right after our online meeting with you and actually we have some ideas
+
+210
+00:27:29,940 --> 00:27:43,339
+about the sigma level the likely sigma level to start observing the payout structure functioning
+
+211
+00:27:46,000 --> 00:27:54,529
+and those sigma levels in my opinion and and when you randomize them in particular
+
+212
+00:27:56,480 --> 00:28:03,440
+uh they will be about what usgs shape maps will be reporting in the near future
+
+213
+00:28:03,920 --> 00:28:11,890
+in in a future event I'm talking about large ones but in any case this is still an ongoing work so
+
+214
+00:28:12,529 --> 00:28:18,769
+before really finalizing it and we and what we will be very happy to share it with you by the
+
+215
+00:28:19,410 --> 00:28:23,490
+maybe as a paper I mean essentially
+
+216
+00:28:26,210 --> 00:28:32,210
+even if there is a bias between the media that the usgs shape maps that my bias
+
+217
+00:28:32,210 --> 00:28:39,519
+cannot be that much say hi uh on in the shape in the shake back
+
+218
+00:28:42,559 --> 00:28:47,119
+if I can add something I can tell you one of the reason why we
+
+219
+00:28:47,119 --> 00:28:52,799
+immunically we devoted a little bit of time to this let's say topic it was because in certain
+
+220
+00:28:52,799 --> 00:29:00,160
+countries you have this structure that is going to pay out of the maximum ground motion
+
+221
+00:29:00,160 --> 00:29:09,359
+observed within a certain region now this is an extremely uh that's a complicated situation
+
+222
+00:29:09,359 --> 00:29:15,359
+for us because it means that if you now pay out of the maximum of a region that eventually
+
+223
+00:29:15,359 --> 00:29:24,240
+is not that small the level of ground motion uncertainty plays a crucial role because if you
+
+224
+00:29:24,240 --> 00:29:31,920
+now suddenly you apply even in one point at three sigma you're gonna end up always on the
+
+225
+00:29:31,920 --> 00:29:38,319
+maximum pay out each and every time for each and every event just because one point was getting
+
+226
+00:29:38,319 --> 00:29:45,170
+always and systematically out of your simulation not out of reality so that's
+
+227
+00:29:45,170 --> 00:29:50,849
+was one of the things and the reason why we were trying to invest a little bit of time in
+
+228
+00:29:50,849 --> 00:29:57,089
+trying to tune the good the best we could in trying to get something meaningful I totally
+
+229
+00:29:57,089 --> 00:30:03,250
+agree with you that one of the key ingredient is the calibration of that sigma but not let me say
+
+230
+00:30:03,329 --> 00:30:13,490
+an engineer like I used to be think okay I have the seismic station and I have to take care of that
+
+231
+00:30:13,490 --> 00:30:20,289
+that there is this additional component of the did you feel it that for us is a source of additional
+
+232
+00:30:20,289 --> 00:30:26,210
+uncertainties because there you don't even know where is the point that is going to play a role
+
+233
+00:30:26,210 --> 00:30:33,329
+because all the times can be different and so this is even more between big comma nasty
+
+234
+00:30:33,970 --> 00:30:40,369
+and I know that usgs is not doing that because I want to poison the shake map it's just simply
+
+235
+00:30:40,369 --> 00:30:44,529
+that for us it's an additional source of uncertainty that you don't have any more
+
+236
+00:30:44,529 --> 00:30:51,009
+allocation within your map it might pop up everywhere again our duty is not the one to
+
+237
+00:30:51,009 --> 00:30:56,930
+make artificially higher the price I'm not at all interested because otherwise what is
+
+238
+00:30:56,930 --> 00:31:06,940
+going to happen that we are out of the competition my simply as clear as possible with what are really
+
+239
+00:31:06,940 --> 00:31:13,900
+this footprint again making the big step and imagine what what the world would deliver
+
+240
+00:31:14,539 --> 00:31:21,500
+in the next upcoming event in Turkey and this is frankly speaking quite challenging if our
+
+241
+00:31:21,500 --> 00:31:27,900
+contract would be look we are going to deliver a brown motion shake map that is only based
+
+242
+00:31:27,900 --> 00:31:33,809
+on the median well we all agree now or that one component of uncertainty is away
+
+243
+00:31:35,009 --> 00:31:42,130
+it remains that each and every one of us as his own model let's say of the seismicity in Turkey
+
+244
+00:31:42,769 --> 00:31:49,410
+but okay then we are all questioning ourselves about what is the rate of an event what is
+
+245
+00:31:49,410 --> 00:31:55,089
+the ground motion video but we don't have any more a part of the uncertainty so it's obvious that
+
+246
+00:31:56,690 --> 00:32:04,690
+if there is something like usgs is good and bad in the sense usgs with did you feel it
+
+247
+00:32:04,690 --> 00:32:10,130
+with the introduction of the seismometer introducing certain uncertainties exactly
+
+248
+00:32:10,210 --> 00:32:19,970
+frankly speaking at this kind of discussion with you and Nurula is possible with other person that
+
+249
+00:32:19,970 --> 00:32:27,410
+we had to discuss with was frankly speaking almost impossible because they don't follow
+
+250
+00:32:27,410 --> 00:32:34,769
+these kind of concepts so it's really hard in the community and not in the scientific arena
+
+251
+00:32:34,769 --> 00:32:41,569
+I would say here is mostly a scientific landscape but whenever you go to the commercial side is very
+
+252
+00:32:41,569 --> 00:32:49,089
+hard to let understand the people that uncertainty my play this kind of role and they all believe
+
+253
+00:32:49,089 --> 00:32:56,289
+in the idea I got a seismometer then is better is better in the sense that you know better what
+
+254
+00:32:56,289 --> 00:33:03,009
+occurred from a pricing point of view you have an additional uncertainty that you have to take
+
+255
+00:33:03,009 --> 00:33:11,329
+into account so they're all being said I think that we all understood yes there is this level
+
+256
+00:33:12,289 --> 00:33:23,329
+the box to my mind aims at overcoming a little bit this kind of problem and says okay under
+
+257
+00:33:23,329 --> 00:33:31,599
+certain situation above a certain magnitude we all know that then a payment is required
+
+258
+00:33:31,599 --> 00:33:38,000
+this at least is my understanding of the box always especially because we know exactly where
+
+259
+00:33:38,000 --> 00:33:43,599
+the North Anatolian fault is located so I would be a little bit more skeptical if you do something
+
+260
+00:33:43,599 --> 00:33:50,160
+like that in Italy but frankly speaking on the Marmara Sea well people knows quite well
+
+261
+00:33:50,160 --> 00:33:56,720
+where the North Anatolian fault and the most likely big event will occur the other thing
+
+262
+00:33:56,720 --> 00:34:02,160
+is just about the depth I think it is important just to have a clear definition which event
+
+263
+00:34:03,359 --> 00:34:10,210
+are relevant for the boxer even in that that's correct in any case thank you very much I mean
+
+264
+00:34:10,210 --> 00:34:18,369
+of course you in your product in your model you would like to reduce the basis risk and for
+
+265
+00:34:18,369 --> 00:34:26,130
+that reason you are doing I mean doing your best essentially to come up with a reasonable
+
+266
+00:34:26,130 --> 00:34:33,010
+payout structure and of course this is a commercial product in any case I mean you have to see the
+
+267
+00:34:33,010 --> 00:34:40,130
+commercial part of this product as well but I mean we will we will be I mean essentially
+
+268
+00:34:40,130 --> 00:34:47,469
+T-Rap is a modeling company we will be working on this problem we have done
+
+269
+00:34:48,269 --> 00:34:59,900
+several analysis and shake that shake that's the ground motion fields through did you feel it
+
+270
+00:35:01,039 --> 00:35:08,719
+and also they have their own ground motion model which is different than ours so in that sense we
+
+271
+00:35:08,719 --> 00:35:17,360
+are analyzing I mean we are running bias analysis residual analysis and then try to see which
+
+272
+00:35:17,440 --> 00:35:23,789
+Sigma captures the best the payout for example the payout structure that you are proposing and so
+
+273
+00:35:23,789 --> 00:35:29,949
+forth and then we come to a specific conclusion we will be very happy to share it with you
+
+274
+00:35:29,949 --> 00:35:36,110
+and then we can continue discussing it thank you very much now we also on our side we also
+
+275
+00:35:36,110 --> 00:35:41,440
+appreciate very much this kind of discussion because we see so the belief it is the only
+
+276
+00:35:41,440 --> 00:35:47,039
+way to advance just to understand each other and honestly about the calibration of the Sigma I
+
+277
+00:35:47,039 --> 00:35:52,239
+don't want to make any specific secret the only problem is just that I know that this calibration
+
+278
+00:35:52,239 --> 00:35:58,880
+again in reality what we are doing is that we are systematically revising this kind of calibration
+
+279
+00:35:58,880 --> 00:36:06,400
+out of what we think make more sense our only target is always to provide a pricing that is
+
+280
+00:36:06,400 --> 00:36:14,059
+realistic because that's one of the big challenge we got I'm sure that there are some people
+
+281
+00:36:14,059 --> 00:36:20,460
+that say okay no uncertainty at all I don't care there are others that say too much uncertainty it's
+
+282
+00:36:20,460 --> 00:36:27,820
+even as bad because then it's commercially totally not something that you can sell that's that's clear
+
+283
+00:36:27,820 --> 00:36:34,699
+so is this tuning that for us was also quite tricky and at the end we are not that sure if we are
+
+284
+00:36:34,699 --> 00:36:40,139
+totally right or not because again did you feel it you don't know exactly where to place except
+
+285
+00:36:40,139 --> 00:36:45,820
+hoping that where there is more person probably there is a higher likelihood that there will be a
+
+286
+00:36:45,820 --> 00:36:55,500
+did you feel response and finally I'm sure that in certain countries these did you feel it is totally
+
+287
+00:36:55,500 --> 00:37:03,019
+biased towards a very very high level of MMI I mean we saw without spoiling anything if you
+
+288
+00:37:03,019 --> 00:37:14,880
+look the recent footprint in Morocco in was 2023 and you clearly see that there are certain points
+
+289
+00:37:14,880 --> 00:37:20,719
+that because of the local environment the kind of construction that they got it was
+
+290
+00:37:21,679 --> 00:37:27,980
+to the did you feel it assess directly an intensity nine that then was translated into one g
+
+291
+00:37:28,059 --> 00:37:32,860
+or something like that and then you got this very very large shaking
+
+292
+00:37:35,019 --> 00:37:42,460
+and the same occurred in Indonesia so we we observed very much and for me the most the biggest
+
+293
+00:37:42,460 --> 00:37:50,539
+and clear example was the difference between the shake map of Colombia given by USGS and the one
+
+294
+00:37:50,539 --> 00:37:57,099
+given by the local service one was included in the utility other not both of two took into
+
+295
+00:37:57,179 --> 00:38:05,309
+account the stations I have not thank you because these these was kind of impressive the
+
+296
+00:38:05,309 --> 00:38:12,719
+difference between them yeah as I told you there is bias there is uncertainty due to did you feel it
+
+297
+00:38:12,719 --> 00:38:19,199
+and then transfer to convert it back to ground motion shake I mean because did you feel it
+
+298
+00:38:19,199 --> 00:38:26,239
+would give you MMI and then you have to transfer it back to a ground motion intensity value plus
+
+299
+00:38:26,239 --> 00:38:31,440
+the ground motion model itself there is a difference between what our ground motion
+
+300
+00:38:32,000 --> 00:38:38,480
+model is and then the USGS model so essentially we provided the same report that we delivered
+
+301
+00:38:38,480 --> 00:38:45,579
+to you to Turkey we did the same type of explanation as they did it to you and then
+
+302
+00:38:45,579 --> 00:38:53,820
+we fulfilled our responsibility in that sense from our sense from our side we just working on
+
+303
+00:38:54,539 --> 00:39:11,139
+our own say model to have a say a model with little or as little as possible basis risk
+
+304
+00:39:11,860 --> 00:39:17,219
+and if we if we come to a certain point we will be very happy to share it with you now find it
+
+305
+00:39:17,219 --> 00:39:23,329
+thank you thank you very much I appreciate you you made a comment that we have surely
+
+306
+00:39:24,210 --> 00:39:29,250
+made these comments to Turkey and and lockdown as well we have not we have not specifically been
+
+307
+00:39:29,250 --> 00:39:35,250
+asked in the same manner as we do here so we are very we would be very pleased in any consolation
+
+308
+00:39:35,250 --> 00:39:40,130
+so obviously we have a colleague Muga you know her who's very close or who already talked to
+
+309
+00:39:40,130 --> 00:39:45,329
+us but we have not and Marco has not been invited to specifically speak on these topics
+
+310
+00:39:45,329 --> 00:39:51,090
+again if that is in any way wished or if you think that is helpful for the understanding
+
+311
+00:39:51,090 --> 00:39:56,530
+also get to get the Munich re perspective we are we are of course pleased to share those insights as
+
+312
+00:39:56,530 --> 00:40:06,929
+well I will I will pass pass this information to Mehmet Emin the new deputy deputy general manager
+
+313
+00:40:06,929 --> 00:40:15,010
+right deputy manager of retro department and I mean we will be very happy to come together
+
+314
+00:40:15,010 --> 00:40:21,730
+to discuss this issue with you as well as with the lockdown colleagues I mean but we don't have too
+
+315
+00:40:21,730 --> 00:40:29,889
+much to say you know you know our results I mean and you know that's that's what maybe that's a
+
+316
+00:40:29,889 --> 00:40:35,809
+separate conversation but I think the conclusion or the implication of that is also quite clear
+
+317
+00:40:36,289 --> 00:40:41,570
+if you want to buy a well functioning and working product you should add a polygon around
+
+318
+00:40:41,570 --> 00:40:47,170
+Istanbul and that becomes a more be a commercial question as to whether you want to have a product
+
+319
+00:40:47,170 --> 00:40:52,050
+designed like that and and what may be price rate implications and so on or from that and and for
+
+320
+00:40:52,050 --> 00:40:58,590
+that specifically we have not been asked to to share our view so we have done the pricing and
+
+321
+00:40:58,590 --> 00:41:03,070
+modeling in the background for a polygon body how we would view it but we have not been
+
+322
+00:41:03,070 --> 00:41:09,710
+invited to share specifically a rate for the other polygon perhaps I can spoil something here
+
+323
+00:41:09,710 --> 00:41:15,070
+so frankly speaking I would be a little bit surprised somebody with a ground motion median
+
+324
+00:41:15,070 --> 00:41:21,539
+only analysis including or not the boxer will have exactly the same technical price
+
+325
+00:41:22,849 --> 00:41:29,809
+the more you get higher with the sigma the more likely the effect of the boxer will be reduced
+
+326
+00:41:29,809 --> 00:41:36,849
+but I can tell you that in all our analysis the boxer having or not having hit player roles
+
+327
+00:41:36,849 --> 00:41:43,250
+it means to me that the level of sigma that the tune probably is not that bad because otherwise if
+
+328
+00:41:43,250 --> 00:41:49,650
+you have too much sigma then the box is totally useless because you will always provide a payment
+
+329
+00:41:49,650 --> 00:41:56,530
+that is enough and so again the idea is okay there is an added value of the boxer yes and
+
+330
+00:41:56,530 --> 00:42:05,250
+sincerely I believe that is always in the very large uncertainty that you got in the picture of the
+
+331
+00:42:05,250 --> 00:42:12,210
+damage after an event so that's a little bit very qualitative but I can tell you this is something
+
+332
+00:42:12,210 --> 00:42:16,849
+that I already I was already pleased to see together with Alex that anyway yes there is a
+
+333
+00:42:16,849 --> 00:42:22,610
+contribution of the boxer in the boot and in the pad side it means the price will increase
+
+334
+00:42:22,610 --> 00:42:28,130
+because of the boxer because there are certain events that otherwise will be will not trigger
+
+335
+00:42:29,090 --> 00:42:44,369
+a payment all right yeah I'll just I'll just call Mehmet and me just to sort of summarize what we
+
+336
+00:42:44,369 --> 00:42:54,639
+talked just for the good I mean and then they will decide on if we are to come together as a
+
+337
+00:42:55,679 --> 00:43:00,480
+community or perhaps but personally I like this kind of discussion because
+
+338
+00:43:01,440 --> 00:43:07,039
+is at a level where I'm totally convinced that people can easily follow what I'm saying
+
+339
+00:43:08,480 --> 00:43:16,719
+in other context again it's very hard to place this topic because whenever you talk about uncertainty
+
+340
+00:43:16,719 --> 00:43:24,639
+people tend to get lost already probably in the engineering community but it's much worse
+
+341
+00:43:24,719 --> 00:43:32,829
+if you touch other community it will always be a pleasure for us to chat with you Marco
+
+342
+00:43:32,829 --> 00:43:38,989
+in any case always be a pleasure no I'm glad I'm convinced we will keep in touch
+
+343
+00:43:41,969 --> 00:43:44,610
+thank you we appreciate and we'll stay in touch
+

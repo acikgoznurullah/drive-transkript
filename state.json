@@ -848,5 +848,16 @@
     "reported_at": "2026-11-19T04:12:46",
     "uploaded.docx": true,
     "report_url": "https://docs.google.com/document/d/1Ik1LfDcf7fZfkHWV4BZXqBkrk4khOgJG/edit?usp=drivesdk&ouid=110004051265214303614&rtpof=true&sd=true"
+  },
+  "14CA-VZDEhNMMsgy-gJJAknKZawYZgHos": {
+    "status": "transcribed",
+    "source": "Ses 261127_151538 - MunichRe Parametrik 2. Görüşme.m4a",
+    "category": "İş",
+    "txt": "outputs/İş/Ses 261127_151538 - MunichRe Parametrik 2. Görüşme.txt",
+    "duration": "0:44:14",
+    "language": "en",
+    "transcribed_at": "2026-12-03T11:32:06",
+    "uploaded.txt": true,
+    "uploaded.srt": true
   }
 }
