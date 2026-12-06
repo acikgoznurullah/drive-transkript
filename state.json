@@ -863,5 +863,16 @@
     "reported_at": "2026-12-03T11:33:29",
     "uploaded.docx": true,
     "report_url": "https://docs.google.com/document/d/1e1omHgIXSFNMIhFzsoVVXay6XGeVAumk/edit?usp=drivesdk&ouid=110004051265214303614&rtpof=true&sd=true"
+  },
+  "1Qplk4iUFJ4O9uHv0_kMoTtndFaZESWin": {
+    "status": "transcribed",
+    "source": "Ses 261206_212301 - NA-DSA Parametrik Gece 2.m4a",
+    "category": "İş",
+    "txt": "outputs/İş/Ses 261206_212301 - NA-DSA Parametrik Gece 2.txt",
+    "duration": "1:24:34",
+    "language": "tr",
+    "transcribed_at": "2026-12-07T00:50:29",
+    "uploaded.txt": true,
+    "uploaded.srt": true
   }
 }
