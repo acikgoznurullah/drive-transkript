@@ -874,5 +874,16 @@
     "transcribed_at": "2026-12-07T00:50:29",
     "uploaded.txt": true,
     "uploaded.srt": true
+  },
+  "1lhJ-XrCF4HZg965SoX5HxBcoiiH1Ynjh": {
+    "status": "transcribed",
+    "source": "Ses 261206_203616 - NA-DSA Parametrik Gece 1.m4a",
+    "category": "İş",
+    "txt": "outputs/İş/Ses 261206_203616 - NA-DSA Parametrik Gece 1.txt",
+    "duration": "0:39:32",
+    "language": "tr",
+    "transcribed_at": "2026-12-07T00:59:32",
+    "uploaded.txt": true,
+    "uploaded.srt": true
   }
 }

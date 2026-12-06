@@ -1,0 +1,3012 @@
+1
+00:00:00,000 --> 00:00:04,519
+Kadetik, kadetik tekrar, tekrar gidiyorum. İstersen bir açayım şunu.
+
+2
+00:00:06,860 --> 00:00:07,860
+Vuruyorum.
+
+3
+00:00:10,140 --> 00:00:11,140
+Şurada.
+
+4
+00:00:11,140 --> 00:00:19,660
+Geldi şimdi de ödürüyorum.
+
+5
+00:00:19,660 --> 00:00:31,179
+Şimdi yani şu birinci ve üçüncü slatlar zaten biraz şey yapmış olduğun çalışmaları özetliyiz.
+
+6
+00:00:31,179 --> 00:00:38,840
+Ya buradaki İngilizce'yi bu adamlar almayacaklar mı acaba?
+
+7
+00:00:38,840 --> 00:00:44,840
+Ya hocam aslında benim de aklıma geldi biz burada sırf sadece Türkre ile muhatap oluyoruz.
+
+8
+00:00:44,840 --> 00:00:55,289
+Hep İngilizce yürüdük ama bunu Türkçe mi yapsaydık diye de bir şey yaptım ama yani onu kolay bir şekilde yaparız.
+
+9
+00:00:55,289 --> 00:01:02,929
+Yani şey eyal yapılan daha rahat bir şekilde Türkçesini hazırlarız yani.
+
+10
+00:01:02,929 --> 00:01:16,150
+Sen şöyle diyorsun, bir defa şurada dört tane opsiyon bir opsiyon ABB, bu payout tavga suunda da şey var.
+
+11
+00:01:16,150 --> 00:01:24,040
+Option bir zaten bu geçen sene böyle bir opsiyon bitmek üzere diyorsun, öyle anlıyorum.
+
+12
+00:01:24,040 --> 00:01:29,040
+Burada da 5 milyon, üstüne 100 milyon bir limit var.
+
+13
+00:01:29,040 --> 00:01:30,420
+Şey değil mi?
+
+14
+00:01:31,420 --> 00:01:36,500
+5 milyon üzerinde.
+
+15
+00:01:52,939 --> 00:01:56,900
+Şey gross rate online mi?
+
+16
+00:01:56,900 --> 00:01:58,900
+Ya bir şeydi de hocam.
+
+17
+00:02:21,469 --> 00:02:23,469
+Evet 150 olma durumu.
+
+18
+00:02:56,780 --> 00:03:13,919
+Bu sadece bir marmara olan, evet.
+
+19
+00:03:13,919 --> 00:03:25,139
+Orada şöyle bir durumu hocam, marmara için PGA hazırda almıştık geçtiğimiz haftalarda.
+
+20
+00:03:25,139 --> 00:03:32,139
+Ama tüm Türkiye için olan gritlerde bir hazırdımız yoktu.
+
+21
+00:03:33,139 --> 00:03:41,530
+O yüzden marmaralarda bu hesaplarını, tüm Türkiye'lerde bizim kendi gritlerimiz de var.
+
+22
+00:03:41,530 --> 00:03:49,419
+Bu adamların gritlerinde yok yani.
+
+23
+00:03:49,419 --> 00:04:00,460
+Şöyle, şimdi zaten buradaki şu veriler falan zaten şu an adamların tamamen verdiği,
+
+24
+00:04:01,460 --> 00:04:05,460
+yani şeyler bu maildeki bilgiler.
+
+25
+00:04:24,139 --> 00:04:33,509
+Şöyle yani şey, isterseniz bir o tarafa devam edelim aynen.
+
+26
+00:05:17,449 --> 00:05:20,449
+Çarpmış zaten yani çarparak varmış.
+
+27
+00:05:21,449 --> 00:05:42,550
+Kotek 12'li çakırlarda.
+
+28
+00:05:42,550 --> 00:05:43,550
+Doğru mu anlamış?
+
+29
+00:05:43,550 --> 00:05:52,550
+Evet aslında şöyle hocam, şimdi bizim marmara senaryolarını vs. gündeme getirmemizden sonra
+
+30
+00:05:52,550 --> 00:05:57,740
+bizim Türkiye tarafı onlardan da senaryoları istemişler.
+
+31
+00:05:57,740 --> 00:06:04,740
+Ondan sonra onlarda senaryoları şöyle bir isterseniz göstereyim mi şu şehir?
+
+32
+00:06:04,740 --> 00:06:07,160
+Burada da bir şeyler çizmeyelim.
+
+33
+00:06:07,160 --> 00:06:13,350
+Evet yani o.
+
+34
+00:06:13,350 --> 00:06:16,350
+Şimdi şöyle hocam şöyle bir şey yollamışlar.
+
+35
+00:06:16,350 --> 00:06:21,350
+Türkiye Parametrik Örklük Marmara Segment Senaryos diye.
+
+36
+00:06:21,350 --> 00:06:34,949
+Burada işte 11 tane farklı senaryo sunmuşlar hocam.
+
+37
+00:06:34,949 --> 00:06:38,949
+O işte hocam şöyle, burada hani geçtiğimiz,
+
+38
+00:06:38,949 --> 00:06:45,949
+DASK çalışmasında da bir işte töm periodlardan gelen bir şeyleri vardı hatırlarsanız yaklaşımları.
+
+39
+00:06:45,949 --> 00:06:49,949
+Şimdi buradaki yaklaşımları da şu şekilde.
+
+40
+00:06:49,949 --> 00:06:59,949
+Yani şeyle ESHCM 20 Hazard Input'unu kullanarak hocam şey yapıyorlar.
+
+41
+00:06:59,949 --> 00:07:01,949
+Open Quake'te run alıyorlar.
+
+42
+00:07:01,949 --> 00:07:06,209
+Ondan sonra 11 yıllık katolok oluşuyor.
+
+43
+00:07:06,209 --> 00:07:15,209
+Bu 11 yıllık katolonun tamamını o işte gritlerde medyapicibilerini elde ediyorlar.
+
+44
+00:07:15,209 --> 00:07:21,209
+Sonra bu PJ'leri işte o 1.12 kat sayısıyla çarpıyorlar.
+
+45
+00:07:21,209 --> 00:07:28,209
+Ve elde ettikleri tüm 11 yıllık katoloktaki depremler için şey elde ediyorlar.
+
+46
+00:07:28,209 --> 00:07:35,209
+O gritlerdeki payoutları verilen şeye göre koşula göre payoutları elde ediyorlar.
+
+47
+00:07:35,209 --> 00:07:44,209
+Böylece 10.000 yıllık tüm depremler için bir şey payout losu aslında ortaya çıkmış oluyor.
+
+48
+00:07:44,209 --> 00:07:47,339
+Sonra bu payout losunu alıyorlar.
+
+49
+00:07:47,339 --> 00:07:50,589
+İşte klasik şey.
+
+50
+00:07:50,589 --> 00:07:55,589
+Küçükten bir üye sıralayıp CDF haline getirip.
+
+51
+00:07:55,589 --> 00:08:07,589
+Bu sefer diyorlar ki silivri bölgesin yani 100 yıl mesela şurada 1.100 diyor ya.
+
+52
+00:08:07,589 --> 00:08:14,589
+Aslında işte bu on return period yazdığı mesela aslında 1.99 yazıyor burada.
+
+53
+00:08:14,589 --> 00:08:18,589
+İşte 250 olan, 300 üçmüş aslında falan gibi.
+
+54
+00:08:18,589 --> 00:08:25,589
+Yani bu şeylere en yakın olan, 100 yılda bir olasılığına en yakın olan depremin
+
+55
+00:08:25,589 --> 00:08:30,589
+payout'tan geriye gidiş gibi bir şey yapıyorlar bu seferde.
+
+56
+00:08:30,589 --> 00:08:39,590
+Hani los'tan değil de bu üretilen rampanın payout'undan geriye gidiş gibi bir şey yapıyorlar.
+
+57
+00:08:39,590 --> 00:08:45,870
+Bunlarda bizim 11 tane Marmara'daki senaryomuz diyorlar.
+
+58
+00:08:45,870 --> 00:08:54,149
+Her bir ücretsiz katalog sonu gidiyorlar.
+
+59
+00:08:54,149 --> 00:08:56,730
+Loslar bulurlar.
+
+60
+00:08:56,730 --> 00:09:00,539
+Payout yapısı.
+
+61
+00:09:00,539 --> 00:09:04,049
+Payout yapısından olduktan sonra.
+
+62
+00:09:04,049 --> 00:09:09,200
+Sonra dediğin gibi o zaman her bir ücret için değil.
+
+63
+00:09:09,200 --> 00:09:13,460
+Ondan sonra her biri event için bir los bulurlar.
+
+64
+00:09:13,460 --> 00:09:17,220
+Aynen, aynen.
+
+65
+00:09:17,220 --> 00:09:24,690
+Bunları büyükten yani.
+
+66
+00:09:24,690 --> 00:09:27,690
+Yok hocam şöyle aslında los bul.
+
+67
+00:09:27,690 --> 00:09:32,690
+Yani şöyle bizim los yani vulnerability falan veya bir los notoru değil.
+
+68
+00:09:32,690 --> 00:09:34,690
+Hazrdan aynı.
+
+69
+00:09:34,690 --> 00:09:38,690
+Hazrdan da medyanını kullandıkları için payout'ta şey olduğu için aslında
+
+70
+00:09:38,690 --> 00:09:42,690
+tek bir değer buluyorlar aslında.
+
+71
+00:09:42,690 --> 00:09:45,690
+Her bir deprem için bir değer.
+
+72
+00:09:45,690 --> 00:09:48,200
+Her bir ücrette bir değer buluyorlar.
+
+73
+00:09:48,200 --> 00:09:51,159
+O zaman benim anladığım topluyorlar.
+
+74
+00:09:51,159 --> 00:09:53,159
+Topluyorlar, aynen, aynen.
+
+75
+00:09:53,159 --> 00:09:56,730
+Toptan küçüğe sıralıyor.
+
+76
+00:09:56,730 --> 00:09:58,730
+Bir CDFZ ediyorlar.
+
+77
+00:09:58,730 --> 00:09:59,919
+Evet.
+
+78
+00:09:59,919 --> 00:10:05,299
+CDFZ ettikten sonra 100-200'de o zaman şey mi oluyor?
+
+79
+00:10:05,299 --> 00:10:07,299
+Topluyorlar.
+
+80
+00:10:07,299 --> 00:10:12,059
+O los yani payout'a gelip tutup verir.
+
+81
+00:10:12,059 --> 00:10:24,570
+Bir de sen aşılma ihtiması.
+
+82
+00:10:24,570 --> 00:10:27,460
+Evet.
+
+83
+00:10:27,460 --> 00:10:29,460
+Malete kabreden şey 97 milyon.
+
+84
+00:10:29,460 --> 00:10:32,340
+Evet hocam.
+
+85
+00:10:32,340 --> 00:10:37,340
+Yani aslında sonuçta elimizde bir deprem listesi var gibi düşünelim.
+
+86
+00:10:37,340 --> 00:10:40,340
+Yanında da bir tek bir los değeri yazıyor.
+
+87
+00:10:40,340 --> 00:10:44,340
+O zaman biz burada vanin 100'i bulmak istiyorsak
+
+88
+00:10:44,340 --> 00:10:50,340
+sondan 10.000 yıllıksa bu işte şey oluyor.
+
+89
+00:10:50,340 --> 00:11:03,419
+Silivri buradaki bir bölge.
+
+90
+00:11:03,419 --> 00:11:04,419
+Evet.
+
+91
+00:11:04,419 --> 00:11:07,419
+Orada da şöyle bir durum var elimizde dedik ya
+
+92
+00:11:07,419 --> 00:11:09,419
+tüm depremlerin listesi var gibi aslında.
+
+93
+00:11:09,419 --> 00:11:14,419
+Mesela bir silivriye yakın olanlardan bir tane seçiyorlar.
+
+94
+00:11:14,419 --> 00:11:17,419
+Sonra bir tane prenses adalarına yakın olanlarda.
+
+95
+00:11:17,419 --> 00:11:19,419
+Bir tane de çınarcık.
+
+96
+00:11:19,419 --> 00:11:22,419
+Mesela o yüzden bakarsanız şurada 10 ton periot.
+
+97
+00:11:22,419 --> 00:11:26,419
+Silivri vanin 100 99'e denk gelmiş.
+
+98
+00:11:26,419 --> 00:11:29,419
+Prenses adaları 102'e denk gelmiş.
+
+99
+00:11:29,419 --> 00:11:32,419
+Çınarcık da 120'e denk gelmiş aslında.
+
+100
+00:11:32,419 --> 00:11:38,419
+Yani burada da bir böyle kendi içinde bir yaklaşım yani.
+
+101
+00:11:38,419 --> 00:11:39,419
+Yaklaşım yani.
+
+102
+00:11:39,419 --> 00:11:40,419
+Evet.
+
+103
+00:11:40,419 --> 00:11:49,419
+Sonrasında işte daha şey olan hani burada bu sefer bunların her bir.
+
+104
+00:11:49,419 --> 00:11:56,419
+İşte bu vanin 100 dediği depremin veya tamamının böyle şeylerini vermişler.
+
+105
+00:11:56,419 --> 00:12:03,419
+Bu sefer gerçekten infert pj değil de gerçekten pj değerlerini vermişler hocam.
+
+106
+00:12:03,419 --> 00:12:07,419
+Ama buralarda da şöyle durumlar var.
+
+107
+00:12:07,419 --> 00:12:10,870
+Mesela şuna şey diyorum.
+
+108
+00:12:10,870 --> 00:12:12,940
+Olur ya evet.
+
+109
+00:12:12,940 --> 00:12:15,379
+Yani şey yapmadan.
+
+110
+00:12:15,379 --> 00:12:17,830
+Buyurun siz.
+
+111
+00:12:41,320 --> 00:12:43,320
+Yani bu aslında şey değil.
+
+112
+00:12:43,320 --> 00:12:45,960
+Sonra buraya geliyorsunuz.
+
+113
+00:12:45,960 --> 00:12:46,960
+Burada şey yapıyorsunuz.
+
+114
+00:12:46,960 --> 00:12:49,080
+Şunlar.
+
+115
+00:12:49,080 --> 00:12:52,460
+Historical Earthquakes'in marmara senaryos.
+
+116
+00:12:52,460 --> 00:12:53,460
+Bunlar bizim.
+
+117
+00:12:53,460 --> 00:12:54,460
+Şimdiki.
+
+118
+00:12:54,460 --> 00:12:56,879
+99.
+
+119
+00:12:56,879 --> 00:12:58,879
+USCS çekmem.
+
+120
+00:12:58,879 --> 00:13:02,059
+Option 1.
+
+121
+00:13:02,059 --> 00:13:04,059
+Hakikaten 100 milyon ödüyor.
+
+122
+00:13:04,059 --> 00:13:05,059
+Option 2.
+
+123
+00:13:05,059 --> 00:13:06,059
+150 milyon ödüyor.
+
+124
+00:13:06,059 --> 00:13:07,350
+Option 3.
+
+125
+00:13:07,350 --> 00:13:08,350
+Option 2.
+
+126
+00:13:08,350 --> 00:13:10,350
+3p de 150 milyon ödüyor.
+
+127
+00:13:10,350 --> 00:13:11,350
+Çünkü.
+
+128
+00:13:11,350 --> 00:13:13,350
+Bu kocaman bir depre ve bunun.
+
+129
+00:13:13,350 --> 00:13:22,460
+Yani tüm Türkiye olsa o marmara olsa bile marmara bölgesinde fazla fazla bunu aşan bir şey var.
+
+130
+00:13:22,460 --> 00:13:23,460
+95.
+
+131
+00:13:23,460 --> 00:13:25,490
+90 milyon.
+
+132
+00:13:25,490 --> 00:13:26,620
+Option 2.
+
+133
+00:13:26,620 --> 00:13:27,620
+90 milyon.
+
+134
+00:13:27,620 --> 00:13:28,620
+Option 3.
+
+135
+00:13:28,620 --> 00:13:29,620
+97 ve 97.
+
+136
+00:13:29,620 --> 00:13:30,620
+98 milyon ödüyor.
+
+137
+00:13:30,620 --> 00:13:37,129
+Demek ki birazcık daha marmara bölgesinde dışındaki yerlerden de bir etkin oluyor.
+
+138
+00:13:37,129 --> 00:13:38,129
+Cat mode'da.
+
+139
+00:13:38,129 --> 00:13:39,129
+İyi mi?
+
+140
+00:13:39,129 --> 00:13:44,809
+Ama birazcık marmara bölgesi.
+
+141
+00:13:44,809 --> 00:13:45,809
+Option 1 marmara bölgesi.
+
+142
+00:13:45,809 --> 00:13:54,039
+Şimdi 3p tüm türkler.
+
+143
+00:13:54,039 --> 00:13:57,539
+Cat mode'da.
+
+144
+00:13:57,539 --> 00:14:02,649
+2p c ile azalınca bunlar şey yapıyor.
+
+145
+00:14:02,649 --> 00:14:03,649
+Birazcık aradık.
+
+146
+00:14:03,649 --> 00:14:06,220
+Hakikaten 97.
+
+147
+00:14:06,220 --> 00:14:07,220
+67.
+
+148
+00:14:07,220 --> 00:14:08,220
+Hatırlıyorum.
+
+149
+00:14:08,220 --> 00:14:09,320
+Şekmem.
+
+150
+00:14:09,320 --> 00:14:10,320
+Bu şekmem.
+
+151
+00:14:10,320 --> 00:14:11,320
+11 milyon.
+
+152
+00:14:11,320 --> 00:14:16,320
+Ben demek ki o şekmemin yapmış olduğu yani senin daha önce yapmış olanız derdi.
+
+153
+00:14:16,320 --> 00:14:19,320
+Gene larger component hız alıyor.
+
+154
+00:14:19,320 --> 00:14:20,320
+Evet evet.
+
+155
+00:14:20,320 --> 00:14:23,350
+Option bunu yaptığın zaman marmara'da 6 milyon.
+
+156
+00:14:23,350 --> 00:14:25,350
+Tüm Türkiye olduğu zaman.
+
+157
+00:14:25,350 --> 00:14:26,580
+Yani 6 milyon.
+
+158
+00:14:26,580 --> 00:14:28,580
+Çünkü tüm Türkiye'de oraya dinmek için.
+
+159
+00:14:28,580 --> 00:14:30,580
+Demek ki tüm Türkiye buna iyi misin?
+
+160
+00:14:30,580 --> 00:14:33,250
+Marmara 2025.
+
+161
+00:14:33,250 --> 00:14:35,909
+Şekmem.
+
+162
+00:14:35,909 --> 00:14:36,909
+Bu iyi bir şey ödemiyor.
+
+163
+00:14:36,909 --> 00:14:38,259
+Çınarcık.
+
+164
+00:14:38,259 --> 00:14:39,259
+Bunlar da bizim gerek.
+
+165
+00:14:39,259 --> 00:14:40,259
+Cat mode'un şeyleri.
+
+166
+00:14:40,259 --> 00:14:43,649
+Bunları daha önce sen bunları raporlamıştın.
+
+167
+00:14:43,649 --> 00:14:44,649
+Bunları raporlamıştın.
+
+168
+00:14:44,649 --> 00:14:45,649
+Bunları raporlamıştın.
+
+169
+00:14:45,649 --> 00:14:50,649
+Yani o yüzden burada hatta böyle tek tek sayfalar vesaire her bir event için vardı.
+
+170
+00:14:50,649 --> 00:14:52,649
+Burada sadece özet tabloyu.
+
+171
+00:14:52,649 --> 00:14:55,019
+Evet.
+
+172
+00:14:55,019 --> 00:15:02,019
+Hocam bu da şeyin söylediği yani bu laktının şeylerinde geçiyor bu ifade.
+
+173
+00:15:02,019 --> 00:15:13,090
+Yani aslında şu son 74 yılda yaşanan depremler var işte koca eli ak yazı işte şu bu falan.
+
+174
+00:15:13,090 --> 00:15:23,090
+Bunların tüm oluşturduğu losu bu 74 yıla böldüğümüz zaman oluşan şey aslında yani şu an.
+
+175
+00:15:23,090 --> 00:15:24,090
+Yaşanmış depremler.
+
+176
+00:15:24,090 --> 00:15:29,090
+Yaşanmış depremler üzerinden bir expected dos gibi bir şey aslında yani.
+
+177
+00:15:29,090 --> 00:15:30,090
+Çok kısa vadeli.
+
+178
+00:15:30,090 --> 00:15:34,090
+Ama buna da burn diyorlar yani historical burn diyorlar.
+
+179
+00:15:34,090 --> 00:15:35,440
+Historical burn değil mi?
+
+180
+00:15:35,440 --> 00:15:36,440
+Evet.
+
+181
+00:15:36,440 --> 00:15:38,659
+Taese olarak son iştikler.
+
+182
+00:15:38,659 --> 00:15:39,659
+Aynen.
+
+183
+00:15:39,659 --> 00:15:41,200
+Yüzüze bakıyorlar.
+
+184
+00:15:41,200 --> 00:15:47,669
+Yüzüze yaptığında.
+
+185
+00:15:47,669 --> 00:15:54,230
+Şurada bunlar gelip o peyat yapısından.
+
+186
+00:15:54,230 --> 00:15:55,230
+Aynen aynen.
+
+187
+00:15:55,230 --> 00:15:57,299
+Bu peyat yapısından şey.
+
+188
+00:15:57,299 --> 00:15:58,299
+Evet hocam.
+
+189
+00:15:58,299 --> 00:16:03,419
+Bu arada şöyle şimdi burada az önce şey değil.
+
+190
+00:16:03,419 --> 00:16:11,419
+Bu bir o iki o üçlerin hepsi aslında şey hem marmara için hem tüm portfolio için var.
+
+191
+00:16:11,419 --> 00:16:18,679
+Yani o tüm marmara yok.
+
+192
+00:16:18,679 --> 00:16:29,679
+Yok hocam şey şuradan isterseniz şeyin mailinden ben tekrar bir göstereyim isterseniz.
+
+193
+00:16:29,870 --> 00:16:35,870
+Yani böyle biraz böyle böyle oluyor ama şöyle aslında yani.
+
+194
+00:16:35,870 --> 00:16:42,870
+Option 1, 2, 3, AVB hem marmara hem whole portfolio olarak ayrı ayrı var.
+
+195
+00:16:42,870 --> 00:16:46,019
+Option 3'de 150 milyonlar var.
+
+196
+00:16:46,019 --> 00:16:47,019
+Aynen.
+
+197
+00:16:47,019 --> 00:16:48,019
+Aynen.
+
+198
+00:16:48,019 --> 00:16:53,200
+Option 1 hem Türkiye için tek marmara için.
+
+199
+00:16:53,200 --> 00:16:54,200
+Evet hocam.
+
+200
+00:16:54,200 --> 00:16:55,200
+Aynen.
+
+201
+00:16:55,200 --> 00:16:56,200
+Bu zaman şöyle bir şey.
+
+202
+00:16:56,200 --> 00:17:03,299
+Yani buradaki yani sizin o gösterdiğiniz şeyler ilk aşamada marmara şeylerini gösteriyor.
+
+203
+00:17:03,299 --> 00:17:06,420
+Şu an bunlar marmara.
+
+204
+00:17:06,420 --> 00:17:09,420
+Zaten şey hocam o yani daha doğrusu şöyle.
+
+205
+00:17:09,420 --> 00:17:11,420
+Sonuçta event olduğu için.
+
+206
+00:17:11,420 --> 00:17:18,549
+Eventin şeyler teklifle alakası olmuyor.
+
+207
+00:17:18,549 --> 00:17:22,549
+Bu tüm Türkiye'de olsa şeyde olsa bu eventin dostu bu olacak.
+
+208
+00:17:22,549 --> 00:17:24,549
+Bu şeylerde.
+
+209
+00:17:24,549 --> 00:17:26,549
+Bu optionlarda.
+
+210
+00:17:26,549 --> 00:17:29,670
+Onu demek istiyorum yani.
+
+211
+00:17:29,670 --> 00:17:33,500
+Bunlar marmara dediklerinden.
+
+212
+00:17:33,500 --> 00:17:34,819
+Evet.
+
+213
+00:17:34,819 --> 00:17:36,819
+Peki ben bir şey sorabilir miyim?
+
+214
+00:17:37,819 --> 00:17:42,819
+Yani bu gerçek olmuş depremlerin hasarlarını 74'leri bölüyorlar.
+
+215
+00:17:42,819 --> 00:17:47,549
+Gerçek olmuş depremleri.
+
+216
+00:17:47,549 --> 00:17:53,549
+Yani gerçekleştirdiğinin ak yazı Kocaeli 99 filan marmara 2025.
+
+217
+00:17:53,549 --> 00:17:58,710
+Bunların olmuş gerçekleşmiş hasarlarını bölüyorlar.
+
+218
+00:17:58,710 --> 00:18:00,710
+Yoksa şunu mu yapıyorlar?
+
+219
+00:18:00,710 --> 00:18:03,319
+USTS'i alıyorlar.
+
+220
+00:18:03,319 --> 00:18:05,319
+Bu şimdi de 100 ödemiş.
+
+221
+00:18:05,319 --> 00:18:06,319
+Evet evet.
+
+222
+00:18:06,319 --> 00:18:08,420
+Orada 6 ödemiş.
+
+223
+00:18:08,420 --> 00:18:10,539
+Marmara'daki bir şey ödemiş.
+
+224
+00:18:10,539 --> 00:18:12,539
+O zaman 100 arada 6.
+
+225
+00:18:12,539 --> 00:18:15,700
+74 mi ödemiş?
+
+226
+00:18:15,700 --> 00:18:17,700
+Evet evet hocam.
+
+227
+00:18:17,700 --> 00:18:19,700
+Yani aslında 10'a tekabil ediyor.
+
+228
+00:18:19,700 --> 00:18:21,700
+Yani şey değil.
+
+229
+00:18:21,700 --> 00:18:27,700
+O depremin gerçekten sektöre bıraktığı hasarı falan gibi bir şey değil yani.
+
+230
+00:18:27,700 --> 00:18:29,700
+Payout'tan yine aynen.
+
+231
+00:18:29,700 --> 00:18:32,789
+Ama kendi hesapları doğru düşünüyor.
+
+232
+00:18:32,789 --> 00:18:35,789
+O da şey... Ay yani ShakeMap sonuçta şey diyor.
+
+233
+00:18:35,789 --> 00:18:38,789
+Biz bunu yap, şey ShakeMap'i bazı alacağımız için.
+
+234
+00:18:38,789 --> 00:18:41,789
+ShakeMap'in şey belli ve PJ'leri.
+
+235
+00:18:41,789 --> 00:18:42,789
+PJ'leri belli.
+
+236
+00:18:42,789 --> 00:18:44,789
+Payout da belli.
+
+237
+00:18:44,789 --> 00:18:46,789
+O yüzden bunu şey yapıyorlar.
+
+238
+00:18:46,789 --> 00:18:50,069
+İşte oradan hesaplıyorlar yani.
+
+239
+00:18:50,069 --> 00:18:53,069
+74 yılda acaba şey mi diyeceğim?
+
+240
+00:18:53,069 --> 00:18:54,069
+Değil galiba.
+
+241
+00:18:54,069 --> 00:18:58,069
+1960 şeyliği 70 koysam bu baya bir şey yani.
+
+242
+00:18:58,069 --> 00:19:03,069
+Kocağım şeymiş gönen 1953 depremi aslında başlıyor.
+
+243
+00:19:03,069 --> 00:19:05,069
+Başlıyor.
+
+244
+00:19:05,069 --> 00:19:09,069
+Burada o yok da şeyin kendi listesinde var.
+
+245
+00:19:09,069 --> 00:19:12,579
+Laktın'ın kendi listesinde var.
+
+246
+00:19:12,579 --> 00:19:15,059
+10.000 yıl içinde.
+
+247
+00:19:15,059 --> 00:19:19,450
+Ondan sonra şimdi sen şöyle bir şey yapıyorsun.
+
+248
+00:19:19,450 --> 00:19:23,960
+10.000 yıl için bunlar Catmode ve Laktın.
+
+249
+00:19:23,960 --> 00:19:30,960
+Yani bu sefer şu 11'den itibaren stokastik analizlere geçiyoruz hocam.
+
+250
+00:19:30,960 --> 00:19:32,180
+Evet.
+
+251
+00:19:32,180 --> 00:19:36,180
+Şimdi burada benim anladığım bir premium.
+
+252
+00:19:36,180 --> 00:19:38,339
+Bunlar premiumlar zaten.
+
+253
+00:19:38,339 --> 00:19:41,049
+Marmara olduğu var.
+
+254
+00:19:41,049 --> 00:19:42,049
+Marmara olduğu var.
+
+255
+00:19:42,049 --> 00:19:43,660
+Değil mi?
+
+256
+00:19:43,660 --> 00:19:44,660
+Evet hocam.
+
+257
+00:19:44,660 --> 00:19:45,660
+Tekstamlı.
+
+258
+00:19:45,660 --> 00:19:49,660
+İlsel Catmode'un 10.000 yılı Katalon'ı alıyorsun.
+
+259
+00:19:49,660 --> 00:19:54,690
+Ondan sonra orada gene bu payout yapısını kullanıyorsun.
+
+260
+00:19:54,690 --> 00:19:59,069
+O payout yapısına göre yine her bir deprem için.
+
+261
+00:19:59,069 --> 00:20:01,069
+Bizim Katalon'taki her bir deprem için.
+
+262
+00:20:01,069 --> 00:20:03,069
+Bir şey buluyorsun.
+
+263
+00:20:03,069 --> 00:20:06,069
+Ve ondan sonra onu 11'e bölüyorsun.
+
+264
+00:20:06,069 --> 00:20:08,069
+O da expected payout.
+
+265
+00:20:08,069 --> 00:20:11,000
+Aynen hocam öyle.
+
+266
+00:20:11,000 --> 00:20:12,000
+Evet.
+
+267
+00:20:12,000 --> 00:20:15,000
+Burada bir anayazda şöyle bir şey var.
+
+268
+00:20:15,000 --> 00:20:17,000
+Anlaşma hükümlerini geçerli kılıyorsun.
+
+269
+00:20:17,000 --> 00:20:19,000
+Yani 100 milyon değil mi?
+
+270
+00:20:19,000 --> 00:20:20,000
+Tabii.
+
+271
+00:20:20,000 --> 00:20:23,000
+500'ü veya 150'yi uyguluyorum her şeyinde.
+
+272
+00:20:23,000 --> 00:20:26,000
+Ondan sonra diyorsun ki.
+
+273
+00:20:26,000 --> 00:20:31,000
+Ortalama da benim payout'um 700.000 euro.
+
+274
+00:20:31,000 --> 00:20:33,000
+235 şey veriyorsun.
+
+275
+00:20:33,000 --> 00:20:36,000
+Yani oradaki her 1 euro'ya karşılık.
+
+276
+00:20:36,000 --> 00:20:40,000
+Türkiye süresi 336 euro.
+
+277
+00:20:40,000 --> 00:20:41,000
+Parayı veriyorsun.
+
+278
+00:20:41,000 --> 00:20:42,000
+Evet hocam.
+
+279
+00:20:42,000 --> 00:20:43,000
+Evet hocam.
+
+280
+00:20:43,000 --> 00:20:45,000
+Zatkının eğerinkine gidiyorsun.
+
+281
+00:20:45,000 --> 00:20:47,000
+Bir tek zaten şey için.
+
+282
+00:20:47,000 --> 00:20:49,380
+Şu opsiyon anladığım verilmiş.
+
+283
+00:20:49,380 --> 00:20:50,380
+Aynen.
+
+284
+00:20:50,380 --> 00:20:51,380
+Bir tek bu elimizde var hocam.
+
+285
+00:20:51,380 --> 00:20:52,380
+Evet.
+
+286
+00:20:52,380 --> 00:20:55,380
+Bunu verdiğin zaman diyor ki o da.
+
+287
+00:20:55,380 --> 00:20:59,380
+Her 1 euro'ya karşılık 2.67 euro.
+
+288
+00:20:59,380 --> 00:21:02,180
+Para şey yapıyor.
+
+289
+00:21:02,180 --> 00:21:03,180
+Evet hocam.
+
+290
+00:21:03,180 --> 00:21:06,309
+Şimdi buradan da şimdi şu da ket mol.
+
+291
+00:21:06,309 --> 00:21:08,309
+Chances of a payout ne yiyor.
+
+292
+00:21:08,309 --> 00:21:11,380
+Ondan sonra sen anladığın benim şöyle bir şey yapıyorsun.
+
+293
+00:21:11,380 --> 00:21:17,019
+Bu 60.000 euro'yu.
+
+294
+00:21:17,019 --> 00:21:19,019
+O senin bir CDF'in var.
+
+295
+00:21:19,019 --> 00:21:20,140
+Aynen öyle hocam.
+
+296
+00:21:20,140 --> 00:21:22,140
+Bu CDF'te bulduğunda.
+
+297
+00:21:22,140 --> 00:21:27,140
+Yani 700.000 euro'un aşılma ihtimali bulduğunda.
+
+298
+00:21:27,140 --> 00:21:28,849
+Değil mi?
+
+299
+00:21:30,259 --> 00:21:33,259
+Yok bu tam öyle değil de şeyden hocam.
+
+300
+00:21:33,259 --> 00:21:36,259
+Mesela yine her bir yıl için düşünelim.
+
+301
+00:21:36,259 --> 00:21:38,259
+Hani ket mod katalo elimizde var.
+
+302
+00:21:38,259 --> 00:21:39,259
+Evet.
+
+303
+00:21:39,259 --> 00:21:42,259
+Tüm yılların yanına şey yazıyorum.
+
+304
+00:21:42,259 --> 00:21:45,259
+Toplam expected payout'u yazıyorum.
+
+305
+00:21:45,259 --> 00:21:49,420
+Tüm depremlerin sonuçlarını elde ettikten sonra.
+
+306
+00:21:49,420 --> 00:21:50,420
+Sonra diyorum ki.
+
+307
+00:21:50,420 --> 00:21:53,420
+Bakayım 10.000 yıl içerisinde toplam.
+
+308
+00:21:53,420 --> 00:21:56,420
+Yani 10.000 yılın %2.3'ünde şey olmuş.
+
+309
+00:21:57,420 --> 00:22:00,420
+700.000 euro aşılmış ya.
+
+310
+00:22:00,420 --> 00:22:03,420
+Yok yani 700.000 euro değil.
+
+311
+00:22:03,420 --> 00:22:12,180
+O aslında ortalama yani o aile gibi oluyor hocam.
+
+312
+00:22:12,180 --> 00:22:13,180
+Yani 700.000.
+
+313
+00:22:13,180 --> 00:22:14,180
+600.000.
+
+314
+00:22:14,180 --> 00:22:15,180
+Aynı 600.000 o aile gibi.
+
+315
+00:22:15,180 --> 00:22:16,180
+O aile oluyor.
+
+316
+00:22:16,180 --> 00:22:19,180
+Şeyde yani şu alttaki 2.3'de.
+
+317
+00:22:19,180 --> 00:22:23,180
+5 ve 105 arasını ödeyecek ya bu şey.
+
+318
+00:22:23,180 --> 00:22:24,180
+Buyurun.
+
+319
+00:22:24,180 --> 00:22:25,309
+Evet.
+
+320
+00:22:25,309 --> 00:22:26,309
+105 arasını ödeyecek.
+
+321
+00:22:27,309 --> 00:22:33,500
+Herhangi bir şekilde 5'i geçme olasılığı aslında.
+
+322
+00:22:33,500 --> 00:22:35,599
+Boyun beşi geçme olasın.
+
+323
+00:22:35,599 --> 00:22:36,599
+Evet.
+
+324
+00:22:36,599 --> 00:22:39,599
+5'i geçme olasın.
+
+325
+00:22:39,599 --> 00:22:40,599
+Tabii ödediğini geçme olasın.
+
+326
+00:22:40,599 --> 00:22:55,599
+Yani herhangi bir x¢ bir ödeme olasılığı aslında.
+
+327
+00:22:55,599 --> 00:22:57,599
+40 yılı törpüriyle dekabı ettim.
+
+328
+00:22:57,599 --> 00:23:00,599
+Aynen hocam yani zaten birimizin şeyi.
+
+329
+00:23:00,599 --> 00:23:03,599
+43 yılda bir kere geçecek bu 5 milyon yılı için.
+
+330
+00:23:03,599 --> 00:23:05,599
+Eğer bu hayat yapısından bir şey yaparsın.
+
+331
+00:23:05,599 --> 00:23:08,599
+Aynısın diyorsun eğer bence olsun bu sefer
+
+332
+00:23:08,599 --> 00:23:11,980
+tersten gidersem diyorsun
+
+333
+00:23:14,269 --> 00:23:17,500
+100 yıldır törpüriyle
+
+334
+00:23:17,500 --> 00:23:19,500
+250 yılı törpüriyle
+
+335
+00:23:19,500 --> 00:23:22,500
+bu 5 milyon değil 19,5 milyonla
+
+336
+00:23:22,500 --> 00:23:25,500
+77,2 milyon yürü olacak.
+
+337
+00:23:25,500 --> 00:23:27,500
+Karşılık geliyor evet.
+
+338
+00:23:30,880 --> 00:23:33,880
+Bir sonraki figürde de onun şeyi de var da.
+
+339
+00:23:33,880 --> 00:23:35,880
+Şimdi bu evet ben burada
+
+340
+00:23:35,880 --> 00:23:38,880
+şu tamam şunu hadi 5 milyon verin
+
+341
+00:23:38,880 --> 00:23:41,880
+şunu yaptığım vakit
+
+342
+00:23:41,880 --> 00:23:43,880
+yani şunu yaptığım vakit
+
+343
+00:23:43,880 --> 00:23:45,880
+burada verilen mesajı tam olarak
+
+344
+00:23:45,880 --> 00:23:47,880
+kestiremedin yani
+
+345
+00:23:47,880 --> 00:23:49,880
+şöyle mesajım veriyorum
+
+346
+00:23:49,880 --> 00:23:51,880
+sen 5 milyon retention
+
+347
+00:23:51,880 --> 00:23:53,880
+yani kendini de tutun
+
+348
+00:23:53,880 --> 00:23:55,880
+100 milyon
+
+349
+00:23:55,880 --> 00:23:57,880
+limit aldığım vakit yani
+
+350
+00:23:57,880 --> 00:23:59,880
+ödeme aldığım vakit
+
+351
+00:23:59,880 --> 00:24:04,549
+43 yılda en az 1 kere açılacak
+
+352
+00:24:04,549 --> 00:24:06,549
+burada 100 yılda 250 yıl
+
+353
+00:24:06,549 --> 00:24:08,549
+yani niyet bir kıstası oluyor
+
+354
+00:24:08,549 --> 00:24:10,549
+19,3 milyon, 77 milyonun
+
+355
+00:24:10,549 --> 00:24:12,619
+ödemi ne oluyor?
+
+356
+00:24:12,619 --> 00:24:14,619
+Ya açıkçası omlardan
+
+357
+00:24:14,619 --> 00:24:16,619
+bu sigortacılıkta
+
+358
+00:24:16,619 --> 00:24:18,619
+genel konvansiyon ellerde kullanılan
+
+359
+00:24:18,619 --> 00:24:20,619
+parametreler ya hocam
+
+360
+00:24:20,619 --> 00:24:22,619
+o yüzden ama ya ben açıkçası
+
+361
+00:24:22,619 --> 00:24:24,619
+satırını da
+
+362
+00:24:24,619 --> 00:24:26,619
+karşıya vermesek
+
+363
+00:24:26,619 --> 00:24:28,619
+ben bunu bunlara koydum ama
+
+364
+00:24:28,619 --> 00:24:30,619
+biz zaten şu üsttekilere
+
+365
+00:24:30,619 --> 00:24:32,619
+anlatsak bence yeter diye düşünüyorum
+
+366
+00:24:32,619 --> 00:24:34,619
+şu alttaki 2 satırı
+
+367
+00:24:34,619 --> 00:24:36,619
+özellikle
+
+368
+00:24:36,619 --> 00:24:38,619
+chance of payout yine yeri
+
+369
+00:24:38,619 --> 00:24:40,619
+bir yeri
+
+370
+00:24:40,619 --> 00:24:42,619
+hatta bir sonraki sunum
+
+371
+00:24:42,619 --> 00:24:44,619
+ben şu 13 de mesela kaldıracaktım
+
+372
+00:24:44,619 --> 00:24:46,619
+ama dedim ki sonuçta size atıyorum
+
+373
+00:24:46,619 --> 00:24:48,619
+yani şey
+
+374
+00:24:48,619 --> 00:24:50,619
+bu da aslında şey o bahsettiğimiz
+
+375
+00:24:50,619 --> 00:24:52,619
+işte şey olayı
+
+376
+00:24:52,619 --> 00:24:54,710
+ee
+
+377
+00:24:54,710 --> 00:24:56,710
+yani o CDF'i aslında
+
+378
+00:24:56,710 --> 00:24:58,710
+ve return periodlar cinsinde
+
+379
+00:24:58,710 --> 00:25:00,710
+zaten o az önceki şeyler de buradan çıkıyor
+
+380
+00:25:00,710 --> 00:25:02,710
+evet buradan çıkıyor ama
+
+381
+00:25:02,710 --> 00:25:04,710
+bence hakikaten burada 12'in
+
+382
+00:25:04,710 --> 00:25:06,710
+sonraki satırını ve 13'ünsün
+
+383
+00:25:06,710 --> 00:25:08,710
+zaten
+
+384
+00:25:08,710 --> 00:25:10,710
+bence daha iyi olur diye düşünüyorum
+
+385
+00:25:10,710 --> 00:25:12,740
+ya ben aynen
+
+386
+00:25:12,740 --> 00:25:14,740
+biraz kendimiz şey yaparken
+
+387
+00:25:14,740 --> 00:25:16,740
+diye
+
+388
+00:25:16,740 --> 00:25:18,740
+bunlar aslında çok kıymetli şey
+
+389
+00:25:18,740 --> 00:25:20,740
+çok güzel oldu
+
+390
+00:25:20,740 --> 00:25:22,740
+işte bunlar da böyle bir yazılar falan çıkarsam
+
+391
+00:25:22,740 --> 00:25:24,740
+o kadar uzmanı tüm bunlar
+
+392
+00:25:24,740 --> 00:25:28,150
+yani bunlar da kaç kişi biliyor bilmiyorum
+
+393
+00:25:28,150 --> 00:25:30,819
+asla bilmiyorum
+
+394
+00:25:30,819 --> 00:25:32,819
+şimdi sonra şurası
+
+395
+00:25:32,819 --> 00:25:34,819
+şurası extra premium
+
+396
+00:25:34,819 --> 00:25:37,019
+gains extra expected
+
+397
+00:25:37,019 --> 00:25:39,019
+payout
+
+398
+00:25:39,019 --> 00:25:41,019
+yani şimdi bunu ben tabi şey
+
+399
+00:25:41,019 --> 00:25:43,019
+extra premium'la neyi ifade ettiğin tam
+
+400
+00:25:43,019 --> 00:25:45,019
+anlamını yani şey de
+
+401
+00:25:45,019 --> 00:25:47,430
+şey de mi demek istiyorsun
+
+402
+00:25:47,430 --> 00:25:49,430
+100 milyon var bir de 150 milyon var
+
+403
+00:25:49,430 --> 00:25:51,430
+5g var 0.30g var
+
+404
+00:25:51,430 --> 00:25:53,430
+bunlar da bir extra premium'lar olmuş
+
+405
+00:25:53,430 --> 00:25:55,430
+evet hocam
+
+406
+00:25:55,430 --> 00:25:57,430
+burada da şey
+
+407
+00:25:57,430 --> 00:25:59,430
+şey basalırsak
+
+408
+00:25:59,430 --> 00:26:01,430
+aslında bir tanesini
+
+409
+00:26:01,430 --> 00:26:03,430
+basalıyorum
+
+410
+00:26:03,430 --> 00:26:05,430
+ona göre premium
+
+411
+00:26:05,430 --> 00:26:07,430
+ma karşılık
+
+412
+00:26:07,430 --> 00:26:09,430
+şey
+
+413
+00:26:09,430 --> 00:26:12,619
+ne olmadı
+
+414
+00:26:12,619 --> 00:26:14,619
+pirime karşılık
+
+415
+00:26:14,619 --> 00:26:17,190
+expected payout
+
+416
+00:26:17,190 --> 00:26:19,190
+çünkü bizim için
+
+417
+00:26:19,190 --> 00:26:21,190
+şey olması gerekiyor
+
+418
+00:26:21,190 --> 00:26:23,190
+yani gerekiyor değil de
+
+419
+00:26:23,190 --> 00:26:25,190
+enkarlısı expected payout
+
+420
+00:26:25,190 --> 00:26:27,190
+pirime
+
+421
+00:26:27,190 --> 00:26:29,420
+yakın olması olur yani
+
+422
+00:26:29,420 --> 00:26:31,420
+evet evet
+
+423
+00:26:31,420 --> 00:26:33,420
+şu düşey aks burada
+
+424
+00:26:33,420 --> 00:26:35,930
+expected payout olmuyor galiba
+
+425
+00:26:35,930 --> 00:26:37,930
+burada premium extra
+
+426
+00:26:37,930 --> 00:26:41,559
+extra premium oluyor
+
+427
+00:26:41,559 --> 00:26:43,559
+200 bin kava
+
+428
+00:26:43,559 --> 00:26:45,559
+şimdi
+
+429
+00:26:45,559 --> 00:26:47,559
+0.3g yaparsan
+
+430
+00:26:47,559 --> 00:26:50,099
+100 milyon
+
+431
+00:26:50,099 --> 00:26:52,839
+bu şey de
+
+432
+00:26:52,839 --> 00:26:54,839
+yalnız 0.3g
+
+433
+00:26:54,839 --> 00:26:57,420
+yaptığım zaman
+
+434
+00:26:57,420 --> 00:26:59,420
+200 bin
+
+435
+00:26:59,420 --> 00:27:01,900
+euro fazla
+
+436
+00:27:01,900 --> 00:27:04,150
+ediyor
+
+437
+00:27:04,150 --> 00:27:06,150
+200,000
+
+438
+00:27:06,150 --> 00:27:08,440
+şey
+
+439
+00:27:08,440 --> 00:27:10,440
+more premium for
+
+440
+00:27:10,440 --> 00:27:12,440
+62,000
+
+441
+00:27:12,440 --> 00:27:14,569
+euro
+
+442
+00:27:14,569 --> 00:27:16,890
+more expected payout
+
+443
+00:27:16,890 --> 00:27:18,890
+şuradaki tabloyu
+
+444
+00:27:18,890 --> 00:27:20,890
+başka şekilde
+
+445
+00:27:20,890 --> 00:27:23,910
+çünkü burada primler var
+
+446
+00:27:23,910 --> 00:27:26,230
+evet
+
+447
+00:27:26,230 --> 00:27:28,230
+buradaki primlerin
+
+448
+00:27:28,230 --> 00:27:30,230
+100,000 euro
+
+449
+00:27:30,230 --> 00:27:32,230
+da ondan sonra
+
+450
+00:27:32,230 --> 00:27:34,230
+bu zaten bazımız gibi hocam yani
+
+451
+00:27:34,230 --> 00:27:36,230
+100,000 euro baz
+
+452
+00:27:36,230 --> 00:27:38,230
+hafif 50 şurada
+
+453
+00:27:38,230 --> 00:27:40,230
+350,000
+
+454
+00:27:40,230 --> 00:27:42,940
+2,350
+
+455
+00:27:42,940 --> 00:27:44,940
+250'ye mesela çıkıyor
+
+456
+00:27:44,940 --> 00:27:46,940
+o 3a'da
+
+457
+00:27:46,940 --> 00:27:48,940
+evet çünkü 100 milyon
+
+458
+00:27:48,940 --> 00:27:51,029
+yalnız şey
+
+459
+00:27:51,029 --> 00:27:53,029
+değişiyor
+
+460
+00:27:53,029 --> 00:27:55,029
+şarjımı takayım
+
+461
+00:27:55,029 --> 00:27:57,029
+200,000 euro ekstra
+
+462
+00:27:57,029 --> 00:27:59,029
+kaza premium
+
+463
+00:27:59,029 --> 00:28:01,029
+ama expected payout
+
+464
+00:28:01,029 --> 00:28:03,029
+700,000'den
+
+465
+00:28:03,029 --> 00:28:05,029
+761,000'e çıkıyor
+
+466
+00:28:05,029 --> 00:28:07,029
+aynı
+
+467
+00:28:07,029 --> 00:28:09,029
+evet tamam
+
+468
+00:28:09,029 --> 00:28:11,029
+yani şuradaki tabloyu
+
+469
+00:28:11,029 --> 00:28:13,029
+grafik
+
+470
+00:28:13,029 --> 00:28:15,029
+bunların tamamı orada aslında çıkarılma
+
+471
+00:28:15,029 --> 00:28:17,029
+yani eğer
+
+472
+00:28:17,029 --> 00:28:19,029
+kafı karıştırıcı olur derseniz
+
+473
+00:28:19,029 --> 00:28:21,029
+da uçurabiliriz yani
+
+474
+00:28:21,029 --> 00:28:23,029
+bu güzel bir şey
+
+475
+00:28:23,029 --> 00:28:25,029
+yani sen diyorsun ki abi
+
+476
+00:28:25,029 --> 00:28:27,029
+200,000 daha fazla diyorsun
+
+477
+00:28:27,029 --> 00:28:29,029
+kazanımın 60,000 euro
+
+478
+00:28:29,029 --> 00:28:31,029
+evet aynı özet olarak
+
+479
+00:28:31,029 --> 00:28:33,029
+71,000 euro kazanıyorsun
+
+480
+00:28:33,029 --> 00:28:35,029
+diğerinde sekterli 150,000
+
+481
+00:28:35,029 --> 00:28:37,029
+yani diyorsun ki 875,000 euro
+
+482
+00:28:37,029 --> 00:28:39,029
+fazla diyorsun ama
+
+483
+00:28:39,029 --> 00:28:41,029
+kazanımın yalnız 124,000 euro
+
+484
+00:28:41,029 --> 00:28:43,029
+yani bu şeylere gülüm
+
+485
+00:28:43,029 --> 00:28:45,029
+yani onları da söylüyorsun
+
+486
+00:28:45,029 --> 00:28:47,029
+onları söylüyorsun
+
+487
+00:28:47,029 --> 00:28:49,289
+o bir şey
+
+488
+00:28:49,289 --> 00:28:51,670
+o nasıl burada da
+
+489
+00:28:51,670 --> 00:28:55,240
+bu sefer
+
+490
+00:28:55,240 --> 00:28:57,240
+option 1'de
+
+491
+00:28:57,240 --> 00:28:59,369
+0,56 milyon
+
+492
+00:28:59,369 --> 00:29:01,369
+daha 0,70 milyon
+
+493
+00:29:01,369 --> 00:29:03,369
+bu hocam bizim şey olayını
+
+494
+00:29:03,369 --> 00:29:05,369
+hani şu bir şey
+
+495
+00:29:05,369 --> 00:29:07,369
+işte shakemap
+
+496
+00:29:07,369 --> 00:29:09,369
+rotli 50'den
+
+497
+00:29:09,369 --> 00:29:11,369
+şeye çekmemizi
+
+498
+00:29:11,369 --> 00:29:13,369
+çekmezsek 0,56
+
+499
+00:29:13,369 --> 00:29:15,690
+oluyordu
+
+500
+00:29:15,690 --> 00:29:17,690
+1.1'le
+
+501
+00:29:17,690 --> 00:29:19,690
+0,70'miş oluyor
+
+502
+00:29:19,690 --> 00:29:23,220
+expected loss
+
+503
+00:29:23,220 --> 00:29:25,220
+aynı
+
+504
+00:29:25,220 --> 00:29:27,259
+payout loss
+
+505
+00:29:27,259 --> 00:29:29,259
+aynı
+
+506
+00:29:29,259 --> 00:29:31,259
+laktında 0,88 diyor kendi şeyinde
+
+507
+00:29:31,259 --> 00:29:33,700
+tamam
+
+508
+00:29:33,700 --> 00:29:35,700
+peki abi o zaman şimdi 69,699
+
+509
+00:29:35,700 --> 00:29:37,740
+kim abi
+
+510
+00:29:37,740 --> 00:29:39,740
+1,3
+
+511
+00:29:39,740 --> 00:29:41,740
+şey digit 1,2
+
+512
+00:29:41,740 --> 00:29:43,740
+2,6
+
+513
+00:29:43,740 --> 00:29:45,740
+50,61'den
+
+514
+00:29:45,740 --> 00:29:47,740
+bu yani diyorsun ki
+
+515
+00:29:47,740 --> 00:29:49,740
+şimdi bir önceki şey de
+
+516
+00:29:54,359 --> 00:29:56,359
+medyanı kullanıyordum
+
+517
+00:29:56,359 --> 00:29:58,390
+medyan kullansaydım
+
+518
+00:29:58,390 --> 00:30:00,390
+şu grileri kullanacaktım
+
+519
+00:30:00,390 --> 00:30:02,390
+bu da tabi şu anda
+
+520
+00:30:02,390 --> 00:30:04,390
+muhteşem detaylı bilgi ama değil mi
+
+521
+00:30:04,390 --> 00:30:06,390
+ya evet
+
+522
+00:30:06,390 --> 00:30:08,390
+yani bunlar bizim için
+
+523
+00:30:08,390 --> 00:30:10,390
+önemli şeyler ama yani
+
+524
+00:30:10,390 --> 00:30:12,390
+hani 1.12'le büyütmenin
+
+525
+00:30:12,390 --> 00:30:14,390
+yani 1.11'le büyütmenin
+
+526
+00:30:14,390 --> 00:30:16,390
+hesaplardaki farkını
+
+527
+00:30:16,390 --> 00:30:18,390
+soymuyoruz
+
+528
+00:30:18,390 --> 00:30:20,390
+işimiz gibi buluyorsun
+
+529
+00:30:20,390 --> 00:30:22,390
+yani karşı taraf
+
+530
+00:30:22,390 --> 00:30:24,390
+buradan bir çıkarım
+
+531
+00:30:24,390 --> 00:30:26,390
+pek yapmaz yani aslında
+
+532
+00:30:26,390 --> 00:30:28,390
+yapmaz yani daha doğrusu
+
+533
+00:30:28,390 --> 00:30:30,390
+bunlara çok bakmıyor
+
+534
+00:30:30,390 --> 00:30:32,420
+yani ben
+
+535
+00:30:32,420 --> 00:30:34,420
+kendim için bunları bir işaretliyim
+
+536
+00:30:34,420 --> 00:30:36,420
+ben de not alıyorum hocam
+
+537
+00:30:36,420 --> 00:30:38,420
+böyle birkaç şey
+
+538
+00:30:38,420 --> 00:30:40,420
+hani onları da şey yaparım
+
+539
+00:30:40,420 --> 00:30:43,160
+güncelleyip size
+
+540
+00:30:43,160 --> 00:30:45,160
+sağolsun
+
+541
+00:30:45,160 --> 00:30:47,160
+şu da
+
+542
+00:30:47,160 --> 00:31:06,700
+aynı şey
+
+543
+00:31:06,700 --> 00:31:09,109
+sonra
+
+544
+00:31:09,109 --> 00:31:11,109
+şimdi bu marmara
+
+545
+00:31:11,109 --> 00:31:13,109
+onun şeyiydi
+
+546
+00:31:13,109 --> 00:31:15,109
+16'dan itibaren de hocam
+
+547
+00:31:15,109 --> 00:31:17,109
+şey geliyor yani
+
+548
+00:31:17,109 --> 00:31:19,109
+12.slite'ın benzeri
+
+549
+00:31:19,109 --> 00:31:21,109
+bu sefer tüm türkiye portuyu için var
+
+550
+00:31:21,109 --> 00:31:23,109
+17.slite
+
+551
+00:31:23,109 --> 00:31:25,109
+evet tüm türkiye portuyu için var
+
+552
+00:31:25,109 --> 00:31:27,109
+burada da sen yine
+
+553
+00:31:27,109 --> 00:31:29,109
+burada yine şey yapıyorsun
+
+554
+00:31:29,109 --> 00:31:31,109
+aslında burada
+
+555
+00:31:31,109 --> 00:31:33,109
+ilk 2 sayfadaki özetin
+
+556
+00:31:33,109 --> 00:31:35,109
+açıklaması gibi bir şey oluyor
+
+557
+00:31:35,109 --> 00:31:37,849
+yani burada şunlar
+
+558
+00:31:37,849 --> 00:31:39,849
+daha düşük
+
+559
+00:31:39,849 --> 00:31:42,650
+aynen
+
+560
+00:31:42,650 --> 00:31:44,650
+burada yine tabi şu alttaki 3 satırı
+
+561
+00:31:44,650 --> 00:31:46,650
+falan kaldırabilir
+
+562
+00:31:46,650 --> 00:31:48,650
+yani bunları toparlarım
+
+563
+00:31:48,650 --> 00:31:50,650
+yani bence
+
+564
+00:31:50,650 --> 00:31:52,650
+bunlar çok fazla şey yapmıyor
+
+565
+00:31:52,650 --> 00:31:55,609
+yani hem bizim
+
+566
+00:31:55,609 --> 00:31:57,609
+catmod modellemesinin
+
+567
+00:31:57,609 --> 00:31:59,609
+mesela
+
+568
+00:31:59,609 --> 00:32:01,609
+1.76 tıvermiş
+
+569
+00:32:01,609 --> 00:32:03,609
+opsiyon 1'de bizim expected
+
+570
+00:32:03,609 --> 00:32:05,609
+e yardı zaten
+
+571
+00:32:05,609 --> 00:32:07,609
+2.23 vermiş
+
+572
+00:32:07,609 --> 00:32:09,609
+biz 1.75 vermişiz
+
+573
+00:32:09,609 --> 00:32:11,609
+o 3 adı onlarda 2.01 vermiş
+
+574
+00:32:11,609 --> 00:32:13,609
+diğerleriyle karşılaştırdığımız zaman
+
+575
+00:32:13,609 --> 00:32:15,609
+her anlamda
+
+576
+00:32:15,609 --> 00:32:17,609
+şey bu tüm türkiye
+
+577
+00:32:17,609 --> 00:32:19,609
+daha makul oluyor
+
+578
+00:32:19,609 --> 00:32:21,859
+belki
+
+579
+00:32:21,859 --> 00:32:23,859
+yani
+
+580
+00:32:23,859 --> 00:32:25,859
+adamın her bir yürüsüne karşılık
+
+581
+00:32:25,859 --> 00:32:27,859
+1.75 yöre demek
+
+582
+00:32:27,859 --> 00:32:29,859
+yani daha şey oluyor
+
+583
+00:32:29,859 --> 00:32:31,859
+10 gene de
+
+584
+00:32:31,859 --> 00:32:33,859
+daha makul diyoruz
+
+585
+00:32:33,859 --> 00:32:35,990
+yani adam aslında yılda
+
+586
+00:32:35,990 --> 00:32:38,150
+böyle bir şey için
+
+587
+00:32:38,150 --> 00:32:40,150
+mesela biz şöyle bir şey düşündüm ben
+
+588
+00:32:40,150 --> 00:32:42,150
+şimdi
+
+589
+00:32:42,150 --> 00:32:44,700
+hani bunu ben şey yapsam
+
+590
+00:32:44,700 --> 00:32:46,700
+adama
+
+591
+00:32:46,700 --> 00:32:48,700
+1.1.1.75 yerine
+
+592
+00:32:48,700 --> 00:32:50,730
+mesela 1.30'u göstersem
+
+593
+00:32:50,730 --> 00:32:52,730
+herif muhteşem bir kâr
+
+594
+00:32:52,730 --> 00:32:54,730
+bir ürün geliştirmiş olur değil mi
+
+595
+00:32:54,730 --> 00:32:56,730
+mesela karşı tarafa
+
+596
+00:32:56,730 --> 00:32:58,730
+söyleyeyim ki
+
+597
+00:32:58,730 --> 00:33:01,180
+evet hocam bir de bence
+
+598
+00:33:01,180 --> 00:33:03,180
+şey vurgulama önemli
+
+599
+00:33:03,180 --> 00:33:05,180
+bunlar genelde rayton line
+
+600
+00:33:05,180 --> 00:33:07,180
+denen parametreye bakıyorlar
+
+601
+00:33:07,180 --> 00:33:09,180
+muadis kasetmişsin
+
+602
+00:33:09,180 --> 00:33:11,180
+aslında rayton line
+
+603
+00:33:11,180 --> 00:33:13,180
+bir anlamda
+
+604
+00:33:13,180 --> 00:33:15,180
+özellikli limit
+
+605
+00:33:15,180 --> 00:33:17,180
+derden dolayı şey oluyor
+
+606
+00:33:17,180 --> 00:33:19,180
+biraz
+
+607
+00:33:19,180 --> 00:33:21,180
+çok anlamlı olmayabiliyor
+
+608
+00:33:21,180 --> 00:33:23,180
+yani
+
+609
+00:33:23,180 --> 00:33:25,180
+bu da gösteriyor bize
+
+610
+00:33:25,180 --> 00:33:27,369
+rayton line şey
+
+611
+00:33:27,369 --> 00:33:29,369
+prim
+
+612
+00:33:29,369 --> 00:33:31,369
+böyle limit
+
+613
+00:33:31,369 --> 00:33:33,460
+prim böyle limit
+
+614
+00:33:33,460 --> 00:33:35,460
+evet yani
+
+615
+00:33:35,460 --> 00:33:37,460
+ama şöyle senin ürünün limiti zaten doldurmuyorsa
+
+616
+00:33:37,460 --> 00:33:39,559
+mesela
+
+617
+00:33:39,559 --> 00:33:41,559
+o zaman limit isterse
+
+618
+00:33:41,559 --> 00:33:43,559
+100 olsun isterse 1 milyon olsun
+
+619
+00:33:43,559 --> 00:33:45,559
+yani aslında
+
+620
+00:33:45,559 --> 00:33:49,220
+evet doğru
+
+621
+00:33:49,220 --> 00:33:51,220
+daha iyi bir indikatoru
+
+622
+00:33:51,220 --> 00:33:54,180
+sen şu indikatoru olarak görüyorsun
+
+623
+00:33:54,180 --> 00:33:56,410
+şöyle
+
+624
+00:33:56,410 --> 00:33:58,410
+şu net expected
+
+625
+00:33:58,410 --> 00:34:00,410
+pardon primim böyle expected
+
+626
+00:34:00,410 --> 00:34:02,410
+primim böyle expected
+
+627
+00:34:02,410 --> 00:34:04,500
+biz aslında şu ikisi bence
+
+628
+00:34:04,500 --> 00:34:08,900
+bu ikisi
+
+629
+00:34:08,900 --> 00:34:10,900
+bence çok daha şey
+
+630
+00:34:10,900 --> 00:34:12,900
+net expected payout
+
+631
+00:34:12,900 --> 00:34:15,130
+yani
+
+632
+00:34:15,130 --> 00:34:17,130
+primi ne kadar
+
+633
+00:34:17,130 --> 00:34:19,769
+her yıl yaklaşırsa
+
+634
+00:34:19,769 --> 00:34:22,469
+o kadar aslında
+
+635
+00:34:22,469 --> 00:34:24,659
+alan için kıymetli bir
+
+636
+00:34:24,659 --> 00:34:28,739
+şey aile giyip
+
+637
+00:34:28,739 --> 00:34:30,739
+ondan sonra burada gene ha
+
+638
+00:34:30,739 --> 00:34:32,739
+burada şimdi bu sefer
+
+639
+00:34:32,739 --> 00:34:34,739
+tüm ülke için
+
+640
+00:34:34,739 --> 00:34:36,739
+kocadaki koca eli
+
+641
+00:34:36,739 --> 00:34:38,739
+1,severece,pazarcık
+
+642
+00:34:38,739 --> 00:34:40,739
+hatta bunlar için değişmeyecek
+
+643
+00:34:40,739 --> 00:34:43,130
+aynen
+
+644
+00:34:43,130 --> 00:34:45,130
+1 için severece için
+
+645
+00:34:45,130 --> 00:34:47,130
+gereken cat mode'un
+
+646
+00:34:47,130 --> 00:34:49,130
+uscs cat mode
+
+647
+00:34:49,130 --> 00:34:51,130
+hepsi aynı şey veriyor
+
+648
+00:34:51,130 --> 00:34:54,599
+tek uscs
+
+649
+00:34:54,599 --> 00:34:56,599
+uscs cat mode
+
+650
+00:34:56,599 --> 00:34:58,630
+şunu şöyle
+
+651
+00:34:58,630 --> 00:35:00,949
+gross
+
+652
+00:35:00,949 --> 00:35:02,949
+abi gross o da gerek var mı
+
+653
+00:35:02,949 --> 00:35:05,940
+yani gross'tan kastım
+
+654
+00:35:05,940 --> 00:35:07,940
+yüzlük limit uygulanmadan
+
+655
+00:35:07,940 --> 00:35:09,940
+önceki halde
+
+656
+00:35:09,940 --> 00:35:12,550
+yani gross
+
+657
+00:35:12,550 --> 00:35:14,550
+yani şey limitler uygulanmadan
+
+658
+00:35:14,550 --> 00:35:16,550
+199 miliyon
+
+659
+00:35:16,550 --> 00:35:18,550
+199.6 ms
+
+660
+00:35:18,550 --> 00:35:20,550
+bundan dolayı 100 miliyon
+
+661
+00:35:20,550 --> 00:35:22,550
+limitler uygulanmadan
+
+662
+00:35:22,550 --> 00:35:24,550
+95.4 miliyon
+
+663
+00:35:24,550 --> 00:35:26,550
+95 miliyon
+
+664
+00:35:26,550 --> 00:35:28,550
+5 didakta olan dolayı aynı
+
+665
+00:35:28,550 --> 00:35:30,550
+evet 95
+
+666
+00:35:30,550 --> 00:35:32,550
+işte bu öteki zaten şey yapmış
+
+667
+00:35:32,550 --> 00:35:34,550
+tüm türkiye olduğu için
+
+668
+00:35:34,550 --> 00:35:36,550
+150 dolduğu için
+
+669
+00:35:36,550 --> 00:35:39,420
+evet tamam yani böyle
+
+670
+00:35:39,420 --> 00:35:41,420
+bir karışık gelebilir ya
+
+671
+00:35:41,420 --> 00:35:43,420
+bunu ben
+
+672
+00:35:43,420 --> 00:35:45,420
+şimdi şöyle bir mesele benim de aklıma takıldı
+
+673
+00:35:45,420 --> 00:35:47,420
+100 doldu 150 doldu
+
+674
+00:35:47,420 --> 00:35:49,639
+bu niye 90 doldu
+
+675
+00:35:49,639 --> 00:35:51,639
+şey
+
+676
+00:35:51,639 --> 00:35:53,639
+gross şey için
+
+677
+00:35:53,639 --> 00:35:55,639
+opsiyon 1 için gross veriliyor
+
+678
+00:35:55,639 --> 00:35:57,639
+ama şey
+
+679
+00:35:57,639 --> 00:35:59,639
+opsiyon 3a'da şey
+
+680
+00:35:59,639 --> 00:36:01,639
+hocam
+
+681
+00:36:01,639 --> 00:36:03,639
+0,30'la
+
+682
+00:36:03,639 --> 00:36:05,639
+işte %10 peyat var
+
+683
+00:36:05,639 --> 00:36:07,639
+o aslında gross'unu da değiştiriyor
+
+684
+00:36:07,639 --> 00:36:09,639
+bu biraz şey olmuş
+
+685
+00:36:09,639 --> 00:36:11,670
+evet yani çok
+
+686
+00:36:11,670 --> 00:36:14,860
+abi şunu bence
+
+687
+00:36:14,860 --> 00:36:16,860
+şey yapmayı gerek yok diye
+
+688
+00:36:16,860 --> 00:36:20,650
+düşünüyorum
+
+689
+00:36:20,650 --> 00:36:23,190
+sen biliyorsun yani
+
+690
+00:36:23,190 --> 00:36:25,190
+opsiyon 1 neyi ödeyecek
+
+691
+00:36:25,190 --> 00:36:27,190
+bunlar bizim için çok kıymetli
+
+692
+00:36:27,190 --> 00:36:29,190
+anlamakta da fayda vardı
+
+693
+00:36:29,190 --> 00:36:31,190
+anlatırken zorluğumu da bilirim
+
+694
+00:36:31,190 --> 00:36:33,190
+evet evet
+
+695
+00:36:33,190 --> 00:36:35,190
+100 miliyon
+
+696
+00:36:35,190 --> 00:36:37,190
+bu uscs ket mod yazmasının
+
+697
+00:36:37,190 --> 00:36:39,190
+sebebi de zaten 0 ödediği için
+
+698
+00:36:39,190 --> 00:36:41,190
+iki türlü de o yüzden tek
+
+699
+00:36:41,190 --> 00:36:43,190
+sırada da bir tık
+
+700
+00:36:43,190 --> 00:36:45,190
+karmaşık olmuş bende şu an
+
+701
+00:36:45,190 --> 00:36:47,639
+evet uscs
+
+702
+00:36:47,639 --> 00:36:49,989
+ket mod
+
+703
+00:36:49,989 --> 00:36:53,019
+şimdi mesela uscs
+
+704
+00:36:53,019 --> 00:36:55,019
+ket modda bu ne demek
+
+705
+00:36:55,019 --> 00:36:57,019
+yani hep uscs de de 0 veriyor
+
+706
+00:36:57,019 --> 00:36:59,019
+ket modda da 0 veriyor aslında
+
+707
+00:36:59,019 --> 00:37:01,019
+o yüzden
+
+708
+00:37:01,019 --> 00:37:03,019
+ayrı 2 satırda şey yapma
+
+709
+00:37:03,019 --> 00:37:05,019
+o uscs teki ket mod
+
+710
+00:37:05,019 --> 00:37:07,019
+yani ikisi de 2,5 kağıt veriyor
+
+711
+00:37:07,019 --> 00:37:10,969
+söyleyeceğim
+
+712
+00:37:10,969 --> 00:37:13,800
+burada bence
+
+713
+00:37:13,800 --> 00:37:15,800
+uscs 2,5 kağıt veriyor
+
+714
+00:37:15,800 --> 00:37:18,539
+ket modu 0 veriyor
+
+715
+00:37:18,539 --> 00:37:24,150
+evet
+
+716
+00:37:24,150 --> 00:37:26,150
+şey yapayım hocam bu tabloyu bir gözden geçireyim
+
+717
+00:37:26,150 --> 00:37:28,150
+yani bence şey diyebilirsin
+
+718
+00:37:28,150 --> 00:37:30,150
+yani uscs ket modu
+
+719
+00:37:30,150 --> 00:37:32,150
+bu şekilde ayrı ayrı verirsen
+
+720
+00:37:32,150 --> 00:37:34,150
+belki o daha şey olur
+
+721
+00:37:34,150 --> 00:37:36,150
+evet evet 2 satırda vermek her türlü daha
+
+722
+00:37:36,150 --> 00:37:38,150
+daha akıcı olur yani
+
+723
+00:37:38,150 --> 00:37:46,679
+şey
+
+724
+00:37:46,679 --> 00:37:48,679
+yani burada şöyle bir şey
+
+725
+00:37:48,679 --> 00:37:50,679
+aslında stokastiklerden epey
+
+726
+00:37:50,679 --> 00:37:52,679
+bahsettikten sonra bu 19'da da
+
+727
+00:37:52,679 --> 00:37:54,679
+bir toparlaması laytı var
+
+728
+00:37:54,679 --> 00:37:56,679
+bu senaryolar biraz arada
+
+729
+00:37:56,679 --> 00:37:58,679
+şey kalıyor
+
+730
+00:37:58,679 --> 00:38:00,679
+yani
+
+731
+00:38:00,679 --> 00:38:02,679
+orada da ben karar sıkaldım biraz ama
+
+732
+00:38:02,679 --> 00:38:04,679
+senaryoya tekrar
+
+733
+00:38:04,679 --> 00:38:07,900
+girsek mi girmezsek mi diye
+
+734
+00:38:07,900 --> 00:38:09,900
+şu açıklama güzel yani
+
+735
+00:38:09,900 --> 00:38:11,900
+vayna traiton'la
+
+736
+00:38:11,900 --> 00:38:13,900
+şu açıklama bence güzel ama
+
+737
+00:38:13,900 --> 00:38:16,659
+burada yine sen şey yapıyorsun
+
+738
+00:38:16,659 --> 00:38:18,860
+şimdi burada bir anda geri
+
+739
+00:38:18,860 --> 00:38:20,860
+expected net payout premium
+
+740
+00:38:20,860 --> 00:38:22,860
+bu stokastiklere gelişiyor
+
+741
+00:38:22,860 --> 00:38:24,860
+burası stokastikler
+
+742
+00:38:24,860 --> 00:38:26,860
+aslında önceki 17 ve 12.
+
+743
+00:38:26,860 --> 00:38:28,860
+slide'ların full özeti
+
+744
+00:38:28,860 --> 00:38:30,860
+ve işte en son
+
+745
+00:38:30,860 --> 00:38:32,860
+ulaştığımız most sensible option
+
+746
+00:38:32,860 --> 00:38:34,860
+olarak
+
+747
+00:38:34,860 --> 00:38:36,860
+en son özet sayfası aslında burası
+
+748
+00:38:36,860 --> 00:38:38,980
+evet nurla ya
+
+749
+00:38:38,980 --> 00:38:40,980
+bana bir 5 dakika izin verebilir misin
+
+750
+00:38:40,980 --> 00:38:42,980
+5 dakikadan da bir
+
+751
+00:38:42,980 --> 00:38:44,980
+düzgün verdim
+
+752
+00:38:44,980 --> 00:38:46,980
+1-2 dakikadayız
+
+753
+00:38:46,980 --> 00:38:48,980
+çok şans
+
