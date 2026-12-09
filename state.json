@@ -893,5 +893,16 @@
     "reported_at": "2026-12-07T01:01:13",
     "uploaded.docx": true,
     "report_url": "https://docs.google.com/document/d/144xGL_tAevlpNMbhauhqWXurZEW8GUE6/edit?usp=drivesdk&ouid=110004051265214303614&rtpof=true&sd=true"
+  },
+  "1baXA-yoGhilPfkYB-9liqAIxJsBmmQ5k": {
+    "status": "transcribed",
+    "source": "Ses 261208_101245 - SEDDK Toplantı Palladium.m4a",
+    "category": "İş",
+    "txt": "outputs/İş/Ses 261208_101245 - SEDDK Toplantı Palladium.txt",
+    "duration": "1:35:00",
+    "language": "tr",
+    "transcribed_at": "2026-12-09T07:23:58",
+    "uploaded.txt": true,
+    "uploaded.srt": true
   }
 }
