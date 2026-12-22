@@ -1,0 +1,6048 @@
+1
+00:00:00,000 --> 00:00:02,000
+Değil mi? İki hafta.
+
+2
+00:00:02,000 --> 00:00:04,860
+Ha, öyle mi?
+
+3
+00:00:04,860 --> 00:00:06,860
+Aferin, evet.
+
+4
+00:00:06,860 --> 00:00:08,929
+Paziteli mi geliyor?
+
+5
+00:00:08,929 --> 00:00:11,630
+Yok, iyi geliyor.
+
+6
+00:00:11,630 --> 00:00:14,339
+Türkiye'de en gitsin gibi geliyor.
+
+7
+00:00:14,339 --> 00:00:16,500
+Evet.
+
+8
+00:00:16,500 --> 00:00:18,500
+Gerçekten çok yakında en gitsin gibi geliyor yani.
+
+9
+00:00:18,500 --> 00:00:28,910
+Fatime inşallah unutmamıştır.
+
+10
+00:00:28,910 --> 00:00:32,909
+4-5 dakika geç kalacağım diyemeyle atmış hocam.
+
+11
+00:00:32,909 --> 00:00:36,320
+Az önce.
+
+12
+00:00:36,320 --> 00:00:57,299
+Sen nasılsın?
+
+13
+00:00:57,299 --> 00:00:59,420
+Yoruldu lahmela yapıyorsun.
+
+14
+00:00:59,420 --> 00:01:04,459
+İyi mu hocam? Ben de işte çalışma, doktora,
+
+15
+00:01:04,459 --> 00:01:07,459
+çoluk çocuku falan derken, öyle.
+
+16
+00:01:07,459 --> 00:01:11,420
+İyi yetişme olsun vallahi hepsine.
+
+17
+00:01:11,420 --> 00:01:13,420
+Kolay bir şey değil yaptı.
+
+18
+00:01:13,420 --> 00:01:17,180
+Yani, yetişmeye çalışıyorum diyelim, evet.
+
+19
+00:01:17,180 --> 00:01:25,659
+Vandebrem'in bilgin otunuzu gördük.
+
+20
+00:01:25,659 --> 00:01:29,030
+Evet, gördünüz mü hocam?
+
+21
+00:01:29,030 --> 00:01:31,030
+Kim hazırlıyor onu?
+
+22
+00:01:31,030 --> 00:01:33,290
+Otomatik.
+
+23
+00:01:33,290 --> 00:01:37,290
+Onu aynen artık otomatik yapmaya başlanıldı yani.
+
+24
+00:01:39,700 --> 00:01:42,700
+Yani otomatiklerin ilki sanırım hatta yani.
+
+25
+00:01:42,700 --> 00:01:48,890
+Daha öncekiler bayağı manuel, işte böyle birileri harita hazırlıyor.
+
+26
+00:01:48,890 --> 00:01:50,890
+Birileri bir şeyler yapıyor falan da.
+
+27
+00:01:50,890 --> 00:01:56,890
+Şimdi, %90 otomatik, sonra son düzeltmeler gibi bir şey oluyor.
+
+28
+00:01:56,890 --> 00:02:02,950
+Yeryüzde yüz insan giriyor.
+
+29
+00:02:02,950 --> 00:02:08,900
+Projesinde inşallah onları otomatik hale getireceğiz.
+
+30
+00:02:08,900 --> 00:02:13,460
+Olur hocam, zaten yani evet.
+
+31
+00:02:13,460 --> 00:02:16,460
+Altyapı da ona uygun bildiğim kadarıyla değil mi?
+
+32
+00:02:16,460 --> 00:02:25,909
+Yani bu bazı sanırım deprem takip sisteminde zaten otomatik üretilen haritalarda oluyor.
+
+33
+00:02:25,909 --> 00:02:28,389
+İstanbul için?
+
+34
+00:02:28,389 --> 00:02:30,389
+İstanbul için.
+
+35
+00:02:30,389 --> 00:02:34,650
+Benzer şekilde tamamın içinde aslında yapılabilir.
+
+36
+00:02:34,650 --> 00:02:35,650
+Evet, evet.
+
+37
+00:02:35,650 --> 00:02:41,120
+Ama raporu da otomatik haliyle yani rapor şablonu olsun, mesela.
+
+38
+00:02:41,120 --> 00:02:45,939
+Otomatik haritaları koru.
+
+39
+00:02:46,939 --> 00:02:47,939
+Evet.
+
+40
+00:02:47,939 --> 00:02:49,939
+Şey elif o konuda bayağı çalıştı.
+
+41
+00:02:49,939 --> 00:02:52,379
+Evet, evet.
+
+42
+00:02:52,379 --> 00:02:56,379
+Daha iyi olmadı ama onlar bayağı iyi iş çıkarmışlar yani.
+
+43
+00:02:56,379 --> 00:03:10,990
+Hava soğuk mu orada Eser?
+
+44
+00:03:10,990 --> 00:03:13,080
+Eee değil.
+
+45
+00:03:13,080 --> 00:03:16,080
+Yani geçen sene çok çok soğuktu.
+
+46
+00:03:16,080 --> 00:03:17,080
+Bayağı yani hep böyle.
+
+47
+00:03:17,080 --> 00:03:18,080
+Onun falandı.
+
+48
+00:03:18,080 --> 00:03:20,080
+Ben bir daha bu mescimde buraya gelmem demiştim.
+
+49
+00:03:20,080 --> 00:03:22,080
+O kadar soğuktu yani.
+
+50
+00:03:22,080 --> 00:03:23,849
+Şimdi öyle değil mi?
+
+51
+00:03:23,849 --> 00:03:25,849
+Bugün mesela sekiz derece filan.
+
+52
+00:03:25,849 --> 00:03:29,520
+Ama bazen içe iniyor.
+
+53
+00:03:29,520 --> 00:03:32,520
+Ama sonra yağmur yağıyor, on altıya çıkıyor falan.
+
+54
+00:03:32,520 --> 00:03:33,520
+Fena değil ama.
+
+55
+00:03:33,520 --> 00:03:35,419
+Bir kıslak değil.
+
+56
+00:03:35,419 --> 00:03:37,419
+Geçen sene göre çok memnunum.
+
+57
+00:03:37,419 --> 00:03:41,419
+Geçen sene yani böyle içliksiz dışarı çıkılıyordu.
+
+58
+00:03:41,419 --> 00:03:42,419
+O kadar.
+
+59
+00:03:42,419 --> 00:03:43,539
+Yani kar kıyafetiydi.
+
+60
+00:03:43,539 --> 00:03:44,539
+Dışarı sokakta dolanıyordu.
+
+61
+00:03:44,539 --> 00:03:45,539
+O kadar soğuktu.
+
+62
+00:03:45,539 --> 00:03:50,699
+Evet, rüzgarı böyle ben hatırladım kadar içine işliyordu insana.
+
+63
+00:03:50,699 --> 00:03:51,699
+Çok çok.
+
+64
+00:03:51,699 --> 00:03:52,699
+Şimdi iyi.
+
+65
+00:03:52,699 --> 00:03:53,699
+Sen hadi.
+
+66
+00:03:53,699 --> 00:03:54,699
+Yani San Francisco'dan Serin.
+
+67
+00:03:54,699 --> 00:03:56,699
+Aman sıcak öyle söyleyeyim.
+
+68
+00:03:56,699 --> 00:03:57,699
+O da nasıl bir don?
+
+69
+00:03:57,699 --> 00:03:58,699
+Hadi ya.
+
+70
+00:03:58,699 --> 00:03:59,699
+Orada.
+
+71
+00:03:59,699 --> 00:04:00,830
+Evet evet.
+
+72
+00:04:00,830 --> 00:04:01,830
+Hello.
+
+73
+00:04:01,830 --> 00:04:02,860
+Hello.
+
+74
+00:04:02,860 --> 00:04:03,860
+Hello.
+
+75
+00:04:03,860 --> 00:04:04,860
+Hello.
+
+76
+00:04:04,860 --> 00:04:05,860
+Hello.
+
+77
+00:04:05,860 --> 00:04:06,860
+Sorry.
+
+78
+00:04:06,860 --> 00:04:07,860
+Sorry for my delay.
+
+79
+00:04:07,860 --> 00:04:08,860
+So sorry.
+
+80
+00:04:08,860 --> 00:04:09,860
+No problem.
+
+81
+00:04:09,860 --> 00:04:10,860
+No problem.
+
+82
+00:04:10,860 --> 00:04:11,900
+How are you?
+
+83
+00:04:11,900 --> 00:04:12,900
+Good, good.
+
+84
+00:04:12,900 --> 00:04:13,900
+Thank you.
+
+85
+00:04:13,900 --> 00:04:14,900
+Thank you.
+
+86
+00:04:14,900 --> 00:04:18,899
+It's a very busy period here because we are closing the year.
+
+87
+00:04:18,899 --> 00:04:19,899
+So.
+
+88
+00:04:19,899 --> 00:04:20,899
+Yeah I can imagine.
+
+89
+00:04:20,899 --> 00:04:23,899
+Tomorrow is the last day.
+
+90
+00:04:23,899 --> 00:04:25,899
+So it's a yeah.
+
+91
+00:04:25,899 --> 00:04:26,899
+Yes.
+
+92
+00:04:26,899 --> 00:04:27,899
+Kind of running around.
+
+93
+00:04:27,899 --> 00:04:29,899
+Just before the holidays.
+
+94
+00:04:29,899 --> 00:04:30,899
+Yes.
+
+95
+00:04:30,899 --> 00:04:31,899
+Yes.
+
+96
+00:04:31,899 --> 00:04:32,899
+Rush times.
+
+97
+00:04:32,899 --> 00:04:33,899
+Yeah.
+
+98
+00:04:33,899 --> 00:04:35,899
+Okay then.
+
+99
+00:04:35,899 --> 00:04:39,899
+This meeting is literally intercontinental.
+
+100
+00:04:39,899 --> 00:04:45,060
+From three continents we are joining Asia, Europe and America.
+
+101
+00:04:45,060 --> 00:04:49,180
+Serin's in New York.
+
+102
+00:04:49,180 --> 00:04:57,220
+So I suggest to start immediately with Nurullah's presentation.
+
+103
+00:04:57,220 --> 00:05:02,220
+And then we will continue with the discussion session.
+
+104
+00:05:02,220 --> 00:05:10,470
+Nurullah I will ask you to limit your presentation like 30 minutes or so.
+
+105
+00:05:10,470 --> 00:05:20,500
+I'm sure that if there is any point needing further clarifications we can discuss in the Q&A session.
+
+106
+00:05:20,500 --> 00:05:32,889
+So before you start with all your permissions I need to start recording this session for our records.
+
+107
+00:05:32,889 --> 00:05:38,399
+Okay.
+
+108
+00:05:38,399 --> 00:05:41,160
+Thank you.
+
+109
+00:05:41,160 --> 00:05:47,160
+I will try to end this for the 30 minutes.
+
+110
+00:05:47,160 --> 00:05:50,930
+And I will start my screen.
+
+111
+00:05:50,930 --> 00:06:06,220
+I think you can see my screen now right?
+
+112
+00:06:06,220 --> 00:06:07,959
+Can you see?
+
+113
+00:06:07,959 --> 00:06:08,959
+Yes, yes we can.
+
+114
+00:06:08,959 --> 00:06:09,959
+Okay.
+
+115
+00:06:09,959 --> 00:06:13,389
+Okay.
+
+116
+00:06:13,389 --> 00:06:22,480
+I will start with a brief reminder of my thesis proposal.
+
+117
+00:06:22,480 --> 00:06:31,639
+The header is the non-argodic probabilistic seismic risk assessment framework for the Marmara region.
+
+118
+00:06:31,639 --> 00:06:41,639
+The framework is defined data layer is compiled and the rapture forecast is completed in its first version.
+
+119
+00:06:41,639 --> 00:06:49,670
+You can see the part of the thesis in this table and Gantt chart here.
+
+120
+00:06:49,670 --> 00:07:06,670
+I worked for the conceptual framework, literature review, earthquake catalog, fault inputs and the site conditions as a work packages 1 and 2.
+
+121
+00:07:07,670 --> 00:07:12,670
+And work package 3 is the time dependent rapture forecast.
+
+122
+00:07:12,670 --> 00:07:19,670
+I end up with my first full version of the time dependent rapture forecast.
+
+123
+00:07:19,670 --> 00:07:34,670
+But it includes a lot of things and all of them can be changed by your comments and our approaches.
+
+124
+00:07:34,670 --> 00:07:49,670
+As a data, the three important data input is the earthquake catalog, fault input and site conditions are compiled from the sources.
+
+125
+00:07:49,670 --> 00:07:55,949
+And I will start with the problem as a reminder.
+
+126
+00:07:55,949 --> 00:08:01,949
+The standard risk models do not consider three states that versus between earthquakes.
+
+127
+00:08:01,949 --> 00:08:09,949
+The first one is the occurrence. The standard models consider the memoryless puzzle processes.
+
+128
+00:08:09,949 --> 00:08:19,949
+And as a ground motion, the ergodic models are used and our intention is using the non-ergodic ones.
+
+129
+00:08:19,949 --> 00:08:29,110
+And as a damage standard models used every building intact before every event.
+
+130
+00:08:29,110 --> 00:08:35,110
+So they are considered as undamaged.
+
+131
+00:08:35,110 --> 00:08:49,240
+But in our approach, the time since each fault last block and the last rapture and the stress left by neighbors will be considered.
+
+132
+00:08:49,240 --> 00:08:58,240
+And I will talk more on the first part of these three states today.
+
+133
+00:08:59,779 --> 00:09:12,940
+So for the framework, four papers is really important for the non-ergodicity clustering and damage studies.
+
+134
+00:09:12,940 --> 00:09:30,940
+The first one is the Armander Krogeri and Speed Papers about the PiS framework formula for investigating the uncertainties versus between earthquakes.
+
+135
+00:09:30,940 --> 00:09:41,940
+And another one is the Professor Jelyer's study of modeling parameter uncertainties in seismic reliability.
+
+136
+00:09:42,940 --> 00:09:48,940
+And for the ITAS parameter, there is another study.
+
+137
+00:09:48,940 --> 00:09:58,940
+And the Yocatelli gives the damage accumulation in ground motion sequences as a paper.
+
+138
+00:09:58,940 --> 00:10:01,940
+These are the four key papers.
+
+139
+00:10:01,940 --> 00:10:04,940
+And what is our position?
+
+140
+00:10:04,940 --> 00:10:20,940
+In literature, no revived marble study combines multi-fault raptures, renewable, interaction and creep, or they are not goes beyond hazard.
+
+141
+00:10:20,940 --> 00:10:27,940
+Here you can see a table that several studies with these thesis.
+
+142
+00:10:27,940 --> 00:10:40,940
+And some of them includes multi-fault raptures, for example California study from USGS or the Yocatelli study.
+
+143
+00:10:40,940 --> 00:10:44,940
+But some of them not.
+
+144
+00:10:44,940 --> 00:10:58,980
+For the renewable, also in literature there are some studies that consider the renewable as per segment, per source or rapture level.
+
+145
+00:10:58,980 --> 00:11:05,980
+And this gives, considers this one as a rapture level.
+
+146
+00:11:05,980 --> 00:11:18,389
+For the stress interaction, I tried to consider the permanent stress interaction by using the clump stress transfer.
+
+147
+00:11:18,389 --> 00:11:29,649
+And as a creep, USGS and the Chartier's models considers the creeps, but the others not.
+
+148
+00:11:29,649 --> 00:11:37,649
+And as a final output, all of them, most of them gives the only hazard outputs.
+
+149
+00:11:37,649 --> 00:11:50,649
+But my intention is to give the hazard outputs and the probabilistic loss assessment outputs.
+
+150
+00:11:50,649 --> 00:12:04,000
+And for the Marmara case, there are some really important papers about the rapture forecast.
+
+151
+00:12:04,000 --> 00:12:17,000
+The first one is the Parsons study about the probability of earthquakes greater than magnitude 7 beneath the sea of Marmara.
+
+152
+00:12:18,000 --> 00:12:24,000
+And also a well-known study from the Murru.
+
+153
+00:12:24,000 --> 00:12:36,259
+And Professor Sheshetian's study gives time-dependent hazard maps with renewable on 21 segments.
+
+154
+00:12:36,259 --> 00:12:43,669
+But as I said before, this is not considered the multi-segment raptures.
+
+155
+00:12:43,669 --> 00:12:49,669
+And Chartier's studies gives multi-fold rapture rates with creeps.
+
+156
+00:12:49,669 --> 00:12:59,669
+But this one not considers the renewable and is considered only a Pozonian process.
+
+157
+00:12:59,669 --> 00:13:13,990
+So my framework actually gives three different classes.
+
+158
+00:13:13,990 --> 00:13:16,990
+The first one is the epistemic parameters.
+
+159
+00:13:16,990 --> 00:13:19,990
+Second one is the specially fixed effects.
+
+160
+00:13:19,990 --> 00:13:22,990
+And the third one is the historic states.
+
+161
+00:13:22,990 --> 00:13:40,990
+And my intention is to make two modes as conditional mode, which gives, for example, a thousand or ten thousand catalogs of one to fifty years from the fourth state from this year.
+
+162
+00:13:40,990 --> 00:13:49,990
+And stationary mode, which gives the ten thousand year event catalogs from a random clock state.
+
+163
+00:13:49,990 --> 00:13:53,990
+This is a setting of an open quake, stochastic runs.
+
+164
+00:13:53,990 --> 00:13:58,679
+Yeah.
+
+165
+00:13:58,679 --> 00:14:21,000
+For the framework, the important thing about the formulation of our framework is the some uncertainties like soil at a site stay the same from one earthquake to another.
+
+166
+00:14:21,000 --> 00:14:26,000
+So we can fix these kind of terms.
+
+167
+00:14:26,000 --> 00:14:40,029
+But after fixing them, we can complete the probability and we can average only the end of the process.
+
+168
+00:14:40,029 --> 00:14:49,029
+Averaging the rates first will overestimate the probability of exceeding of a loss.
+
+169
+00:14:49,029 --> 00:15:02,059
+So our initial formulation about the general framework seems like this.
+
+170
+00:15:02,059 --> 00:15:08,059
+So not that there is no closed form for the aggregate losses.
+
+171
+00:15:08,059 --> 00:15:19,100
+So we will make a lot of simulations to see the results.
+
+172
+00:15:19,100 --> 00:15:39,860
+And as you can remember from my proposal, there are different relaxation of the loss matrix.
+
+173
+00:15:39,860 --> 00:15:48,860
+The first one is the occurrence memory, the second one is clustering, the third one is ground motion and the last one is the damage.
+
+174
+00:15:49,860 --> 00:16:14,860
+At the end, we will see all their combinations and configurations for the Poisson, Renewal and Renewal plus interaction, the clustered one or itas ones, ergodic or nonergodic ground motion or state independent and dependent fragile ten vulnerability models.
+
+175
+00:16:14,860 --> 00:16:22,860
+So these are actually some reminders from my proposal.
+
+176
+00:16:22,860 --> 00:16:41,990
+Actually, from our last meeting in my proposal, I made a lot of literature survey and I compiled the data layer of this thesis.
+
+177
+00:16:42,990 --> 00:16:59,990
+As a literature survey, approximately 450 papers are reviewed and the structured notes are taken.
+
+178
+00:16:59,990 --> 00:17:12,019
+And I made targeted reviews for the rapture forecast, Renewal fault interaction, clustering, ground motion part, nonergodic part.
+
+179
+00:17:12,019 --> 00:17:19,019
+And you can see my old references in here.
+
+180
+00:17:19,019 --> 00:17:31,000
+For the data, the first of all the national earthquake map of Turkey is the national reference for this thesis.
+
+181
+00:17:32,000 --> 00:17:42,000
+You are seeing the earthquake map of Turkey in this figure.
+
+182
+00:17:42,000 --> 00:17:55,480
+And you can see some earthquakes in magnitude greater than 7 with this map.
+
+183
+00:17:56,480 --> 00:18:07,609
+And you can see that for example Karavan Maraş earthquake, 1999 Kocay earthquake and these other earthquakes.
+
+184
+00:18:07,609 --> 00:18:21,609
+Since this map considers the Poissonian processes, these areas are really seems like hazardous areas.
+
+185
+00:18:21,609 --> 00:18:37,609
+So it shows the peak ground fluctuation with 10% probability of existing 50 years, which is a design basis earthquake for the normal building.
+
+186
+00:18:37,609 --> 00:18:51,609
+The role of this map and the studies from this map are the national baseline for this thesis.
+
+187
+00:18:51,609 --> 00:18:57,740
+And this hazard map combines a national catalogue to source model.
+
+188
+00:18:57,740 --> 00:19:09,740
+The first one is the area sources and the second one is the fault segments with the smoothed seismicity.
+
+189
+00:19:09,740 --> 00:19:16,769
+And as a ground motion, there are a logic tree for the shallow crustal models.
+
+190
+00:19:16,769 --> 00:19:25,769
+And as a database, they use seismogenic GIS database for the faults.
+
+191
+00:19:25,769 --> 00:19:42,410
+For the National Hazard Project is documented in one report, which is a project report from the TUVITAK, which is the Turkey's National Research Foundation.
+
+192
+00:19:42,410 --> 00:19:53,410
+And there are some papers for the seismic hazard maps, catalogue hazard assessment and ground motion characterization.
+
+193
+00:19:54,660 --> 00:20:01,660
+The first of my investigation is about the catalogue.
+
+194
+00:20:02,660 --> 00:20:09,660
+Kadriolu 2018 study is the catalogue basis of this study.
+
+195
+00:20:09,660 --> 00:20:21,660
+And the instrumental catalogue behind the national map, which covers 19-2012.
+
+196
+00:20:22,920 --> 00:20:30,920
+There are some magnitude rules, they calculate the completeness.
+
+197
+00:20:30,920 --> 00:20:44,529
+And they give the catalogue for the map report and the before publication.
+
+198
+00:20:44,529 --> 00:20:59,619
+And in this study, I intend to continue this catalogue with the extent to this year.
+
+199
+00:20:59,619 --> 00:21:09,619
+I kept this study as published and I implemented the same selection rules after 2012.
+
+200
+00:21:09,619 --> 00:21:27,329
+And as a historical one, I also gave the national historical list from this report.
+
+201
+00:21:27,329 --> 00:21:41,539
+And after compiling this catalogue, I made some independent checks by using my ISC compilation
+
+202
+00:21:41,539 --> 00:21:45,539
+and the ESHM's catalogue.
+
+203
+00:21:45,539 --> 00:21:57,539
+And you can see that the K18-2026 is extended version of this study.
+
+204
+00:21:57,539 --> 00:22:01,539
+I named this as like this.
+
+205
+00:22:01,539 --> 00:22:04,539
+ISC compilation and ESHM one.
+
+206
+00:22:04,539 --> 00:22:08,539
+You can see my comparisons from here.
+
+207
+00:22:08,539 --> 00:22:15,539
+And I used this extended study for my calculations.
+
+208
+00:22:15,539 --> 00:22:24,539
+For the site conditions, the AFAD VS30 map released in this year actually.
+
+209
+00:22:24,539 --> 00:22:28,539
+And this replaces the planet USGS slope based values.
+
+210
+00:22:28,539 --> 00:22:34,539
+This is AFAD VS30 map for the Turkey.
+
+211
+00:22:34,539 --> 00:22:38,539
+It has a really high resolution.
+
+212
+00:22:38,539 --> 00:22:44,539
+It has 90 meters resolution.
+
+213
+00:22:44,539 --> 00:22:55,539
+I was planned to use USGS VS30 values, but we can use AFAD National VS30 maps,
+
+214
+00:22:55,539 --> 00:23:00,589
+which is publicly available in this year.
+
+215
+00:23:00,589 --> 00:23:17,660
+Also, this year's another important release is done from the Mineral Research Association of Turkey.
+
+216
+00:23:18,660 --> 00:23:31,660
+Our active fault map was renewed, updated, I think in August or something.
+
+217
+00:23:31,660 --> 00:23:40,660
+So we can use this active fault database.
+
+218
+00:23:40,720 --> 00:23:48,720
+And you can see that they are named some of them earthquake surface ruptures,
+
+219
+00:23:48,720 --> 00:23:56,720
+some of them holocane co-aternery and probably co-aternery faults.
+
+220
+00:23:56,720 --> 00:24:05,779
+And you can see that there is a gap in Marmara because it's beneath the sea
+
+221
+00:24:05,779 --> 00:24:14,779
+and also there is no earthquake in this region in the last years.
+
+222
+00:24:14,779 --> 00:24:31,930
+So actually for the Marmara case, the active fault database is not really changed for the Marmara.
+
+223
+00:24:32,930 --> 00:24:43,930
+Also the important thing in this fault database is they give last event dates
+
+224
+00:24:43,930 --> 00:24:50,930
+for all different segments of the fault database.
+
+225
+00:24:50,930 --> 00:24:57,930
+So I used these last event dates from this reference
+
+226
+00:24:57,930 --> 00:25:05,930
+and also it gives no silip rates or no creep in their report.
+
+227
+00:25:05,930 --> 00:25:14,720
+These are also about the fault input table.
+
+228
+00:25:14,720 --> 00:25:22,720
+There is a study from the Charity Earths study group in 2021
+
+229
+00:25:22,720 --> 00:25:30,720
+and if it's some fault database, you can see the comparison between them
+
+230
+00:25:30,720 --> 00:25:38,720
+because the fault database that I used is MTA-2026
+
+231
+00:25:38,720 --> 00:25:42,720
+and the Charity Earths is the blue ones.
+
+232
+00:25:43,720 --> 00:25:54,720
+They are approximately the same because it uses the previous version of this map
+
+233
+00:25:54,720 --> 00:26:03,039
+and there is no really big changes in this update for the Marmara region.
+
+234
+00:26:03,039 --> 00:26:13,039
+As a result you can see my date, the catalog and the fault input table together in here.
+
+235
+00:26:13,039 --> 00:26:21,579
+The faults are colored with the years since last event.
+
+236
+00:26:21,579 --> 00:26:31,680
+For example here you can see that the Koceli region is because of the 1999 earthquakes.
+
+237
+00:26:31,680 --> 00:26:43,680
+This is pink color but these parts of the fault segments are bigger years since last event.
+
+238
+00:26:43,680 --> 00:26:55,680
+And also you can see the earthquakes magnitude greater than 5, 6 or 7 in this area like that.
+
+239
+00:26:55,680 --> 00:27:03,680
+And also actually I compiled all data for whole Turkey
+
+240
+00:27:03,680 --> 00:27:14,680
+but for the sake of this thesis I only used the Marmara region.
+
+241
+00:27:14,680 --> 00:27:20,579
+Let's say focus to Marmara region.
+
+242
+00:27:21,579 --> 00:27:32,740
+So the literature and the data parts are like these ones
+
+243
+00:27:32,740 --> 00:27:40,089
+and the third part of my presentation is the time dependent rapture forecast part.
+
+244
+00:27:40,089 --> 00:27:52,180
+I will try to clearly show my results and my investigations.
+
+245
+00:27:52,180 --> 00:27:57,180
+If you have any questions you can interrupt me by the way.
+
+246
+00:27:57,180 --> 00:28:03,180
+For the rapture, time dependent rapture forecast
+
+247
+00:28:03,180 --> 00:28:12,180
+As I said before we are intended to make time dependent
+
+248
+00:28:12,180 --> 00:28:22,789
+and consider the fault interaction in this rapture forecast process.
+
+249
+00:28:22,789 --> 00:28:28,789
+This is a pipeline of our calculations.
+
+250
+00:28:29,789 --> 00:28:35,789
+The first one is the sleep budget, the second one is the rapture rates
+
+251
+00:28:35,789 --> 00:28:42,789
+which are calculated by using the chartier study and the other studies.
+
+252
+00:28:42,789 --> 00:28:49,789
+And for the renewal and the interaction I used the USJC's studies
+
+253
+00:28:49,789 --> 00:28:55,789
+and Yokotelli's study for the interaction.
+
+254
+00:28:56,789 --> 00:29:10,660
+And I simulate stochastic catalogs by using the possible future scenarios from the today.
+
+255
+00:29:10,660 --> 00:29:18,519
+Actually each step of this rapture forecast follows a published method.
+
+256
+00:29:19,519 --> 00:29:27,519
+These are my, these are some example studies from the literature.
+
+257
+00:29:27,519 --> 00:29:35,519
+The chartieret of sheriff code which is open source code for competing
+
+258
+00:29:35,519 --> 00:29:41,519
+earthquake rates in fault systems and construction hazard models.
+
+259
+00:29:41,519 --> 00:29:51,519
+It was a really helpful paper and code to make, to compute the earthquake rates
+
+260
+00:29:51,519 --> 00:29:54,519
+in different segments of the faults.
+
+261
+00:29:54,519 --> 00:30:01,519
+And you can see the USJC's studies for the time independent
+
+262
+00:30:01,519 --> 00:30:04,519
+and time dependent probabilities.
+
+263
+00:30:04,519 --> 00:30:18,549
+And the Yokotelli's study are used to, used to make multi rapture time dependence.
+
+264
+00:30:18,549 --> 00:30:26,660
+For the theory the rapture rates spent the sleep budget
+
+265
+00:30:26,660 --> 00:30:31,660
+and each rate path is weighted by three data test.
+
+266
+00:30:31,660 --> 00:30:43,660
+Actually the data I considered the first of all the moment rate of each section
+
+267
+00:30:43,660 --> 00:30:58,920
+locked area and the sleep rate from the uncripped sections of the segments.
+
+268
+00:30:58,920 --> 00:31:10,619
+Here you can see the formulation for waiting for different segmentations.
+
+269
+00:31:10,619 --> 00:31:25,619
+As sleep, as catalog and as trench is different parameters to calculate the different segments
+
+270
+00:31:25,619 --> 00:31:31,619
+wait for the sleep calculations.
+
+271
+00:31:31,619 --> 00:31:38,039
+Actually the time dependent earthquake rapture forecast
+
+272
+00:31:38,039 --> 00:31:44,039
+has really different uncertainties in it.
+
+273
+00:31:44,039 --> 00:31:49,039
+Uncertainties about the raptures, about the sleep budget
+
+274
+00:31:49,039 --> 00:31:52,039
+and about the time dependence.
+
+275
+00:31:52,039 --> 00:32:01,299
+To consider all of them I made a 13 node logic tree
+
+276
+00:32:01,299 --> 00:32:09,299
+and I did the blue ones are the reference tree
+
+277
+00:32:09,299 --> 00:32:14,299
+but in all nodes for example for rapture extent
+
+278
+00:32:14,299 --> 00:32:26,710
+for scaling relation or rate method, seismogenic thickness, creep level, creep rule, sleep rate
+
+279
+00:32:26,710 --> 00:32:38,809
+for all of them I tried to read all different
+
+280
+00:32:38,809 --> 00:32:49,349
+literatur results and made a logic tree
+
+281
+00:32:49,349 --> 00:32:59,220
+sorry, I made this kind of logic tree approach
+
+282
+00:32:59,220 --> 00:33:08,660
+to see how this rapture forecast can be differed
+
+283
+00:33:08,660 --> 00:33:14,660
+by using the different logic tree branches
+
+284
+00:33:14,660 --> 00:33:24,660
+for example for time dependence last event history is another branches
+
+285
+00:33:24,660 --> 00:33:28,660
+renewable threshold for example
+
+286
+00:33:28,660 --> 00:33:36,660
+what will be the threshold that recess the clock of this segment
+
+287
+00:33:36,660 --> 00:33:42,660
+if it will be magnitude 6.5 or 6.8 or 7
+
+288
+00:33:42,660 --> 00:33:55,660
+and a periodicity which measures how regular the earthquake cycle in the segment
+
+289
+00:33:55,660 --> 00:34:03,660
+for the stressing rate as an input for the clump stress values
+
+290
+00:34:03,660 --> 00:34:12,889
+and the rule on re-rapturing in the same segment
+
+291
+00:34:12,889 --> 00:34:19,559
+I made this kind of 13 nodes logic tree
+
+292
+00:34:19,559 --> 00:34:27,559
+and for the renewable, this is a Brownian passage time renewable process
+
+293
+00:34:27,559 --> 00:34:39,039
+as an illustration these are the functions of the Brownian passage time processes
+
+294
+00:34:39,039 --> 00:34:45,039
+and the corresponding Pozzonian probability
+
+295
+00:34:45,039 --> 00:34:51,039
+for example if you change your mean recurrence, a periodicity
+
+296
+00:34:51,039 --> 00:34:55,039
+years since last event or the window
+
+297
+00:34:55,039 --> 00:35:02,039
+the probability of the renewable and the Pozzonian one will be changed
+
+298
+00:35:02,039 --> 00:35:11,900
+for example if your mean recurrence is 25, 2015
+
+299
+00:35:11,900 --> 00:35:18,900
+and years since last event is for example
+
+300
+00:35:18,900 --> 00:35:22,900
+3300
+
+301
+00:35:22,900 --> 00:35:30,900
+probability of renewal by using the B.P.T. rule is 23
+
+302
+00:35:30,900 --> 00:35:36,900
+but in the Pozzonian process it only gives the 11%
+
+303
+00:35:36,900 --> 00:35:42,559
+Rulla
+
+304
+00:35:42,559 --> 00:35:48,559
+what is the definition of your last event in terms of magnitude
+
+305
+00:35:48,559 --> 00:35:52,230
+what do you mean by last event?
+
+306
+00:35:52,230 --> 00:36:00,230
+as a last event the MTA's fault report
+
+307
+00:36:00,230 --> 00:36:07,230
+gives each sections of the fault segment as a last event
+
+308
+00:36:07,230 --> 00:36:10,230
+for example for the Koceli segment
+
+309
+00:36:10,230 --> 00:36:15,230
+the last event is the last biggest event is the 1999
+
+310
+00:36:15,230 --> 00:36:19,230
+and I consider this last event
+
+311
+00:36:19,230 --> 00:36:26,679
+actually you can see from here the date of the last large earthquake on each section
+
+312
+00:36:26,679 --> 00:36:35,809
+but my central branch which is the reference
+
+313
+00:36:35,809 --> 00:36:39,059
+comes from the national fault map
+
+314
+00:36:39,059 --> 00:36:44,059
+but there are some other studies in literature
+
+315
+00:36:44,059 --> 00:36:59,059
+that says for example the Princess Island's last event is not the 17
+
+316
+00:36:59,059 --> 00:37:08,059
+as I remember the national map says 1766
+
+317
+00:37:08,059 --> 00:37:12,059
+but Murruz study and Chattai study
+
+318
+00:37:12,059 --> 00:37:15,059
+gives this for this year
+
+319
+00:37:15,059 --> 00:37:18,059
+and for example for Kumburgaz
+
+320
+00:37:18,059 --> 00:37:21,059
+these are like different approaches
+
+321
+00:37:21,059 --> 00:37:28,059
+or different thoughts from the different academics studies
+
+322
+00:37:28,059 --> 00:37:31,059
+for example for Tekirda
+
+323
+00:37:31,059 --> 00:37:36,059
+and central basin there are some other approaches
+
+324
+00:37:36,059 --> 00:37:38,059
+like these ones
+
+325
+00:37:38,059 --> 00:37:46,829
+and I gave the different let's say logic tree weights
+
+326
+00:37:46,829 --> 00:38:00,400
+but my reference is the national fault maps values for the last event years
+
+327
+00:38:00,400 --> 00:38:03,400
+so is it clear?
+
+328
+00:38:03,400 --> 00:38:09,780
+in the recent national database let's say
+
+329
+00:38:09,780 --> 00:38:14,780
+what references do they assign to these dates?
+
+330
+00:38:14,780 --> 00:38:17,420
+do you remember that?
+
+331
+00:38:17,420 --> 00:38:24,449
+actually we are probably going back to the same references
+
+332
+00:38:24,449 --> 00:38:28,630
+that could be it I think
+
+333
+00:38:29,630 --> 00:38:36,630
+but these branches are comes when there is a different idea
+
+334
+00:38:36,630 --> 00:38:44,630
+for example in Murruz study the Princess Island's year is 1894
+
+335
+00:38:44,630 --> 00:38:52,630
+but in the national map it says 1756
+
+336
+00:38:55,199 --> 00:39:02,360
+so in the national maps appendices
+
+337
+00:39:02,360 --> 00:39:23,559
+they give references for all their last event occurrences
+
+338
+00:39:23,559 --> 00:39:34,260
+if you mind I can show you the reference for this
+
+339
+00:39:34,260 --> 00:39:36,260
+but not right now
+
+340
+00:39:45,360 --> 00:39:50,360
+and for the multi-fold raptures
+
+341
+00:39:50,360 --> 00:39:56,360
+the nevel at rapture level averages the elapsed time of these sections
+
+342
+00:39:56,360 --> 00:40:06,360
+for example in Kumburgaz, Avcılar and Princess Island events
+
+343
+00:40:06,360 --> 00:40:13,360
+the national map gives this year for all of them
+
+344
+00:40:13,360 --> 00:40:17,360
+and Izmit for the Izmit, West and East
+
+345
+00:40:17,360 --> 00:40:23,769
+the year is the 1999
+
+346
+00:40:23,769 --> 00:40:32,989
+so I will try to mention you about the interaction part
+
+347
+00:40:32,989 --> 00:40:37,989
+there is a study from Stein
+
+348
+00:40:37,989 --> 00:40:43,989
+and the Yakuteli used it also
+
+349
+00:40:43,989 --> 00:40:50,059
+for example by using this formulation
+
+350
+00:40:50,059 --> 00:40:57,059
+we can calculate stress interaction shifts
+
+351
+00:40:57,059 --> 00:41:01,059
+and the clock of each section
+
+352
+00:41:01,059 --> 00:41:09,059
+I will show you an illustration about this formulation
+
+353
+00:41:09,059 --> 00:41:12,059
+to make it more clear
+
+354
+00:41:12,059 --> 00:41:19,059
+but as an example for the Izmit 1999 earthquake
+
+355
+00:41:19,059 --> 00:41:26,469
+gives 62 years of loading
+
+356
+00:41:26,469 --> 00:41:31,469
+and the clock for the Princess Island rapture
+
+357
+00:41:31,469 --> 00:41:38,730
+which is the neighborhood fault for the Izmit case
+
+358
+00:41:38,730 --> 00:41:43,730
+actually as a first results
+
+359
+00:41:43,730 --> 00:41:51,730
+I will show you some simulations in here
+
+360
+00:41:51,730 --> 00:41:54,730
+as a first example
+
+361
+00:41:54,730 --> 00:42:01,730
+these are the two different part of the North Anatolian fault zone
+
+362
+00:42:01,730 --> 00:42:07,730
+the first one is the central Marmara Kumburgaz Avcılar section
+
+363
+00:42:07,730 --> 00:42:11,730
+and the other one is the last rapture
+
+364
+00:42:11,730 --> 00:42:14,730
+is the 1999 Izmit rapture
+
+365
+00:42:14,730 --> 00:42:20,789
+when we made calculations for these two
+
+366
+00:42:20,789 --> 00:42:26,889
+Pozonian calculations
+
+367
+00:42:26,889 --> 00:42:32,889
+gives 30 year probability of occurrence
+
+368
+00:42:32,889 --> 00:42:36,889
+magnitude greater than 7
+
+369
+00:42:36,889 --> 00:42:44,949
+the Pozonian process gives the 40% time
+
+370
+00:42:44,949 --> 00:42:48,949
+but the renewable and stress interaction
+
+371
+00:42:48,949 --> 00:42:52,949
+increases 1.8 times
+
+372
+00:42:52,949 --> 00:42:55,949
+and for the Izmit case
+
+373
+00:42:55,949 --> 00:43:00,949
+Pozonian process gives again 14
+
+374
+00:43:00,949 --> 00:43:06,949
+but the renewable and stress interaction model
+
+375
+00:43:06,949 --> 00:43:14,949
+gives only 2% probability of occurrence
+
+376
+00:43:14,949 --> 00:43:23,349
+and here also you can see
+
+377
+00:43:23,349 --> 00:43:26,670
+Pozonian values
+
+378
+00:43:26,670 --> 00:43:30,670
+adding renewable or stress interaction
+
+379
+00:43:30,670 --> 00:43:36,670
+or together with stress interaction
+
+380
+00:43:36,670 --> 00:43:41,670
+as I said previously
+
+381
+00:43:41,670 --> 00:43:45,670
+for example Izmit is really decreased
+
+382
+00:43:45,670 --> 00:43:49,670
+by the renewable model
+
+383
+00:43:49,670 --> 00:43:53,670
+but for example Ghanos
+
+384
+00:43:53,670 --> 00:43:56,670
+or Tekirda
+
+385
+00:43:56,670 --> 00:44:00,670
+or Kumburgaz Avcılar are increasing once
+
+386
+00:44:00,670 --> 00:44:03,670
+for the aggregates
+
+387
+00:44:03,670 --> 00:44:05,670
+let's say near Istanbul
+
+388
+00:44:05,670 --> 00:44:07,670
+or sea of Marmara
+
+389
+00:44:07,670 --> 00:44:09,670
+and whole Marmara
+
+390
+00:44:09,670 --> 00:44:14,670
+including the southern part of the Marmara
+
+391
+00:44:14,670 --> 00:44:18,670
+these are the values for the Pozonian
+
+392
+00:44:18,670 --> 00:44:26,050
+and renewable plus stress interaction models
+
+393
+00:44:26,050 --> 00:44:31,050
+actually here I'm showing again
+
+394
+00:44:31,050 --> 00:44:36,050
+the near Istanbul 30 year probabilities
+
+395
+00:44:36,050 --> 00:44:39,050
+and also here is the near Istanbul
+
+396
+00:44:39,050 --> 00:44:43,079
+sea of Marmara and whole model
+
+397
+00:44:43,079 --> 00:44:51,079
+here I showed my 13 nodes of the logic tree
+
+398
+00:44:51,079 --> 00:44:57,079
+and by considering the reference branch
+
+399
+00:44:57,079 --> 00:45:02,079
+what will be the most affected
+
+400
+00:45:02,079 --> 00:45:05,079
+uncertainty in this branch
+
+401
+00:45:05,079 --> 00:45:10,110
+you can see from here
+
+402
+00:45:10,110 --> 00:45:19,719
+it can be really changing by these branches
+
+403
+00:45:19,719 --> 00:45:29,719
+so this video shows how I simulated the catalogs
+
+404
+00:45:29,719 --> 00:45:35,780
+actually I simulated 50 years catalog 100 times
+
+405
+00:45:35,780 --> 00:45:38,780
+and this is as an illustration
+
+406
+00:45:38,780 --> 00:45:41,780
+this is a catalog
+
+407
+00:45:41,780 --> 00:45:46,880
+this actually let's say forecast window
+
+408
+00:45:46,880 --> 00:45:57,699
+these are the earthquakes that occurred
+
+409
+00:45:57,699 --> 00:46:00,699
+occurred in this window
+
+410
+00:46:00,699 --> 00:46:05,699
+in 20 years, 50 years
+
+411
+00:46:05,699 --> 00:46:11,699
+this is just an example of my simulation
+
+412
+00:46:11,699 --> 00:46:14,699
+and here another
+
+413
+00:46:14,699 --> 00:46:16,829
+sorry Norodo
+
+414
+00:46:16,829 --> 00:46:19,829
+just a question on this simulation
+
+415
+00:46:19,829 --> 00:46:21,829
+the one that you showed
+
+416
+00:46:21,829 --> 00:46:24,829
+so what distribution you use
+
+417
+00:46:24,829 --> 00:46:27,829
+you use Pozon or one of the memory dependent
+
+418
+00:46:27,829 --> 00:46:29,829
+like your VVT to simulate
+
+419
+00:46:29,829 --> 00:46:39,829
+this is my renewable plus fault interaction model
+
+420
+00:46:39,829 --> 00:46:44,829
+and it is not Pozonian catalog
+
+421
+00:46:44,829 --> 00:46:48,829
+for example you can see here
+
+422
+00:46:48,829 --> 00:46:52,829
+the year of today
+
+423
+00:46:52,829 --> 00:46:57,829
+and it is the year is changing
+
+424
+00:46:57,829 --> 00:47:00,829
+and when the year is changing
+
+425
+00:47:00,829 --> 00:47:03,829
+the always in each year
+
+426
+00:47:03,829 --> 00:47:09,829
+the elapsed time after the earthquakes
+
+427
+00:47:09,829 --> 00:47:12,829
+are increased
+
+428
+00:47:12,829 --> 00:47:15,860
+but when an earthquake
+
+429
+00:47:15,860 --> 00:47:19,860
+greater than
+
+430
+00:47:19,860 --> 00:47:21,860
+for example in here
+
+431
+00:47:21,860 --> 00:47:24,860
+when an earthquake greater than 7
+
+432
+00:47:24,860 --> 00:47:26,860
+as is occurred in here
+
+433
+00:47:26,860 --> 00:47:29,860
+the clock of this part is
+
+434
+00:47:29,860 --> 00:47:34,860
+renewed
+
+435
+00:47:34,860 --> 00:47:37,659
+said
+
+436
+00:47:37,659 --> 00:47:40,659
+so this is only one example
+
+437
+00:47:40,659 --> 00:47:43,659
+and I will show you another one
+
+438
+00:47:43,659 --> 00:47:45,659
+by and here
+
+439
+00:47:45,659 --> 00:47:49,820
+you can see that the stress interaction
+
+440
+00:47:50,820 --> 00:47:54,820
+with the
+
+441
+00:47:54,820 --> 00:47:57,820
+as I mentioned
+
+442
+00:47:57,820 --> 00:48:01,820
+column stress interactions
+
+443
+00:48:01,820 --> 00:48:04,820
+in the fault segment
+
+444
+00:48:04,820 --> 00:48:08,820
+this is also another simulation
+
+445
+00:48:08,820 --> 00:48:12,820
+with both using the renewable
+
+446
+00:48:12,820 --> 00:48:18,210
+and stress interaction and multi fault segment
+
+447
+00:48:19,210 --> 00:48:23,300
+let's start the simulation
+
+448
+00:48:23,300 --> 00:48:25,300
+as you can remember
+
+449
+00:48:25,300 --> 00:48:30,300
+this is the 61 of the 1000 simulation
+
+450
+00:48:30,300 --> 00:48:35,300
+this is 151 of the 1000 simulation
+
+451
+00:48:35,300 --> 00:48:38,969
+for example this one
+
+452
+00:48:38,969 --> 00:48:41,969
+there is a 7.2 earthquake
+
+453
+00:48:41,969 --> 00:48:44,969
+occurred in 2037
+
+454
+00:48:44,969 --> 00:48:48,969
+and it causes stress interactions in here
+
+455
+00:48:48,969 --> 00:48:50,969
+soros
+
+456
+00:48:50,969 --> 00:48:54,969
+and the clock of this segment
+
+457
+00:48:54,969 --> 00:48:57,969
+was forward by 48 years old
+
+458
+00:48:57,969 --> 00:48:59,969
+48 years
+
+459
+00:48:59,969 --> 00:49:05,320
+and the other segment
+
+460
+00:49:05,320 --> 00:49:07,320
+in here
+
+461
+00:49:07,320 --> 00:49:12,320
+you can see that clock forward by 62 years
+
+462
+00:49:12,320 --> 00:49:16,320
+and it is remaining from the
+
+463
+00:49:16,320 --> 00:49:20,320
+2037
+
+464
+00:49:20,320 --> 00:49:23,480
+and in here
+
+465
+00:49:23,480 --> 00:49:26,480
+in 2040
+
+466
+00:49:26,480 --> 00:49:29,480
+there is a really big earthquake occurred
+
+467
+00:49:29,480 --> 00:49:31,480
+in
+
+468
+00:49:31,480 --> 00:49:35,480
+from the west Marmara to
+
+469
+00:49:35,480 --> 00:49:37,480
+Kocayli
+
+470
+00:49:37,480 --> 00:49:41,480
+and it causes 7.7
+
+471
+00:49:41,480 --> 00:49:43,480
+magnitude earthquake
+
+472
+00:49:43,480 --> 00:49:45,480
+and
+
+473
+00:49:45,480 --> 00:49:49,500
+again the clock forward
+
+474
+00:49:49,500 --> 00:49:51,500
+in these segments
+
+475
+00:49:51,500 --> 00:49:53,500
+and these segments
+
+476
+00:49:53,500 --> 00:49:58,269
+so it continues
+
+477
+00:49:58,269 --> 00:50:00,980
+and by the way
+
+478
+00:50:00,980 --> 00:50:02,980
+as you can see
+
+479
+00:50:02,980 --> 00:50:05,980
+all of the clocks
+
+480
+00:50:05,980 --> 00:50:07,980
+are
+
+481
+00:50:07,980 --> 00:50:08,980
+reneved
+
+482
+00:50:08,980 --> 00:50:12,980
+because these are not
+
+483
+00:50:12,980 --> 00:50:14,980
+actually
+
+484
+00:50:14,980 --> 00:50:17,980
+occurred earthquakes in these areas
+
+485
+00:50:17,980 --> 00:50:24,400
+and also another
+
+486
+00:50:24,400 --> 00:50:26,400
+bigger one comes
+
+487
+00:50:26,400 --> 00:50:28,400
+in here
+
+488
+00:50:28,400 --> 00:50:31,400
+and it causes
+
+489
+00:50:31,400 --> 00:50:33,400
+stress interaction
+
+490
+00:50:33,400 --> 00:50:36,400
+like in these segments
+
+491
+00:50:38,619 --> 00:50:41,619
+I made this illustration to
+
+492
+00:50:41,619 --> 00:50:44,659
+make
+
+493
+00:50:44,659 --> 00:50:47,659
+to show you clearly
+
+494
+00:50:47,659 --> 00:50:49,659
+how these formulations of the
+
+495
+00:50:49,659 --> 00:50:52,659
+clock stress by
+
+496
+00:50:52,659 --> 00:50:54,659
+clock change
+
+497
+00:50:54,659 --> 00:50:56,659
+used in the simulations
+
+498
+00:50:56,659 --> 00:50:58,659
+and
+
+499
+00:50:58,659 --> 00:51:01,980
+these are my
+
+500
+00:51:01,980 --> 00:51:03,980
+references
+
+501
+00:51:03,980 --> 00:51:05,980
+Rothstein's and the
+
+502
+00:51:05,980 --> 00:51:07,980
+Yakateli's studies
+
+503
+00:51:07,980 --> 00:51:10,980
+are also used these clock change
+
+504
+00:51:10,980 --> 00:51:14,539
+formulations
+
+505
+00:51:14,539 --> 00:51:16,539
+so
+
+506
+00:51:16,539 --> 00:51:19,539
+can I ask something at this point
+
+507
+00:51:19,539 --> 00:51:21,539
+I think Fatima is
+
+508
+00:51:21,539 --> 00:51:23,989
+out
+
+509
+00:51:23,989 --> 00:51:26,179
+but anyway
+
+510
+00:51:26,179 --> 00:51:29,179
+at the end of the day this is a model right
+
+511
+00:51:29,179 --> 00:51:32,179
+and then now you have your model
+
+512
+00:51:32,179 --> 00:51:34,179
+and then you are using this model
+
+513
+00:51:34,179 --> 00:51:36,179
+you are projecting in the future
+
+514
+00:51:36,179 --> 00:51:39,179
+have you tried taking the clock back to
+
+515
+00:51:39,179 --> 00:51:41,179
+1960
+
+516
+00:51:41,179 --> 00:51:44,659
+and then tried to project
+
+517
+00:51:44,659 --> 00:51:47,659
+1999
+
+518
+00:51:47,659 --> 00:51:50,659
+have you checked this model in this perspective
+
+519
+00:51:50,659 --> 00:51:53,889
+that would be interesting
+
+520
+00:51:53,889 --> 00:51:57,500
+or is it possible at all I don't know
+
+521
+00:51:57,500 --> 00:52:00,500
+this may be a good
+
+522
+00:52:00,500 --> 00:52:03,500
+comparison
+
+523
+00:52:03,500 --> 00:52:06,500
+for how this model
+
+524
+00:52:06,500 --> 00:52:09,500
+works
+
+525
+00:52:09,500 --> 00:52:12,500
+I can try
+
+526
+00:52:12,500 --> 00:52:15,500
+next days
+
+527
+00:52:15,500 --> 00:52:18,500
+but I didn't try
+
+528
+00:52:18,500 --> 00:52:26,010
+this one
+
+529
+00:52:26,010 --> 00:52:29,010
+also while you were
+
+530
+00:52:29,010 --> 00:52:32,010
+presenting us
+
+531
+00:52:32,010 --> 00:52:35,389
+I was thinking this is
+
+532
+00:52:35,389 --> 00:52:38,389
+a model
+
+533
+00:52:38,389 --> 00:52:41,389
+based on many many statistical models
+
+534
+00:52:41,389 --> 00:52:44,389
+it's a compilation and I'm not an expert on this
+
+535
+00:52:44,389 --> 00:52:47,389
+I'm just thinking it out now
+
+536
+00:52:47,389 --> 00:52:50,389
+from what you have just presented us
+
+537
+00:52:50,389 --> 00:52:53,389
+so this is a compilation of many statistical models
+
+538
+00:52:53,389 --> 00:52:56,389
+and all these statistical models errors
+
+539
+00:52:56,389 --> 00:52:59,809
+sort of interact with each other
+
+540
+00:52:59,809 --> 00:53:02,809
+in a way
+
+541
+00:53:02,809 --> 00:53:05,900
+and also I felt in your logic tree there are too many
+
+542
+00:53:05,900 --> 00:53:08,900
+layers or inputs
+
+543
+00:53:08,900 --> 00:53:12,000
+which are all understandable
+
+544
+00:53:12,000 --> 00:53:15,449
+so at the end of the day
+
+545
+00:53:15,449 --> 00:53:18,449
+once you are through with this model
+
+546
+00:53:18,449 --> 00:53:21,449
+I strongly feel it would be
+
+547
+00:53:21,449 --> 00:53:24,449
+very good to carry out sensitivity analysis
+
+548
+00:53:24,449 --> 00:53:27,449
+so that which of those layers
+
+549
+00:53:27,449 --> 00:53:30,449
+can be redundant
+
+550
+00:53:30,449 --> 00:53:33,800
+in other words can this model be simplified
+
+551
+00:53:33,800 --> 00:53:36,800
+can the inputs or all these layers
+
+552
+00:53:36,800 --> 00:53:39,800
+can they be reduced
+
+553
+00:53:39,800 --> 00:53:42,800
+so such an analysis would be interesting
+
+554
+00:53:42,800 --> 00:53:46,820
+in my opinion
+
+555
+00:53:46,820 --> 00:53:50,400
+I will try to make
+
+556
+00:53:50,400 --> 00:53:53,400
+actually since this
+
+557
+00:53:53,400 --> 00:53:56,400
+work package tree is my
+
+558
+00:53:56,400 --> 00:53:59,400
+how to say
+
+559
+00:53:59,400 --> 00:54:02,460
+is about the rapture forecasting part
+
+560
+00:54:02,460 --> 00:54:05,460
+and it will continue
+
+561
+00:54:05,460 --> 00:54:08,460
+and my intention is to make clear
+
+562
+00:54:08,460 --> 00:54:11,460
+all logic trees
+
+563
+00:54:11,460 --> 00:54:14,460
+and all logic tree weights
+
+564
+00:54:14,460 --> 00:54:17,460
+and
+
+565
+00:54:17,460 --> 00:54:20,460
+how to say
+
+566
+00:54:20,460 --> 00:54:23,460
+measure
+
+567
+00:54:23,460 --> 00:54:26,460
+their
+
+568
+00:54:26,460 --> 00:54:29,460
+dependencies and the uncertainties
+
+569
+00:54:29,460 --> 00:54:32,500
+with each other
+
+570
+00:54:32,500 --> 00:54:35,500
+so I will
+
+571
+00:54:35,500 --> 00:54:38,500
+I will make this kind of analysis
+
+572
+00:54:38,500 --> 00:54:41,849
+for the
+
+573
+00:54:41,849 --> 00:54:44,849
+actually as I said before
+
+574
+00:54:44,849 --> 00:54:47,849
+I made a thousand simulation
+
+575
+00:54:47,849 --> 00:54:50,849
+these are
+
+576
+00:54:50,849 --> 00:54:53,849
+I showed you two video simulations
+
+577
+00:54:53,849 --> 00:54:56,849
+and these are
+
+578
+00:54:56,849 --> 00:54:59,849
+9 examples of the simulations
+
+579
+00:54:59,849 --> 00:55:02,849
+and according
+
+580
+00:55:02,849 --> 00:55:05,849
+to my simulation
+
+581
+00:55:05,849 --> 00:55:09,300
+825
+
+582
+00:55:09,300 --> 00:55:12,300
+of the
+
+583
+00:55:12,300 --> 00:55:15,300
+1000 contains
+
+584
+00:55:15,300 --> 00:55:18,300
+an element greater than 7
+
+585
+00:55:18,300 --> 00:55:21,300
+earthquake in the
+
+586
+00:55:21,300 --> 00:55:24,300
+50 years time window
+
+587
+00:55:24,300 --> 00:55:27,460
+so these are my
+
+588
+00:55:27,460 --> 00:55:30,550
+main limits
+
+589
+00:55:30,550 --> 00:55:33,550
+sorry to interrupt you
+
+590
+00:55:33,550 --> 00:55:36,550
+have you done the same using the Poisson
+
+591
+00:55:36,550 --> 00:55:39,550
+to see how it would change
+
+592
+00:55:39,550 --> 00:55:42,550
+I mean the same simulation
+
+593
+00:55:42,550 --> 00:55:45,550
+actually in here
+
+594
+00:55:45,550 --> 00:55:48,550
+I was trying to
+
+595
+00:55:48,550 --> 00:55:51,550
+emphasize
+
+596
+00:55:51,550 --> 00:55:54,550
+what was the difference
+
+597
+00:55:54,550 --> 00:55:57,550
+by using the only Poisson processes
+
+598
+00:55:57,550 --> 00:56:00,550
+and
+
+599
+00:56:00,550 --> 00:56:03,550
+reneval plus stress interaction
+
+600
+00:56:03,550 --> 00:56:06,550
+for example in this segment
+
+601
+00:56:06,550 --> 00:56:09,550
+the Poisson process gives
+
+602
+00:56:09,550 --> 00:56:12,550
+2 year probability of magnitude greater than 7
+
+603
+00:56:12,550 --> 00:56:15,550
+is
+
+604
+00:56:15,550 --> 00:56:18,550
+14%
+
+605
+00:56:18,550 --> 00:56:21,550
+but in this method gives
+
+606
+00:56:21,550 --> 00:56:25,550
+25%
+
+607
+00:56:25,550 --> 00:56:28,550
+because it's
+
+608
+00:56:28,550 --> 00:56:32,670
+relatively new
+
+609
+00:56:32,670 --> 00:56:35,670
+so also
+
+610
+00:56:35,670 --> 00:56:38,670
+you can see that
+
+611
+00:56:38,670 --> 00:56:41,699
+for all segments
+
+612
+00:56:41,699 --> 00:56:45,469
+I made it
+
+613
+00:56:45,469 --> 00:56:48,469
+these are the Poissonian
+
+614
+00:56:48,469 --> 00:56:51,469
+probabilities
+
+615
+00:56:51,469 --> 00:56:54,469
+and these are the reneval probabilities
+
+616
+00:56:54,469 --> 00:56:57,469
+reneval plus stress interaction
+
+617
+00:56:57,469 --> 00:57:01,210
+am I clear
+
+618
+00:57:01,210 --> 00:57:04,619
+this part
+
+619
+00:57:04,619 --> 00:57:07,619
+I recall the differences
+
+620
+00:57:07,619 --> 00:57:10,619
+in the rates you have calculated here
+
+621
+00:57:10,619 --> 00:57:13,619
+but the simulation that you showed
+
+622
+00:57:13,619 --> 00:57:16,619
+I was specifically asking about
+
+623
+00:57:16,619 --> 00:57:19,619
+that simulation that you showed
+
+624
+00:57:19,619 --> 00:57:22,619
+that you generated a catalogue
+
+625
+00:57:22,619 --> 00:57:25,619
+1000x
+
+626
+00:57:25,619 --> 00:57:28,619
+and out of more than 800 of them
+
+627
+00:57:28,619 --> 00:57:31,619
+you said you saw that a magnitude 7
+
+628
+00:57:31,619 --> 00:57:34,619
+earthquake happened in your area of interest
+
+629
+00:57:34,619 --> 00:57:37,619
+so like a very
+
+630
+00:57:37,619 --> 00:57:40,619
+immediate comparison would be to
+
+631
+00:57:40,619 --> 00:57:43,619
+generate these catalogs using the timing
+
+632
+00:57:43,619 --> 00:57:46,619
+variant assumption which is Poisson
+
+633
+00:57:46,619 --> 00:57:49,619
+and see how would that change
+
+634
+00:57:49,619 --> 00:57:52,619
+prediction of large earthquakes
+
+635
+00:57:52,619 --> 00:57:55,619
+I mean it's just another way of visualizing
+
+636
+00:57:55,619 --> 00:57:58,619
+your results and to see the effect
+
+637
+00:57:58,619 --> 00:58:01,619
+of this memory dependent assumption
+
+638
+00:58:01,619 --> 00:58:04,619
+yeah I now understand
+
+639
+00:58:04,619 --> 00:58:07,619
+better yeah I have to
+
+640
+00:58:07,619 --> 00:58:10,619
+make both Poissonian
+
+641
+00:58:10,619 --> 00:58:13,619
+catalogs and the reneval
+
+642
+00:58:13,619 --> 00:58:16,619
+plus interaction catalogs
+
+643
+00:58:16,619 --> 00:58:24,300
+on the reneval once yes
+
+644
+00:58:24,300 --> 00:58:27,809
+so
+
+645
+00:58:27,809 --> 00:58:30,809
+these are actually my main
+
+646
+00:58:30,809 --> 00:58:33,809
+limits
+
+647
+00:58:33,809 --> 00:58:36,809
+there are really
+
+648
+00:58:36,809 --> 00:58:39,809
+as Seroja said
+
+649
+00:58:39,809 --> 00:58:42,809
+there are really different
+
+650
+00:58:42,809 --> 00:58:45,809
+studies
+
+651
+00:58:45,809 --> 00:58:48,809
+statistical uncertainties
+
+652
+00:58:48,809 --> 00:58:52,840
+both epistemi
+
+653
+00:58:52,840 --> 00:58:56,289
+and different
+
+654
+00:58:56,289 --> 00:58:59,289
+uncertainties in here
+
+655
+00:58:59,289 --> 00:59:02,289
+so my intention is
+
+656
+00:59:02,289 --> 00:59:05,289
+work all of these
+
+657
+00:59:05,289 --> 00:59:08,289
+different
+
+658
+00:59:08,289 --> 00:59:11,289
+logic tree assumptions
+
+659
+00:59:11,289 --> 00:59:14,289
+and made this
+
+660
+00:59:14,289 --> 00:59:17,289
+plan to end this
+
+661
+00:59:17,289 --> 00:59:20,289
+time dependent forecast part
+
+662
+00:59:20,289 --> 00:59:23,289
+these actually
+
+663
+00:59:23,289 --> 00:59:26,289
+my work packages
+
+664
+00:59:26,289 --> 00:59:29,289
+I actually
+
+665
+00:59:29,289 --> 00:59:32,289
+completed the data part
+
+666
+00:59:32,289 --> 00:59:35,289
+and I am at the middle of
+
+667
+00:59:35,289 --> 00:59:38,289
+time dependent rapture forecast part
+
+668
+00:59:38,289 --> 00:59:41,289
+literature is the ongoing study
+
+669
+00:59:41,289 --> 00:59:44,289
+and after
+
+670
+00:59:44,289 --> 00:59:47,289
+this rapture forecast part
+
+671
+00:59:47,289 --> 00:59:50,289
+I will incorporate the short term clustering
+
+672
+00:59:50,289 --> 00:59:53,289
+into my catalogs
+
+673
+00:59:53,289 --> 00:59:56,289
+and also my plan is to
+
+674
+00:59:56,289 --> 00:59:59,289
+start ground motion non-argu
+
+675
+00:59:59,289 --> 01:00:02,289
+density
+
+676
+01:00:02,289 --> 01:00:05,320
+by the second
+
+677
+01:00:05,320 --> 01:00:08,320
+version of this meeting
+
+678
+01:00:08,320 --> 01:00:11,320
+as an output
+
+679
+01:00:11,320 --> 01:00:14,320
+I have some ideas for
+
+680
+01:00:14,320 --> 01:00:17,320
+conferences
+
+681
+01:00:17,320 --> 01:00:20,320
+or maybe if
+
+682
+01:00:20,320 --> 01:00:23,320
+this rapture
+
+683
+01:00:23,320 --> 01:00:26,320
+forecasting processes comes to end
+
+684
+01:00:26,320 --> 01:00:29,320
+a paper about
+
+685
+01:00:29,320 --> 01:00:32,320
+rapture forecast part
+
+686
+01:00:32,320 --> 01:00:35,320
+of this thesis
+
+687
+01:00:35,320 --> 01:00:38,320
+and a paper about the catalog part
+
+688
+01:00:38,320 --> 01:00:41,320
+but
+
+689
+01:00:41,320 --> 01:00:44,320
+these can be actually all of them
+
+690
+01:00:44,320 --> 01:00:47,320
+can be changed by your thoughts
+
+691
+01:00:47,320 --> 01:00:50,900
+so yes
+
+692
+01:00:50,900 --> 01:00:53,900
+these are my questions
+
+693
+01:00:53,900 --> 01:00:56,900
+to you and my some
+
+694
+01:00:56,900 --> 01:00:59,900
+little requests
+
+695
+01:00:59,900 --> 01:01:02,900
+the question is the method
+
+696
+01:01:02,900 --> 01:01:05,900
+acceptable as the basis on which the sampling
+
+697
+01:01:05,900 --> 01:01:08,900
+logic tree is widened
+
+698
+01:01:08,900 --> 01:01:11,900
+and rapture forecast paper is written
+
+699
+01:01:11,900 --> 01:01:14,900
+and also the
+
+700
+01:01:14,900 --> 01:01:17,900
+request are the
+
+701
+01:01:17,900 --> 01:01:20,900
+ufuk hocam
+
+702
+01:01:20,900 --> 01:01:23,900
+exposure data package
+
+703
+01:01:23,900 --> 01:01:26,900
+vs30 and capacity curves
+
+704
+01:01:26,900 --> 01:01:29,900
+and Fatimo hocam
+
+705
+01:01:29,900 --> 01:01:32,900
+the notes about the non-argodic formulation
+
+706
+01:01:33,900 --> 01:01:36,900
+so thank you
+
+707
+01:01:36,900 --> 01:01:40,699
+for listening me
+
+708
+01:01:40,699 --> 01:01:43,699
+I tried to make it
+
+709
+01:01:43,699 --> 01:01:46,699
+in 30 minutes
+
+710
+01:01:46,699 --> 01:01:49,699
+actually I rush
+
+711
+01:01:49,699 --> 01:01:52,860
+in some points
+
+712
+01:01:52,860 --> 01:01:55,860
+but if you have anything
+
+713
+01:01:55,860 --> 01:01:58,860
+to listen again
+
+714
+01:01:58,860 --> 01:02:07,780
+I can happy
+
+715
+01:02:07,780 --> 01:02:12,980
+if there is any questions
+
+716
+01:02:12,980 --> 01:02:15,980
+any comments
+
+717
+01:02:15,980 --> 01:02:19,500
+any suggestions
+
+718
+01:02:19,500 --> 01:02:22,500
+recommendations
+
+719
+01:02:22,500 --> 01:02:25,500
+thank you very much
+
+720
+01:02:25,500 --> 01:02:28,909
+thank you very much
+
+721
+01:02:28,909 --> 01:02:31,909
+for the presentation
+
+722
+01:02:31,909 --> 01:02:34,909
+very comprehensive
+
+723
+01:02:34,909 --> 01:02:37,909
+work so congratulations
+
+724
+01:02:37,909 --> 01:02:40,909
+on completing this part
+
+725
+01:02:40,909 --> 01:02:43,909
+before I make some comments to make sure
+
+726
+01:02:43,909 --> 01:02:46,909
+so I remember that I should give you the notes
+
+727
+01:02:46,909 --> 01:02:49,909
+on the
+
+728
+01:02:49,909 --> 01:02:54,380
+let's say
+
+729
+01:02:54,380 --> 01:02:57,380
+non Poissonian formulation
+
+730
+01:02:57,380 --> 01:03:01,380
+but what do you mean about the tree class selection
+
+731
+01:03:01,380 --> 01:03:04,380
+that part can you remind me
+
+732
+01:03:04,380 --> 01:03:07,380
+actually
+
+733
+01:03:07,380 --> 01:03:10,380
+tree class selection is one of my test
+
+734
+01:03:10,380 --> 01:03:13,380
+criteria
+
+735
+01:03:13,380 --> 01:03:16,380
+it is not about your formulations
+
+736
+01:03:16,380 --> 01:03:20,340
+so is it about
+
+737
+01:03:20,340 --> 01:03:23,340
+so do you mean about how to select between different models
+
+738
+01:03:23,340 --> 01:03:26,340
+is that what you mean
+
+739
+01:03:26,340 --> 01:03:30,019
+because I wasn't clear what
+
+740
+01:03:30,019 --> 01:03:33,019
+do you mean by the tree class selection
+
+741
+01:03:33,019 --> 01:03:36,139
+so that didn't recall
+
+742
+01:03:36,139 --> 01:03:40,230
+yes
+
+743
+01:03:40,230 --> 01:03:43,230
+actually the tree class selection
+
+744
+01:03:43,230 --> 01:03:46,230
+is about the
+
+745
+01:03:46,230 --> 01:03:49,230
+epistemic uncertainties
+
+746
+01:03:49,230 --> 01:03:52,230
+yes
+
+747
+01:03:52,230 --> 01:03:55,230
+location dependent
+
+748
+01:03:55,230 --> 01:03:58,230
+stable uncertainties
+
+749
+01:03:58,230 --> 01:04:01,230
+and the historical ones in my presentation
+
+750
+01:04:01,230 --> 01:04:04,230
+I will show you
+
+751
+01:04:04,230 --> 01:04:09,340
+epistemic parameter
+
+752
+01:04:09,340 --> 01:04:14,809
+especially fixed effects
+
+753
+01:04:14,809 --> 01:04:18,539
+and the historical
+
+754
+01:04:18,539 --> 01:04:21,539
+yeah I remember that was the original
+
+755
+01:04:21,539 --> 01:04:24,539
+yes yes okay
+
+756
+01:04:24,539 --> 01:04:27,539
+I said that I will compare
+
+757
+01:04:27,539 --> 01:04:30,539
+your formulations
+
+758
+01:04:30,539 --> 01:04:33,539
+with this framework
+
+759
+01:04:33,539 --> 01:04:37,090
+I will try to compare
+
+760
+01:04:37,090 --> 01:04:40,090
+okay so that's what you meant by tree classes
+
+761
+01:04:40,090 --> 01:04:43,090
+okay now it's clear
+
+762
+01:04:43,090 --> 01:04:50,980
+so okay
+
+763
+01:04:50,980 --> 01:04:53,980
+in fact some of my questions are related
+
+764
+01:04:53,980 --> 01:04:56,980
+to this classification
+
+765
+01:04:56,980 --> 01:05:01,139
+of uncertainties
+
+766
+01:05:01,139 --> 01:05:04,139
+so first of all I would just
+
+767
+01:05:04,139 --> 01:05:07,139
+like to ask you the question
+
+768
+01:05:07,139 --> 01:05:10,139
+that I guess is very usual among
+
+769
+01:05:10,139 --> 01:05:13,170
+examiner
+
+770
+01:05:13,170 --> 01:05:16,170
+so if someone asks you
+
+771
+01:05:16,170 --> 01:05:19,170
+to explain in
+
+772
+01:05:19,170 --> 01:05:22,170
+let's say one phrase the innovative contribution
+
+773
+01:05:22,170 --> 01:05:26,539
+of your thesis how would you describe that
+
+774
+01:05:26,539 --> 01:05:29,639
+yeah actually
+
+775
+01:05:29,639 --> 01:05:32,739
+in one sentence
+
+776
+01:05:32,739 --> 01:05:35,739
+or even two
+
+777
+01:05:35,739 --> 01:05:38,739
+I would say like a synthetic description
+
+778
+01:05:38,739 --> 01:05:41,739
+for the probabilistic
+
+779
+01:05:41,739 --> 01:05:44,739
+seismic hazard
+
+780
+01:05:44,739 --> 01:05:47,739
+and risk assessment
+
+781
+01:05:47,739 --> 01:05:50,739
+there are three main assumptions
+
+782
+01:05:50,739 --> 01:05:53,739
+and all of them are
+
+783
+01:05:53,739 --> 01:05:56,739
+non-ergodic assumptions
+
+784
+01:05:56,739 --> 01:05:59,739
+the first one is the
+
+785
+01:05:59,739 --> 01:06:02,739
+about the Pozonian process
+
+786
+01:06:02,739 --> 01:06:05,739
+for the earthquake catalogs
+
+787
+01:06:05,739 --> 01:06:07,739
+and the second one is the ground motion models
+
+788
+01:06:07,739 --> 01:06:10,739
+and the third one is the damage
+
+789
+01:06:10,739 --> 01:06:13,739
+state of the
+
+790
+01:06:13,739 --> 01:06:16,739
+building exposures
+
+791
+01:06:16,739 --> 01:06:19,739
+my intention is
+
+792
+01:06:19,739 --> 01:06:22,739
+to investigate how these three
+
+793
+01:06:22,739 --> 01:06:25,739
+ergodic assumptions
+
+794
+01:06:25,739 --> 01:06:28,739
+show
+
+795
+01:06:28,739 --> 01:06:31,739
+cause differences
+
+796
+01:06:31,739 --> 01:06:34,739
+in loss matrix like
+
+797
+01:06:34,739 --> 01:06:37,739
+failures or the average
+
+798
+01:06:37,739 --> 01:06:40,739
+annual losses
+
+799
+01:06:40,739 --> 01:06:43,739
+also
+
+800
+01:06:43,739 --> 01:06:46,739
+my thesis will be
+
+801
+01:06:46,739 --> 01:06:49,739
+I think
+
+802
+01:06:49,739 --> 01:06:52,769
+help for both
+
+803
+01:06:52,769 --> 01:06:55,769
+design basis map studies
+
+804
+01:06:55,769 --> 01:06:58,829
+and also
+
+805
+01:06:58,829 --> 01:07:01,829
+CAT models
+
+806
+01:07:01,829 --> 01:07:05,630
+and insurance industry
+
+807
+01:07:05,630 --> 01:07:08,630
+okay great
+
+808
+01:07:08,630 --> 01:07:11,630
+so from what you say
+
+809
+01:07:11,630 --> 01:07:14,630
+I understand that you are trying to
+
+810
+01:07:14,630 --> 01:07:17,630
+you're aiming to unify
+
+811
+01:07:17,630 --> 01:07:20,630
+kind of these
+
+812
+01:07:20,630 --> 01:07:24,050
+let's say different assumptions
+
+813
+01:07:24,050 --> 01:07:27,050
+so one of them is
+
+814
+01:07:27,050 --> 01:07:30,050
+let's say non Pozonian assumption
+
+815
+01:07:30,050 --> 01:07:33,050
+non Pozonian
+
+816
+01:07:33,050 --> 01:07:36,050
+then is the ground motion
+
+817
+01:07:36,050 --> 01:07:39,050
+ergodic and non ergodic ground motion
+
+818
+01:07:39,050 --> 01:07:42,050
+and the third one is the cumulative damage
+
+819
+01:07:42,050 --> 01:07:45,050
+and you're going to show that all of them
+
+820
+01:07:45,050 --> 01:07:48,050
+can be classified as non-ergodicity
+
+821
+01:07:48,050 --> 01:07:51,050
+and you want to see its effect
+
+822
+01:07:51,050 --> 01:07:54,050
+in the overall loss assessment
+
+823
+01:07:54,050 --> 01:07:57,050
+framework
+
+824
+01:07:57,050 --> 01:08:00,050
+all together
+
+825
+01:08:00,050 --> 01:08:03,050
+and clearly that is very interesting
+
+826
+01:08:03,050 --> 01:08:06,050
+because it might not be obvious
+
+827
+01:08:06,050 --> 01:08:09,050
+from the beginning that they can all be
+
+828
+01:08:09,050 --> 01:08:12,050
+presented as some category
+
+829
+01:08:12,050 --> 01:08:15,050
+of non ergodicity
+
+830
+01:08:15,050 --> 01:08:18,050
+so I would really suggest
+
+831
+01:08:18,050 --> 01:08:21,050
+in your
+
+832
+01:08:21,050 --> 01:08:24,050
+eventual writing
+
+833
+01:08:24,050 --> 01:08:27,050
+to dedicate some space
+
+834
+01:08:27,050 --> 01:08:30,050
+to the conceptual discussion
+
+835
+01:08:30,050 --> 01:08:33,050
+of what is non ergodicity
+
+836
+01:08:33,050 --> 01:08:36,050
+so what would be your definition of non ergodicity
+
+837
+01:08:36,050 --> 01:08:39,050
+and how you argue that these three
+
+838
+01:08:39,050 --> 01:08:42,140
+effects they are all non ergodic
+
+839
+01:08:42,140 --> 01:08:45,140
+and then obviously the paper
+
+840
+01:08:45,140 --> 01:08:48,140
+by the Eger region will be very useful in this sense
+
+841
+01:08:48,140 --> 01:08:51,140
+and why it is important
+
+842
+01:08:51,140 --> 01:08:54,140
+to distinguish between ergodicity
+
+843
+01:08:54,140 --> 01:08:57,180
+and non ergodicity
+
+844
+01:08:57,180 --> 01:09:00,180
+and how it is going to affect the risk formulation
+
+845
+01:09:00,180 --> 01:09:03,180
+so I think this is very very strong
+
+846
+01:09:03,180 --> 01:09:06,180
+but clearly you would need to
+
+847
+01:09:06,180 --> 01:09:10,039
+kind of show it to the
+
+848
+01:09:10,039 --> 01:09:13,039
+let's say when you present
+
+849
+01:09:13,039 --> 01:09:16,039
+and also for the documentation of your thesis
+
+850
+01:09:16,039 --> 01:09:19,039
+dedicate a place to discussing these
+
+851
+01:09:19,039 --> 01:09:22,039
+different let's say effects
+
+852
+01:09:22,039 --> 01:09:25,039
+and then bring them all together
+
+853
+01:09:25,039 --> 01:09:28,039
+clearly I will send you
+
+854
+01:09:28,039 --> 01:09:31,039
+the write up so that can also
+
+855
+01:09:31,039 --> 01:09:34,039
+help in your organization
+
+856
+01:09:34,039 --> 01:09:37,039
+I would imagine it would be one of the chapters
+
+857
+01:09:37,039 --> 01:09:40,039
+of your thesis to kind of show that these are
+
+858
+01:09:40,039 --> 01:09:43,039
+in fact they are different
+
+859
+01:09:43,039 --> 01:09:46,039
+types of ergodicity
+
+860
+01:09:46,039 --> 01:09:49,039
+and then you would show why it is important
+
+861
+01:09:49,039 --> 01:09:52,039
+I mean to know whether
+
+862
+01:09:52,039 --> 01:09:55,039
+parameter is ergodic or is non ergodic
+
+863
+01:09:55,039 --> 01:09:58,039
+right and why it is important
+
+864
+01:09:58,039 --> 01:10:01,039
+so I think that is really important to show
+
+865
+01:10:01,039 --> 01:10:04,579
+so that's one thing
+
+866
+01:10:04,579 --> 01:10:07,579
+and it relates to your request from me
+
+867
+01:10:07,579 --> 01:10:10,579
+in fact I remember to write that down
+
+868
+01:10:10,579 --> 01:10:13,579
+and I have to also say that
+
+869
+01:10:13,579 --> 01:10:16,579
+because the notes that I mentioned to you
+
+870
+01:10:16,579 --> 01:10:19,579
+were not really as advanced
+
+871
+01:10:19,579 --> 01:10:22,579
+as what you have in mind right now
+
+872
+01:10:22,579 --> 01:10:25,579
+so my notes were only
+
+873
+01:10:25,579 --> 01:10:28,579
+like very simple, only focused on the effect
+
+874
+01:10:28,579 --> 01:10:31,579
+of a non-Personian assumption on the hazard
+
+875
+01:10:31,579 --> 01:10:34,579
+formulation so it's like a very special
+
+876
+01:10:34,579 --> 01:10:37,579
+case of what you're looking at
+
+877
+01:10:37,579 --> 01:10:40,579
+but clearly I see where you're going
+
+878
+01:10:40,579 --> 01:10:43,579
+so that is very interesting
+
+879
+01:10:43,579 --> 01:10:46,579
+but would need to be described to the reader
+
+880
+01:10:46,579 --> 01:10:50,539
+or to your audience for your thesis basically
+
+881
+01:10:50,539 --> 01:10:53,539
+so I guess that is one
+
+882
+01:10:53,539 --> 01:10:56,579
+the other question
+
+883
+01:10:56,579 --> 01:10:59,699
+comments that I have
+
+884
+01:10:59,699 --> 01:11:02,699
+relates to your
+
+885
+01:11:02,699 --> 01:11:05,899
+the use of
+
+886
+01:11:05,899 --> 01:11:08,899
+let's say the Brownian distribution
+
+887
+01:11:08,899 --> 01:11:11,899
+and the Bpt
+
+888
+01:11:11,899 --> 01:11:14,899
+so clearly this is not the only memory dependent distribution
+
+889
+01:11:14,899 --> 01:11:17,899
+so how did you decide
+
+890
+01:11:17,899 --> 01:11:21,310
+that this was the best model to use
+
+891
+01:11:21,310 --> 01:11:24,310
+did you have any criteria based on evidence
+
+892
+01:11:24,310 --> 01:11:27,310
+actually I used it because
+
+893
+01:11:27,310 --> 01:11:30,310
+the USERF studies by USTS
+
+894
+01:11:30,310 --> 01:11:33,310
+is using the Bpt
+
+895
+01:11:33,310 --> 01:11:36,310
+so I didn't make a
+
+896
+01:11:36,310 --> 01:11:39,310
+clear comparison among other
+
+897
+01:11:39,310 --> 01:11:42,310
+kind of
+
+898
+01:11:42,310 --> 01:11:45,859
+works
+
+899
+01:11:45,859 --> 01:11:48,859
+so you know that you can make a model class selection
+
+900
+01:11:48,859 --> 01:11:51,949
+which will be really
+
+901
+01:11:51,949 --> 01:11:54,949
+a very important contribution
+
+902
+01:11:54,949 --> 01:11:57,949
+because obviously you're being research
+
+903
+01:11:57,949 --> 01:12:00,949
+so I mean one can ask you
+
+904
+01:12:00,949 --> 01:12:03,949
+well maybe for the US catalog
+
+905
+01:12:03,949 --> 01:12:06,949
+the Bpt was the best model
+
+906
+01:12:06,949 --> 01:12:09,949
+how could you be sure that it would also be the best model
+
+907
+01:12:09,949 --> 01:12:12,949
+for Marmara
+
+908
+01:12:12,949 --> 01:12:15,949
+and you would do it based on your evidence
+
+909
+01:12:15,949 --> 01:12:18,949
+based on your catalog
+
+910
+01:12:18,949 --> 01:12:21,949
+for example
+
+911
+01:12:21,949 --> 01:12:24,949
+you can use the Bayezian model class selection
+
+912
+01:12:24,949 --> 01:12:27,949
+exactly the same way as we did in our paper
+
+913
+01:12:27,949 --> 01:12:30,949
+so it would just use
+
+914
+01:12:30,949 --> 01:12:33,949
+Bpt
+
+915
+01:12:33,949 --> 01:12:36,949
+and then the others
+
+916
+01:12:36,949 --> 01:12:39,949
+that are common to use
+
+917
+01:12:39,949 --> 01:12:42,949
+is the gamma distribution
+
+918
+01:12:42,949 --> 01:12:45,949
+and then
+
+919
+01:12:45,949 --> 01:12:48,949
+I think it's the gamma
+
+920
+01:12:48,949 --> 01:12:51,949
+you know it from the literature
+
+921
+01:12:51,949 --> 01:12:55,140
+so you can see which one of these models
+
+922
+01:12:55,140 --> 01:12:58,140
+is best for Marmara
+
+923
+01:12:58,140 --> 01:13:01,140
+and clearly I'm sure maybe in literature
+
+924
+01:13:01,140 --> 01:13:04,140
+someone has done something among the studies
+
+925
+01:13:04,140 --> 01:13:07,140
+that you showed for Marmara
+
+926
+01:13:07,140 --> 01:13:10,140
+because it's obviously
+
+927
+01:13:10,140 --> 01:13:13,140
+it is a modeling choice to use Bpt
+
+928
+01:13:13,140 --> 01:13:16,140
+you could have chosen another one and your results
+
+929
+01:13:16,140 --> 01:13:20,550
+may have totally changed
+
+930
+01:13:20,550 --> 01:13:23,710
+so that is something to consider
+
+931
+01:13:23,710 --> 01:13:27,579
+ok I will ask you
+
+932
+01:13:27,579 --> 01:13:30,579
+to justify everything and everything
+
+933
+01:13:30,579 --> 01:13:33,899
+you are relying on
+
+934
+01:13:33,899 --> 01:13:38,180
+the code sheriffs
+
+935
+01:13:38,180 --> 01:13:42,579
+it is using that model
+
+936
+01:13:42,579 --> 01:13:45,579
+actually sheriffs is used for
+
+937
+01:13:45,579 --> 01:13:48,579
+the rate distribution
+
+938
+01:13:48,579 --> 01:13:51,579
+for the different segmentation
+
+939
+01:13:51,579 --> 01:13:54,579
+but the other codes
+
+940
+01:13:54,579 --> 01:13:57,579
+are written by me
+
+941
+01:13:57,579 --> 01:14:00,579
+but
+
+942
+01:14:00,579 --> 01:14:03,579
+actually I have
+
+943
+01:14:03,579 --> 01:14:06,579
+code framework slide
+
+944
+01:14:06,579 --> 01:14:09,579
+at the end as a backup
+
+945
+01:14:09,579 --> 01:14:16,710
+I can show you
+
+946
+01:14:16,710 --> 01:14:23,810
+yeah
+
+947
+01:14:23,810 --> 01:14:26,810
+this shows the code
+
+948
+01:14:26,810 --> 01:14:29,810
+pipeline
+
+949
+01:14:29,810 --> 01:14:33,000
+as a plan
+
+950
+01:14:33,000 --> 01:14:36,000
+my inputs are the
+
+951
+01:14:36,000 --> 01:14:39,000
+earthquake catalog, fault input table
+
+952
+01:14:39,000 --> 01:14:42,000
+slip rates, last ruptures creep rates
+
+953
+01:14:42,000 --> 01:14:45,000
+logic tree branches
+
+954
+01:14:45,000 --> 01:14:48,000
+and
+
+955
+01:14:48,000 --> 01:14:51,000
+these are the selection model
+
+956
+01:14:51,000 --> 01:14:54,000
+part, sheriffs
+
+957
+01:14:54,000 --> 01:14:57,000
+gives the only this part
+
+958
+01:14:57,000 --> 01:15:00,000
+and these other parts are
+
+959
+01:15:01,000 --> 01:15:04,479
+actually our own code
+
+960
+01:15:04,479 --> 01:15:07,479
+and at the end
+
+961
+01:15:07,479 --> 01:15:10,479
+I will make independent check
+
+962
+01:15:10,479 --> 01:15:17,000
+with the open code
+
+963
+01:15:17,000 --> 01:15:20,350
+I mean you need to justify
+
+964
+01:15:20,350 --> 01:15:23,770
+the use of sheriffs code
+
+965
+01:15:23,770 --> 01:15:26,770
+there might be a question
+
+966
+01:15:26,770 --> 01:15:29,800
+why are you using that one and why not the other one
+
+967
+01:15:29,800 --> 01:15:32,800
+or why not you
+
+968
+01:15:32,800 --> 01:15:35,800
+produce your algorithm
+
+969
+01:15:35,800 --> 01:15:39,819
+ok
+
+970
+01:15:39,819 --> 01:15:42,890
+in fact
+
+971
+01:15:42,890 --> 01:15:45,890
+just related to the selection
+
+972
+01:15:45,890 --> 01:15:48,890
+of your memory dependent distribution
+
+973
+01:15:48,890 --> 01:15:51,890
+you could even
+
+974
+01:15:51,890 --> 01:15:54,890
+you can do it only for example
+
+975
+01:15:54,890 --> 01:15:57,890
+you can start doing it for the segment
+
+976
+01:15:57,890 --> 01:16:00,949
+where you have the seismic gap
+
+977
+01:16:00,949 --> 01:16:03,949
+and just see which are the events that have happened
+
+978
+01:16:03,949 --> 01:16:06,949
+I mean larger than a certain magnitude
+
+979
+01:16:06,949 --> 01:16:10,210
+and you can kind of get
+
+980
+01:16:10,210 --> 01:16:13,210
+their interarrival times basically
+
+981
+01:16:13,210 --> 01:16:16,210
+and based on that information you can just see
+
+982
+01:16:16,210 --> 01:16:19,210
+which distribution fits better that interarrival time
+
+983
+01:16:19,210 --> 01:16:22,210
+so something like that
+
+984
+01:16:22,210 --> 01:16:25,210
+I mean it's a kind of a more
+
+985
+01:16:25,210 --> 01:16:28,659
+how to say
+
+986
+01:16:28,659 --> 01:16:31,659
+the way of just justifying
+
+987
+01:16:31,659 --> 01:16:34,659
+but I'm sure there should be something in the literature
+
+988
+01:16:34,659 --> 01:16:37,659
+it's not as much as one hopes to see
+
+989
+01:16:37,659 --> 01:16:40,659
+like a justification of why you choose
+
+990
+01:16:40,659 --> 01:16:43,659
+a certain model as opposed to the other one
+
+991
+01:16:43,659 --> 01:16:46,659
+so yeah
+
+992
+01:16:46,659 --> 01:16:49,659
+would be worth it to give it a look
+
+993
+01:16:49,659 --> 01:16:52,659
+and since you're looking at large magnitudes
+
+994
+01:16:52,659 --> 01:16:55,659
+there are not that many events
+
+995
+01:16:55,659 --> 01:16:58,659
+but a time consuming calculation
+
+996
+01:16:58,659 --> 01:17:02,390
+for example
+
+997
+01:17:02,390 --> 01:17:05,390
+we did something similar
+
+998
+01:17:05,390 --> 01:17:08,390
+let me put it in the things to send to you
+
+999
+01:17:08,390 --> 01:17:11,390
+I can send you the presentation
+
+1000
+01:17:11,390 --> 01:17:14,649
+we did something similar for the
+
+1001
+01:17:14,649 --> 01:17:17,649
+for the central Chile fault
+
+1002
+01:17:17,649 --> 01:17:20,649
+and so we were trying to see
+
+1003
+01:17:20,649 --> 01:17:23,649
+which model describes better the interarrival time
+
+1004
+01:17:24,649 --> 01:17:27,649
+and we were looking at
+
+1005
+01:17:27,649 --> 01:17:30,649
+I think magnitude greater than 8 point something
+
+1006
+01:17:30,649 --> 01:17:33,649
+so there were two events
+
+1007
+01:17:33,649 --> 01:17:36,649
+let's say in the last 500-600 years
+
+1008
+01:17:36,649 --> 01:17:39,649
+so it was not that many
+
+1009
+01:17:39,649 --> 01:17:42,739
+but it was still data
+
+1010
+01:17:42,739 --> 01:17:45,739
+so based on that evidence we could say for example
+
+1011
+01:17:45,739 --> 01:17:48,739
+I think for example we showed that BPD works better
+
+1012
+01:17:48,739 --> 01:17:51,739
+something like that
+
+1013
+01:17:51,739 --> 01:17:54,739
+because I think we have only a presentation of that
+
+1014
+01:17:54,739 --> 01:17:58,130
+I think we showed it in each
+
+1015
+01:17:58,130 --> 01:18:03,310
+let me put it in the list of things to send
+
+1016
+01:18:03,310 --> 01:18:06,310
+thank you
+
+1017
+01:18:06,310 --> 01:18:09,310
+regarding to ergodic assumptions
+
+1018
+01:18:09,310 --> 01:18:14,310
+and non-ergodic city framework
+
+1019
+01:18:14,310 --> 01:18:17,310
+I was thinking of submitting
+
+1020
+01:18:17,310 --> 01:18:20,310
+paper for second conference
+
+1021
+01:18:20,310 --> 01:18:24,310
+but I think it's in June
+
+1022
+01:18:24,310 --> 01:18:27,310
+or something
+
+1023
+01:18:27,310 --> 01:18:30,310
+it's in July
+
+1024
+01:18:30,310 --> 01:18:33,310
+but I see that
+
+1025
+01:18:33,310 --> 01:18:36,310
+the abstract deadline was
+
+1026
+01:18:36,310 --> 01:18:39,310
+in November
+
+1027
+01:18:39,310 --> 01:18:42,310
+I think they have closed the abstract
+
+1028
+01:18:42,310 --> 01:18:45,310
+these are closed
+
+1029
+01:18:45,310 --> 01:18:48,310
+but if you mind
+
+1030
+01:18:48,310 --> 01:18:53,300
+we can submit somewhere else
+
+1031
+01:18:53,300 --> 01:18:57,779
+actually it is
+
+1032
+01:18:57,779 --> 01:19:01,779
+the more important is to work
+
+1033
+01:19:01,779 --> 01:19:05,779
+but if you want we can submit somewhere
+
+1034
+01:19:05,779 --> 01:19:13,720
+I think the important conferences
+
+1035
+01:19:13,720 --> 01:19:17,720
+this summer are the second one
+
+1036
+01:19:17,720 --> 01:19:20,720
+and then there is IUGG
+
+1037
+01:19:20,720 --> 01:19:23,720
+in southern Korea
+
+1038
+01:19:23,720 --> 01:19:26,720
+but if you are planning to go to southern Korea
+
+1039
+01:19:26,720 --> 01:19:29,720
+this summer these are the ones
+
+1040
+01:19:29,720 --> 01:19:32,850
+and obviously there is EGU
+
+1041
+01:19:32,850 --> 01:19:35,850
+and there is AGU which will be next year
+
+1042
+01:19:35,850 --> 01:19:38,850
+so you have a choice based on how advanced you are
+
+1043
+01:19:38,850 --> 01:19:41,850
+with your work
+
+1044
+01:19:41,850 --> 01:19:44,850
+so the first conference
+
+1045
+01:19:44,850 --> 01:19:47,850
+the first stop exactly is EGU
+
+1046
+01:19:47,850 --> 01:19:51,039
+the deadline is 12th of January
+
+1047
+01:19:51,039 --> 01:19:54,199
+and then there is IUGG
+
+1048
+01:19:54,199 --> 01:19:57,199
+in Korea, in July
+
+1049
+01:19:57,199 --> 01:20:00,199
+and then there is AGU
+
+1050
+01:20:00,199 --> 01:20:03,199
+which is usually in December in the US
+
+1051
+01:20:03,199 --> 01:20:06,199
+there is also if I'm not wrong
+
+1052
+01:20:06,199 --> 01:20:09,199
+the ERI annual meetings
+
+1053
+01:20:09,199 --> 01:20:12,300
+turns into an earthquake conference
+
+1054
+01:20:12,300 --> 01:20:15,300
+starting next year
+
+1055
+01:20:15,300 --> 01:20:18,300
+next year
+
+1056
+01:20:18,300 --> 01:20:21,300
+next year
+
+1057
+01:20:21,300 --> 01:20:24,619
+next year
+
+1058
+01:20:24,619 --> 01:20:27,619
+next year
+
+1059
+01:20:27,619 --> 01:20:31,800
+next year
+
+1060
+01:20:31,800 --> 01:20:34,800
+next year
+
+1061
+01:20:34,800 --> 01:20:38,729
+I think it is in June in Washington
+
+1062
+01:20:38,729 --> 01:20:41,729
+so that is June of 2028
+
+1063
+01:20:41,729 --> 01:20:44,890
+or 2027
+
+1064
+01:20:44,890 --> 01:20:52,979
+but second conference is a good idea
+
+1065
+01:20:52,979 --> 01:20:55,979
+the abstract deadline is
+
+1066
+01:20:55,979 --> 01:20:58,979
+end of February
+
+1067
+01:21:04,890 --> 01:21:07,890
+another question
+
+1068
+01:21:07,890 --> 01:21:10,890
+I have relate to your logic tree
+
+1069
+01:21:10,890 --> 01:21:14,270
+so I think
+
+1070
+01:21:14,270 --> 01:21:17,939
+the logic tree
+
+1071
+01:21:17,939 --> 01:21:20,939
+so there were some questions
+
+1072
+01:21:20,939 --> 01:21:23,939
+because what was the criteria used
+
+1073
+01:21:23,939 --> 01:21:26,939
+for assigning a parameter
+
+1074
+01:21:26,939 --> 01:21:29,939
+to the logic tree
+
+1075
+01:21:29,939 --> 01:21:32,939
+because clearly you have this distinction
+
+1076
+01:21:32,939 --> 01:21:35,939
+usually you use a logic tree for the kind of
+
+1077
+01:21:35,939 --> 01:21:39,100
+let's say the so called epistemic uncertainties
+
+1078
+01:21:39,100 --> 01:21:42,100
+the ones that you're not going to model
+
+1079
+01:21:42,100 --> 01:21:45,100
+as like an aleatory uncertainty
+
+1080
+01:21:45,100 --> 01:21:48,100
+so you usually don't assign
+
+1081
+01:21:48,100 --> 01:21:51,100
+an aleatory uncertainty to a logic tree
+
+1082
+01:21:51,100 --> 01:21:54,100
+so if we can see it
+
+1083
+01:21:54,100 --> 01:21:57,100
+what was your criteria for deciding
+
+1084
+01:21:57,100 --> 01:22:00,489
+whether something should be assigned
+
+1085
+01:22:00,489 --> 01:22:03,489
+to the logic tree or not
+
+1086
+01:22:03,489 --> 01:22:06,489
+so that's the first part of the question
+
+1087
+01:22:06,489 --> 01:22:09,489
+in this time I am trying to find
+
+1088
+01:22:09,489 --> 01:22:12,489
+slide
+
+1089
+01:22:12,489 --> 01:22:15,489
+for logic trees
+
+1090
+01:22:15,489 --> 01:22:19,479
+I
+
+1091
+01:22:19,479 --> 01:22:22,930
+actually I can't find
+
+1092
+01:22:22,930 --> 01:22:25,989
+sorry for this
+
+1093
+01:22:25,989 --> 01:22:34,180
+in a literature
+
+1094
+01:22:34,180 --> 01:22:37,180
+for example in each
+
+1095
+01:22:37,180 --> 01:22:40,180
+actually
+
+1096
+01:22:40,180 --> 01:22:43,180
+how to say
+
+1097
+01:22:43,180 --> 01:22:46,180
+each note of the logic tree
+
+1098
+01:22:46,180 --> 01:22:49,460
+comes with a question
+
+1099
+01:22:49,460 --> 01:22:52,460
+for example
+
+1100
+01:22:52,460 --> 01:22:55,460
+at the first beginning
+
+1101
+01:22:55,460 --> 01:22:58,460
+of the study
+
+1102
+01:22:58,460 --> 01:23:01,460
+I see that there are some studies
+
+1103
+01:23:01,460 --> 01:23:04,460
+shows
+
+1104
+01:23:04,460 --> 01:23:07,460
+that the rapture extent
+
+1105
+01:23:07,460 --> 01:23:10,460
+of the segmented approach
+
+1106
+01:23:10,460 --> 01:23:13,460
+is no longer than
+
+1107
+01:23:13,460 --> 01:23:16,460
+150 kilometers
+
+1108
+01:23:16,460 --> 01:23:19,529
+2000 km
+
+1109
+01:23:19,529 --> 01:23:22,529
+all of them
+
+1110
+01:23:22,529 --> 01:23:25,529
+are feeding from
+
+1111
+01:23:25,529 --> 01:23:28,529
+some literatures
+
+1112
+01:23:28,529 --> 01:23:31,529
+for example this scaling relation
+
+1113
+01:23:31,529 --> 01:23:34,529
+these are
+
+1114
+01:23:34,529 --> 01:23:37,529
+for example there are two different scaling relations
+
+1115
+01:23:37,529 --> 01:23:40,529
+and there is no evidence that
+
+1116
+01:23:40,529 --> 01:23:44,260
+one of them is actually better
+
+1117
+01:23:44,260 --> 01:23:47,260
+for example
+
+1118
+01:23:47,260 --> 01:23:50,260
+the choice of the scaling relation
+
+1119
+01:23:50,260 --> 01:23:53,260
+is clearly something
+
+1120
+01:23:53,260 --> 01:23:56,260
+that you can assign to the logic tree
+
+1121
+01:23:56,260 --> 01:23:59,260
+because it is a modeling choice
+
+1122
+01:23:59,260 --> 01:24:02,260
+so it is obviously a sort of an
+
+1123
+01:24:02,260 --> 01:24:05,260
+epistemic kind of uncertainty
+
+1124
+01:24:05,260 --> 01:24:08,260
+in fact my question was
+
+1125
+01:24:08,260 --> 01:24:11,260
+for example related to the rapture extent
+
+1126
+01:24:11,260 --> 01:24:14,260
+usually
+
+1127
+01:24:14,260 --> 01:24:17,260
+is decided based on the scaling relation
+
+1128
+01:24:17,260 --> 01:24:20,260
+and the magnitude of the event
+
+1129
+01:24:20,260 --> 01:24:23,260
+so if you have a fault segment
+
+1130
+01:24:23,260 --> 01:24:26,260
+or basically if you have a fault
+
+1131
+01:24:26,260 --> 01:24:29,260
+it really depends on the magnitude
+
+1132
+01:24:29,260 --> 01:24:32,260
+that you are considering
+
+1133
+01:24:32,260 --> 01:24:35,260
+and the scaling relation
+
+1134
+01:24:35,260 --> 01:24:38,260
+and obviously each scaling relation
+
+1135
+01:24:38,260 --> 01:24:41,260
+so that is why it was not clear
+
+1136
+01:24:41,260 --> 01:24:44,260
+for me why the rapture extent
+
+1137
+01:24:44,260 --> 01:24:47,260
+is it like a
+
+1138
+01:24:47,260 --> 01:24:50,260
+natural barrier
+
+1139
+01:24:50,260 --> 01:24:53,260
+that you are addressing
+
+1140
+01:24:53,260 --> 01:24:56,260
+for example I was trying to
+
+1141
+01:24:56,260 --> 01:24:59,260
+mention in here
+
+1142
+01:24:59,260 --> 01:25:02,260
+the tree branch
+
+1143
+01:25:02,260 --> 01:25:05,260
+in here for the rapture extent
+
+1144
+01:25:05,260 --> 01:25:08,260
+no longer than 150 km
+
+1145
+01:25:08,260 --> 01:25:11,260
+it comes from the longest
+
+1146
+01:25:11,260 --> 01:25:14,260
+observed marmara rapture
+
+1147
+01:25:14,260 --> 01:25:17,260
+so
+
+1148
+01:25:17,260 --> 01:25:20,260
+about 200 km
+
+1149
+01:25:20,260 --> 01:25:23,260
+filtered with passing probabilities after
+
+1150
+01:25:23,260 --> 01:25:26,260
+hara and tota study
+
+1151
+01:25:26,260 --> 01:25:29,260
+in this study
+
+1152
+01:25:29,260 --> 01:25:32,260
+invested
+
+1153
+01:25:32,260 --> 01:25:35,260
+these kind of rapture extent
+
+1154
+01:25:35,260 --> 01:25:38,739
+functions
+
+1155
+01:25:38,739 --> 01:25:41,739
+between the different
+
+1156
+01:25:41,739 --> 01:25:44,739
+magnitude and
+
+1157
+01:25:44,739 --> 01:25:47,739
+true going is actually
+
+1158
+01:25:47,739 --> 01:25:50,739
+like ESHM
+
+1159
+01:25:50,739 --> 01:25:53,739
+or any as far as I know
+
+1160
+01:25:53,739 --> 01:25:56,739
+these are not
+
+1161
+01:25:56,739 --> 01:25:59,899
+a
+
+1162
+01:25:59,899 --> 01:26:03,000
+make
+
+1163
+01:26:03,000 --> 01:26:06,289
+a
+
+1164
+01:26:06,289 --> 01:26:09,289
+extent for the raptures
+
+1165
+01:26:09,289 --> 01:26:12,289
+and yeah
+
+1166
+01:26:12,289 --> 01:26:15,289
+they can be changed
+
+1167
+01:26:15,289 --> 01:26:18,289
+or arguable
+
+1168
+01:26:18,289 --> 01:26:21,289
+so
+
+1169
+01:26:21,289 --> 01:26:24,289
+I will send you, I don't know if you have seen them
+
+1170
+01:26:24,289 --> 01:26:27,289
+I think there was a paper
+
+1171
+01:26:27,289 --> 01:26:30,289
+related to
+
+1172
+01:26:30,289 --> 01:26:33,289
+elicitation basically
+
+1173
+01:26:33,289 --> 01:26:36,289
+so in order to set up a logic tree
+
+1174
+01:26:36,289 --> 01:26:39,289
+I think I will send you the link
+
+1175
+01:26:39,289 --> 01:26:42,289
+it's a elicitation paper
+
+1176
+01:26:42,289 --> 01:26:45,289
+by some of the authors
+
+1177
+01:26:45,289 --> 01:26:48,289
+of who you already know
+
+1178
+01:26:48,289 --> 01:26:51,289
+but they kind of put together some
+
+1179
+01:26:51,289 --> 01:26:54,289
+let's say some rules for setting up your logic tree
+
+1180
+01:26:54,289 --> 01:26:56,289
+so I think that's useful
+
+1181
+01:26:56,289 --> 01:26:59,289
+one rule of thumb is that usually
+
+1182
+01:26:59,289 --> 01:27:02,289
+the options that appear on a logic tree
+
+1183
+01:27:02,289 --> 01:27:05,289
+they should, they are like
+
+1184
+01:27:05,289 --> 01:27:08,289
+it's in a way
+
+1185
+01:27:08,289 --> 01:27:11,289
+they should be let's say
+
+1186
+01:27:11,289 --> 01:27:14,289
+mutually exclusive and exhaustive
+
+1187
+01:27:14,289 --> 01:27:17,289
+because you should exhaust the
+
+1188
+01:27:17,289 --> 01:27:20,289
+kind of the possibilities basically
+
+1189
+01:27:20,289 --> 01:27:23,289
+so for example you say that your fault
+
+1190
+01:27:23,289 --> 01:27:26,289
+no longer
+
+1191
+01:27:26,289 --> 01:27:29,289
+let's say is less than 150 km
+
+1192
+01:27:29,289 --> 01:27:32,289
+and then you say it is less than 200 km
+
+1193
+01:27:32,289 --> 01:27:35,289
+it's not a mutually exclusive formulation
+
+1194
+01:27:35,289 --> 01:27:38,289
+because one of them is inside the other
+
+1195
+01:27:38,289 --> 01:27:41,289
+so I think you should kind of review
+
+1196
+01:27:41,289 --> 01:27:44,289
+your logic tree
+
+1197
+01:27:44,289 --> 01:27:47,289
+to make sure that it is mutually exclusive
+
+1198
+01:27:47,289 --> 01:27:50,289
+and collectively exhaustive
+
+1199
+01:27:50,289 --> 01:27:53,289
+it's quite important
+
+1200
+01:27:53,289 --> 01:27:56,289
+it's usually difficult to do so
+
+1201
+01:27:56,289 --> 01:27:59,289
+but at least I would avoid having options
+
+1202
+01:27:59,289 --> 01:28:02,289
+on a logic tree that they are clearly not mutually exclusive
+
+1203
+01:28:02,289 --> 01:28:05,289
+like the first two ones that you show here
+
+1204
+01:28:05,289 --> 01:28:08,289
+for example
+
+1205
+01:28:08,289 --> 01:28:11,289
+and the other one is also related
+
+1206
+01:28:11,289 --> 01:28:14,289
+to assigning the weights
+
+1207
+01:28:14,289 --> 01:28:17,289
+so usually these kind of logic trees
+
+1208
+01:28:17,289 --> 01:28:20,739
+if you have an expert elicitation
+
+1209
+01:28:20,739 --> 01:28:23,739
+you could even think of organizing it
+
+1210
+01:28:23,739 --> 01:28:26,739
+I mean together with Ofuk
+
+1211
+01:28:26,739 --> 01:28:29,739
+to think of inviting a group of experts
+
+1212
+01:28:29,739 --> 01:28:32,739
+for example the group of experts
+
+1213
+01:28:32,739 --> 01:28:35,739
+can be people like
+
+1214
+01:28:35,739 --> 01:28:38,739
+Roberto Bazili
+
+1215
+01:28:38,739 --> 01:28:41,739
+like people who have worked on the seismology
+
+1216
+01:28:41,739 --> 01:28:44,739
+to know the zone
+
+1217
+01:28:44,739 --> 01:28:47,739
+so you would kind of
+
+1218
+01:28:47,739 --> 01:28:50,739
+as you said each one of your
+
+1219
+01:28:50,739 --> 01:28:53,739
+these nodes on your logic tree would be a question
+
+1220
+01:28:53,739 --> 01:28:56,739
+and you ask them the question
+
+1221
+01:28:56,739 --> 01:28:59,739
+and based on the response
+
+1222
+01:28:59,739 --> 01:29:02,739
+you would compile the weights
+
+1223
+01:29:02,739 --> 01:29:05,739
+and I will send you the paper
+
+1224
+01:29:05,739 --> 01:29:08,739
+because there is also attached to it a python code
+
+1225
+01:29:08,739 --> 01:29:11,739
+so it is kind of also already in the code
+
+1226
+01:29:11,739 --> 01:29:14,739
+how you can set up a logic tree
+
+1227
+01:29:14,739 --> 01:29:17,739
+so since this logic tree result
+
+1228
+01:29:17,739 --> 01:29:20,739
+is going to be really sensitive
+
+1229
+01:29:20,739 --> 01:29:23,739
+so based on what you put on the logic tree
+
+1230
+01:29:23,739 --> 01:29:26,739
+the weights you assign to each branch of the tree
+
+1231
+01:29:26,739 --> 01:29:29,739
+the overall results can change
+
+1232
+01:29:29,739 --> 01:29:32,739
+so it's quite important that your choices
+
+1233
+01:29:32,739 --> 01:29:35,739
+can be defended
+
+1234
+01:29:35,739 --> 01:29:38,739
+and one way to defend your choices is to
+
+1235
+01:29:38,739 --> 01:29:41,739
+do an expert elicitation
+
+1236
+01:29:41,739 --> 01:29:45,220
+I mean it's something to consider
+
+1237
+01:29:45,220 --> 01:29:48,220
+not that you have to do it
+
+1238
+01:29:48,220 --> 01:29:51,220
+but it's a way to do
+
+1239
+01:29:51,220 --> 01:29:54,220
+and in case you for example
+
+1240
+01:29:54,220 --> 01:29:57,220
+there is no time and possibility to do it
+
+1241
+01:29:57,220 --> 01:30:00,220
+then you would need to be careful of how you
+
+1242
+01:30:00,220 --> 01:30:03,439
+assign your possibilities
+
+1243
+01:30:03,439 --> 01:30:07,180
+on different branches
+
+1244
+01:30:07,180 --> 01:30:10,180
+and you were thinking to
+
+1245
+01:30:10,180 --> 01:30:13,239
+invite Karin to contact her
+
+1246
+01:30:13,239 --> 01:30:16,239
+yes for example
+
+1247
+01:30:16,239 --> 01:30:19,239
+one of our meetings
+
+1248
+01:30:19,239 --> 01:30:22,239
+maybe in the next meeting we can invite her
+
+1249
+01:30:22,239 --> 01:30:25,239
+before that for sure Nurula
+
+1250
+01:30:25,239 --> 01:30:28,239
+you should contact her
+
+1251
+01:30:28,239 --> 01:30:31,239
+and also you may contact Özkan Kale
+
+1252
+01:30:31,239 --> 01:30:36,100
+for sure Roberto and other colleagues
+
+1253
+01:30:36,100 --> 01:30:40,510
+i think it would be kind of
+
+1254
+01:30:40,510 --> 01:30:43,510
+based on the network
+
+1255
+01:30:43,510 --> 01:30:46,510
+it would not be that difficult to set it up
+
+1256
+01:30:46,510 --> 01:30:49,510
+and I will send you also the paper
+
+1257
+01:30:49,510 --> 01:30:52,510
+because it is quite useful and I know they use
+
+1258
+01:30:52,510 --> 01:30:55,510
+for example they use exactly the same approach
+
+1259
+01:30:55,510 --> 01:30:58,510
+for the ptha
+
+1260
+01:30:58,510 --> 01:31:01,510
+for the neams region
+
+1261
+01:31:01,510 --> 01:31:04,510
+for example they set up the logic tree based on elicitation
+
+1262
+01:31:04,510 --> 01:31:07,510
+they set up also the logic tree
+
+1263
+01:31:07,510 --> 01:31:10,510
+for macron zone
+
+1264
+01:31:10,510 --> 01:31:13,510
+also with elicitation
+
+1265
+01:31:13,510 --> 01:31:16,510
+so there are examples of this
+
+1266
+01:31:16,510 --> 01:31:19,510
+and I think the paper addresses is kind of set up
+
+1267
+01:31:19,510 --> 01:31:22,510
+so it will be nice
+
+1268
+01:31:22,510 --> 01:31:26,279
+it will actually be really give a lot of
+
+1269
+01:31:26,279 --> 01:31:29,279
+expert backing on the choices of the weights
+
+1270
+01:31:29,279 --> 01:31:32,279
+because these are weights at the end
+
+1271
+01:31:32,279 --> 01:31:35,279
+so better have some way of justifying them
+
+1272
+01:31:35,279 --> 01:31:38,279
+there is also for example
+
+1273
+01:31:38,279 --> 01:31:41,279
+in this procedure there is also some
+
+1274
+01:31:41,279 --> 01:31:44,279
+rules for giving
+
+1275
+01:31:44,279 --> 01:31:47,279
+scoring your experts so even your experts
+
+1276
+01:31:47,279 --> 01:31:50,279
+are somehow scored so that the weights
+
+1277
+01:31:50,279 --> 01:31:53,279
+are going to be decided also based on that
+
+1278
+01:31:53,279 --> 01:31:56,789
+but it is obviously
+
+1279
+01:31:56,789 --> 01:31:59,789
+totally choices up to you it's just was something
+
+1280
+01:31:59,789 --> 01:32:05,189
+that
+
+1281
+01:32:05,189 --> 01:32:08,189
+just that it gonna be important what you choose
+
+1282
+01:32:08,189 --> 01:32:11,189
+and your results are gonna depend on it
+
+1283
+01:32:11,189 --> 01:32:15,220
+yes yes yes yes
+
+1284
+01:32:15,220 --> 01:32:18,220
+actually at this point my goal is
+
+1285
+01:32:18,220 --> 01:32:21,220
+was to set up a pipeline
+
+1286
+01:32:21,220 --> 01:32:24,220
+that represent our general approach
+
+1287
+01:32:24,220 --> 01:32:27,220
+and after setting up this pipeline
+
+1288
+01:32:27,220 --> 01:32:30,220
+after setting up this pipeline
+
+1289
+01:32:30,220 --> 01:32:33,220
+focus on making improvements
+
+1290
+01:32:33,220 --> 01:32:36,220
+all these points
+
+1291
+01:32:36,220 --> 01:32:39,220
+like all these nodes of
+
+1292
+01:32:42,220 --> 01:32:45,220
+logic tree or another parts
+
+1293
+01:32:45,220 --> 01:32:48,699
+of this pipeline so
+
+1294
+01:32:48,699 --> 01:32:51,699
+after this meeting
+
+1295
+01:32:51,699 --> 01:32:54,699
+I will try to this kind of
+
+1296
+01:32:54,699 --> 01:33:02,020
+improvements
+
+1297
+01:33:02,020 --> 01:33:05,020
+final point
+
+1298
+01:33:05,020 --> 01:33:08,020
+regards this
+
+1299
+01:33:08,020 --> 01:33:11,020
+so my understanding is that you
+
+1300
+01:33:11,020 --> 01:33:15,260
+considered different
+
+1301
+01:33:15,260 --> 01:33:18,260
+factors that may contribute
+
+1302
+01:33:18,260 --> 01:33:21,260
+to this non-ergodicity related
+
+1303
+01:33:21,260 --> 01:33:25,130
+to the occurrence of earthquakes
+
+1304
+01:33:25,130 --> 01:33:28,130
+so one of them is the memory dependent
+
+1305
+01:33:28,130 --> 01:33:31,130
+issue
+
+1306
+01:33:31,130 --> 01:33:34,699
+this stress interaction
+
+1307
+01:33:34,699 --> 01:33:37,699
+and then you had also this
+
+1308
+01:33:37,699 --> 01:33:40,699
+multiple fault, multiple segment
+
+1309
+01:33:40,699 --> 01:33:44,250
+rupture so as of
+
+1310
+01:33:44,250 --> 01:33:47,250
+I mean the way that you presented it
+
+1311
+01:33:47,250 --> 01:33:50,699
+seems a little bit
+
+1312
+01:33:50,699 --> 01:33:53,699
+seems a little bit scattered
+
+1313
+01:33:53,699 --> 01:33:56,699
+so you would need somehow to work
+
+1314
+01:33:56,699 --> 01:33:59,699
+to kind of conceptually
+
+1315
+01:33:59,699 --> 01:34:02,699
+relate them together
+
+1316
+01:34:02,699 --> 01:34:05,699
+because like looking at them
+
+1317
+01:34:05,699 --> 01:34:08,699
+one might think
+
+1318
+01:34:08,699 --> 01:34:11,699
+do they all have the same importance
+
+1319
+01:34:11,699 --> 01:34:14,699
+are they related with each other
+
+1320
+01:34:14,699 --> 01:34:18,079
+I mean it seems a little bit
+
+1321
+01:34:18,079 --> 01:34:21,079
+too much how to say
+
+1322
+01:34:21,079 --> 01:34:24,109
+looks too much based on literature
+
+1323
+01:34:24,109 --> 01:34:27,109
+and one would need a little bit more of insight
+
+1324
+01:34:27,109 --> 01:34:30,109
+in the sense that
+
+1325
+01:34:30,109 --> 01:34:33,109
+so you're focusing mostly
+
+1326
+01:34:33,109 --> 01:34:36,109
+on the Marmara seismic gap
+
+1327
+01:34:36,109 --> 01:34:39,109
+so in that case
+
+1328
+01:34:39,109 --> 01:34:42,109
+one of them of these three
+
+1329
+01:34:42,109 --> 01:34:45,109
+let's say factors would be
+
+1330
+01:34:45,109 --> 01:34:48,140
+the most important one
+
+1331
+01:34:48,140 --> 01:34:52,810
+so which one would that be
+
+1332
+01:34:52,810 --> 01:34:56,930
+because the worry here
+
+1333
+01:34:56,930 --> 01:35:00,220
+is that since you're considering
+
+1334
+01:35:00,220 --> 01:35:04,079
+these three different
+
+1335
+01:35:04,079 --> 01:35:07,079
+let's say factors
+
+1336
+01:35:07,079 --> 01:35:10,079
+and for each of them you're using
+
+1337
+01:35:10,079 --> 01:35:13,079
+a literature method
+
+1338
+01:35:13,079 --> 01:35:16,079
+and so the results that you get
+
+1339
+01:35:16,079 --> 01:35:19,079
+is also based on the literature method that you choose
+
+1340
+01:35:19,079 --> 01:35:22,079
+so one might ask you what would be
+
+1341
+01:35:22,079 --> 01:35:25,079
+your insight about it so what do you think
+
+1342
+01:35:25,079 --> 01:35:28,079
+the reason why you may underestimate seismic hazard
+
+1343
+01:35:28,079 --> 01:35:31,500
+in the Marmara region
+
+1344
+01:35:31,500 --> 01:35:35,229
+yeah I see
+
+1345
+01:35:35,229 --> 01:35:38,229
+and you see because for example
+
+1346
+01:35:38,229 --> 01:35:41,229
+I would imagine that one of them would be more important
+
+1347
+01:35:41,229 --> 01:35:44,229
+I mean I am not
+
+1348
+01:35:44,229 --> 01:35:47,229
+this is not what I do like on a regular basis
+
+1349
+01:35:47,229 --> 01:35:50,229
+but I somehow feel that the fact
+
+1350
+01:35:50,229 --> 01:35:53,229
+the memory dependent issue is something important
+
+1351
+01:35:53,229 --> 01:35:56,229
+but maybe also
+
+1352
+01:35:56,229 --> 01:35:59,420
+are they all at the same level
+
+1353
+01:35:59,420 --> 01:36:02,420
+are they all related to each other
+
+1354
+01:36:02,420 --> 01:36:05,420
+so I think this is something
+
+1355
+01:36:05,420 --> 01:36:09,579
+to really consider
+
+1356
+01:36:09,579 --> 01:36:12,579
+yeah okay actually
+
+1357
+01:36:12,579 --> 01:36:15,579
+my insight about this question is
+
+1358
+01:36:15,579 --> 01:36:18,579
+the most important one is the
+
+1359
+01:36:18,579 --> 01:36:21,579
+Pozonian or the renewable one
+
+1360
+01:36:21,579 --> 01:36:24,579
+and the interaction and
+
+1361
+01:36:24,579 --> 01:36:27,579
+multi-segment one is
+
+1362
+01:36:27,579 --> 01:36:30,579
+secondary effects actually
+
+1363
+01:36:30,579 --> 01:36:33,579
+this is my only
+
+1364
+01:36:33,579 --> 01:36:36,579
+it's not calculated my insight
+
+1365
+01:36:36,579 --> 01:36:39,579
+is like this but
+
+1366
+01:36:39,579 --> 01:36:42,579
+as you said
+
+1367
+01:36:42,579 --> 01:36:45,579
+I have to calculate and show
+
+1368
+01:36:45,579 --> 01:36:48,579
+this effect
+
+1369
+01:36:48,579 --> 01:36:52,060
+so if we only consider
+
+1370
+01:36:52,060 --> 01:36:55,060
+this memory less effect
+
+1371
+01:36:55,060 --> 01:36:58,060
+that would be the result
+
+1372
+01:36:58,060 --> 01:37:01,060
+if we also add these
+
+1373
+01:37:01,060 --> 01:37:04,119
+let's say stress interaction
+
+1374
+01:37:04,119 --> 01:37:07,119
+and multiple faults which to me
+
+1375
+01:37:07,119 --> 01:37:10,119
+they seem very related to each other
+
+1376
+01:37:10,119 --> 01:37:13,119
+because that's how
+
+1377
+01:37:13,119 --> 01:37:16,119
+new segments get activated
+
+1378
+01:37:16,119 --> 01:37:19,119
+so somehow
+
+1379
+01:37:19,119 --> 01:37:22,119
+I think the stress interaction
+
+1380
+01:37:22,119 --> 01:37:26,239
+and multiple faults
+
+1381
+01:37:26,239 --> 01:37:29,239
+needs a little bit more of
+
+1382
+01:37:29,239 --> 01:37:33,489
+let's say
+
+1383
+01:37:33,489 --> 01:37:36,489
+I mean a little bit more of a reflection
+
+1384
+01:37:36,489 --> 01:37:39,489
+because if it is not a very important effect
+
+1385
+01:37:39,489 --> 01:37:42,489
+you can show that it is secondary
+
+1386
+01:37:42,489 --> 01:37:46,489
+and focus only on the memory dependent
+
+1387
+01:37:46,489 --> 01:37:49,489
+because as of now
+
+1388
+01:37:49,489 --> 01:37:52,779
+my worry is that
+
+1389
+01:37:52,779 --> 01:37:55,779
+it's a bit I don't know how much
+
+1390
+01:37:55,779 --> 01:37:58,779
+to what extent it is related to the work of
+
+1391
+01:37:58,779 --> 01:38:01,779
+Yakoletti you see so I just want to make sure
+
+1392
+01:38:01,779 --> 01:38:04,779
+that in your work there will be like
+
+1393
+01:38:04,779 --> 01:38:07,779
+an innovative and innovative
+
+1394
+01:38:07,779 --> 01:38:10,779
+contribution related to that
+
+1395
+01:38:10,779 --> 01:38:13,779
+so I would think it will be good to see
+
+1396
+01:38:13,779 --> 01:38:16,779
+what is the effect that it causes
+
+1397
+01:38:16,779 --> 01:38:19,779
+on the overall result
+
+1398
+01:38:19,779 --> 01:38:22,779
+at least show the intuition that you have
+
+1399
+01:38:22,779 --> 01:38:25,779
+that this memory dependence
+
+1400
+01:38:25,779 --> 01:38:28,779
+is predominant
+
+1401
+01:38:28,779 --> 01:38:31,779
+and then what would be the effect
+
+1402
+01:38:31,779 --> 01:38:34,779
+of considering the multi-segment
+
+1403
+01:38:34,779 --> 01:38:38,189
+fault modeling and the Coulomb effect
+
+1404
+01:38:38,189 --> 01:38:41,189
+basically so and to just put them
+
+1405
+01:38:41,189 --> 01:38:44,189
+at that level just show the importance
+
+1406
+01:38:44,189 --> 01:38:47,189
+that they have
+
+1407
+01:38:47,189 --> 01:38:54,829
+okay thank you
+
+1408
+01:38:54,829 --> 01:38:57,829
+actually if it will be
+
+1409
+01:38:57,829 --> 01:39:00,829
+okay for you
+
+1410
+01:39:00,829 --> 01:39:03,829
+actually I want to
+
+1411
+01:39:03,829 --> 01:39:06,829
+meet all
+
+1412
+01:39:06,829 --> 01:39:09,829
+not only in this monitoring
+
+1413
+01:39:09,829 --> 01:39:12,829
+committees because
+
+1414
+01:39:12,829 --> 01:39:15,829
+this is a process
+
+1415
+01:39:15,829 --> 01:39:18,829
+if you want we can make
+
+1416
+01:39:18,829 --> 01:39:21,829
+midterm kind of
+
+1417
+01:39:21,829 --> 01:39:24,829
+progress meetings
+
+1418
+01:39:24,829 --> 01:39:27,829
+because there are a lot of things that I want to
+
+1419
+01:39:27,829 --> 01:39:30,829
+ask you or show you
+
+1420
+01:39:30,829 --> 01:39:33,829
+in this process
+
+1421
+01:39:33,829 --> 01:39:36,829
+and also always for me deadlines are good
+
+1422
+01:39:36,829 --> 01:39:39,829
+to work hard
+
+1423
+01:39:41,149 --> 01:39:43,250
+Nurullah
+
+1424
+01:39:43,250 --> 01:39:46,250
+bir şey söylemeliyim
+
+1425
+01:39:46,250 --> 01:39:49,279
+akademik
+
+1426
+01:39:49,279 --> 01:39:51,279
+kalender bu yıl
+
+1427
+01:39:51,279 --> 01:39:54,279
+bu akademik yıl biraz daha yoruldu
+
+1428
+01:39:54,279 --> 01:39:57,310
+o yüzden
+
+1429
+01:39:57,310 --> 01:40:01,270
+next progress
+
+1430
+01:40:01,270 --> 01:40:04,270
+monitoring committee meeting
+
+1431
+01:40:04,270 --> 01:40:07,270
+needs to take place
+
+1432
+01:40:07,270 --> 01:40:10,270
+early may not july
+
+1433
+01:40:10,270 --> 01:40:13,270
+spring semester
+
+1434
+01:40:13,270 --> 01:40:16,270
+may 2nd
+
+1435
+01:40:16,270 --> 01:40:19,529
+before that
+
+1436
+01:40:19,529 --> 01:40:22,529
+we need to have the next official committee meeting
+
+1437
+01:40:22,529 --> 01:40:25,529
+before that i suggest to meet
+
+1438
+01:40:25,529 --> 01:40:29,010
+if depending on the availability
+
+1439
+01:40:29,010 --> 01:40:32,010
+in february
+
+1440
+01:40:32,010 --> 01:40:35,010
+like end of february
+
+1441
+01:40:35,010 --> 01:40:38,010
+early march and before that i suggest
+
+1442
+01:40:38,010 --> 01:40:41,100
+karim
+
+1443
+01:40:41,100 --> 01:40:46,220
+and talk to her
+
+1444
+01:40:46,220 --> 01:40:49,220
+and show what you have already done
+
+1445
+01:40:49,220 --> 01:40:52,569
+and invite her to our end of february
+
+1446
+01:40:52,569 --> 01:40:57,100
+meeting
+
+1447
+01:40:57,100 --> 01:41:00,460
+and then we might have the official meeting
+
+1448
+01:41:00,460 --> 01:41:04,609
+in may and in
+
+1449
+01:41:04,609 --> 01:41:07,609
+the intermediately depending on the availability
+
+1450
+01:41:07,609 --> 01:41:10,609
+you can always contact
+
+1451
+01:41:10,609 --> 01:41:13,609
+sr
+
+1452
+01:41:13,609 --> 01:41:17,119
+to meet
+
+1453
+01:41:17,119 --> 01:41:27,670
+get an earlier time
+
+1454
+01:41:27,670 --> 01:41:30,670
+february is a good month
+
+1455
+01:41:30,670 --> 01:41:34,090
+in general
+
+1456
+01:41:34,090 --> 01:41:37,090
+for us also here
+
+1457
+01:41:37,090 --> 01:41:40,090
+because we have it's a teaching term for me
+
+1458
+01:41:40,090 --> 01:41:43,090
+so I'm gonna be around
+
+1459
+01:41:43,090 --> 01:41:46,090
+there will be a period in between
+
+1460
+01:41:46,090 --> 01:41:49,979
+february 2nd
+
+1461
+01:41:49,979 --> 01:41:52,979
+but that would be just 10 days
+
+1462
+01:41:52,979 --> 01:41:58,220
+the rest of the month
+
+1463
+01:41:58,220 --> 01:42:04,039
+so we can avoid that
+
+1464
+01:42:04,039 --> 01:42:07,039
+just a question
+
+1465
+01:42:07,039 --> 01:42:10,039
+do you need something from us
+
+1466
+01:42:10,039 --> 01:42:13,039
+written?
+
+1467
+01:42:13,039 --> 01:42:16,039
+there is an official page
+
+1468
+01:42:16,039 --> 01:42:19,039
+of meeting minutes
+
+1469
+01:42:19,039 --> 01:42:22,039
+i will send you
+
+1470
+01:42:22,039 --> 01:42:25,039
+for your signatures
+
+1471
+01:42:25,039 --> 01:42:28,199
+and it's going to be
+
+1472
+01:42:28,199 --> 01:42:31,359
+regarding the paperwork
+
+1473
+01:42:31,359 --> 01:42:37,850
+i will send
+
+1474
+01:42:37,850 --> 01:42:40,850
+an invitation one right after the meeting
+
+1475
+01:42:40,850 --> 01:42:43,850
+so that
+
+1476
+01:42:43,850 --> 01:42:46,850
+the other request take some more time
+
+1477
+01:42:46,850 --> 01:42:49,850
+but this one is easy so i will send to you immediately
+
+1478
+01:42:49,850 --> 01:42:52,850
+and then Nurula
+
+1479
+01:42:52,850 --> 01:42:56,649
+contact her immediately
+
+1480
+01:42:56,649 --> 01:42:59,649
+Nurula she is going to be lecturing next semester
+
+1481
+01:42:59,649 --> 01:43:02,649
+so also
+
+1482
+01:43:02,649 --> 01:43:07,279
+on her lecture days you can come to the department
+
+1483
+01:43:07,279 --> 01:43:10,340
+to work with her
+
+1484
+01:43:10,340 --> 01:43:14,979
+you can arrange
+
+1485
+01:43:14,979 --> 01:43:18,229
+ok thank you very much
+
+1486
+01:43:18,229 --> 01:43:21,229
+Fatime sr Nurula
+
+1487
+01:43:21,229 --> 01:43:24,229
+for your presentations
+
+1488
+01:43:24,229 --> 01:43:27,229
+for your contributions, comments, suggestions, recommendations
+
+1489
+01:43:27,229 --> 01:43:30,489
+thank you
+
+1490
+01:43:30,489 --> 01:43:34,289
+have a good night
+
+1491
+01:43:34,289 --> 01:43:37,289
+it's a great day to you
+
+1492
+01:43:37,289 --> 01:43:41,279
+also for you in Istanbul
+
+1493
+01:43:41,279 --> 01:43:44,279
+that is quite late
+
+1494
+01:43:44,279 --> 01:43:47,279
+I would say it's 2 hours
+
+1495
+01:43:47,279 --> 01:43:50,500
+3
+
+1496
+01:43:50,500 --> 01:43:54,430
+so it's quite late for you
+
+1497
+01:43:54,430 --> 01:43:57,430
+ok and happy holidays
+
+1498
+01:43:57,430 --> 01:44:00,909
+to all of you
+
+1499
+01:44:00,909 --> 01:44:03,909
+see you next time thank you bye bye
+
+1500
+01:44:03,909 --> 01:44:18,050
+thank you bye bye bye
+
+1501
+01:44:18,050 --> 01:44:21,819
+hocam kaydı
+
+1502
+01:44:21,819 --> 01:44:24,819
+şu anda ona bakıyorum burada durdurma var
+
+1503
+01:44:24,819 --> 01:44:28,710
+durdurursan ne oluyor arşu
+
+1504
+01:44:28,710 --> 01:44:31,710
+you want to pause the recording
+
+1505
+01:44:32,710 --> 01:44:35,840
+herhalde çıktığımda otomatik bu
+
+1506
+01:44:35,840 --> 01:44:38,840
+kaydedecek odanın şeyinde
+
+1507
+01:44:38,840 --> 01:44:41,840
+bir yolayla hesabını şey yapacak
+
+1508
+01:44:41,840 --> 01:44:44,869
+tamam hocam görüşmek üzere
+
+1509
+01:44:44,869 --> 01:44:47,869
+tamam ben bunu kaydetmen'e göndereyim zaten
+
+1510
+01:44:47,869 --> 01:44:50,869
+çok iyi olacağım
+
+1511
+01:44:50,869 --> 01:44:53,869
+Fateme'nin yorumları falan
+
+1512
+01:44:53,869 --> 01:44:54,869
+önemli çok
+

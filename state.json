@@ -923,5 +923,16 @@
     "reported_at": "2026-12-17T03:57:27",
     "uploaded.docx": true,
     "report_url": "https://docs.google.com/document/d/1FJnsupYQjeYCJktvdCELB0P-zLx-y-WZ/edit?usp=drivesdk&ouid=110004051265214303614&rtpof=true&sd=true"
+  },
+  "1DTN-MfQ4oHWGZOq4aOGXm_anh4MewdIr": {
+    "status": "transcribed",
+    "source": "Ses 261222_210527 - TİK 1.m4a",
+    "category": "Doktora",
+    "txt": "outputs/Doktora/Ses 261222_210527 - TİK 1.txt",
+    "duration": "1:44:54",
+    "language": "tr",
+    "transcribed_at": "2026-12-23T02:50:29",
+    "uploaded.txt": true,
+    "uploaded.srt": true
   }
 }
