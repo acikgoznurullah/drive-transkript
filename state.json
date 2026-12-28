@@ -938,5 +938,16 @@
     "reported_at": "2026-12-23T02:52:47",
     "uploaded.docx": true,
     "report_url": "https://docs.google.com/document/d/1cnpBC-YqhBrsNA0Hy2VZZ9SPBjv0XiVl/edit?usp=drivesdk&ouid=110004051265214303614&rtpof=true&sd=true"
+  },
+  "14sWPqEG5ZyVZnHuBcz07V32p5y07Cn1w": {
+    "status": "transcribed",
+    "source": "Ses 261226_155210.m4a",
+    "category": "Özel",
+    "txt": "outputs/Özel/Ses 261226_155210.txt",
+    "duration": "1:21:38",
+    "language": "tr",
+    "transcribed_at": "2026-12-28T18:54:18",
+    "uploaded.txt": true,
+    "uploaded.srt": true
   }
 }
