@@ -1,0 +1,2364 @@
+1
+00:00:00,690 --> 00:00:09,779
+liste kaç tane farklı malzeme tipi için bu formülasyonlar var.
+
+2
+00:00:09,779 --> 00:00:14,740
+Bunların aslında yani ben şu an basit mantık.
+
+3
+00:00:14,740 --> 00:00:18,809
+Yani yangın mühendisleri filan var ya yangın mühendisleri dinliyorum.
+
+4
+00:00:18,809 --> 00:00:23,609
+Bu yangın mühendislerini yani bir literatif karaması da yapabilirsin.
+
+5
+00:00:23,609 --> 00:00:27,609
+Farklı malzemeler için işte biraz önce seni ifade ettiği şekilde
+
+6
+00:00:28,609 --> 00:00:37,950
+Yangın o tip malzeme içeren yapıya veya ekipmana ne kadar yakında
+
+7
+00:00:37,950 --> 00:00:44,560
+bu ekipman malzeme yapı yangına ne kadar maruz kalıyor.
+
+8
+00:00:44,560 --> 00:00:50,560
+Bunun sonucunda probability of ısı ne kadar yükseliyor değil mi?
+
+9
+00:00:50,560 --> 00:00:54,590
+Onu çalışmış olmaları lazım zaten yani yangın mühendisleri.
+
+10
+00:00:54,590 --> 00:00:57,939
+Adam o da liste bunları toparlanmıştır.
+
+11
+00:00:57,939 --> 00:00:59,939
+Derlemiştir yani.
+
+12
+00:00:59,939 --> 00:01:01,939
+Sonuçta bir şey döküman yani.
+
+13
+00:01:06,939 --> 00:01:10,540
+Ben oradan şunu yapabilirim o zaman.
+
+14
+00:01:10,540 --> 00:01:15,950
+Bunları veriyorsa benim elimdeki ekipmanlar çelik olacak,
+
+15
+00:01:15,950 --> 00:01:16,950
+sert plastik olacak.
+
+16
+00:01:16,950 --> 00:01:21,950
+Ahşap işte en ofis malzeme ısı ahşap olabilir.
+
+17
+00:01:21,950 --> 00:01:27,849
+Ondan sonra işte kablolarsa plastik olabilir değil mi?
+
+18
+00:01:27,849 --> 00:01:30,219
+Evet.
+
+19
+00:01:30,219 --> 00:01:34,540
+Bir ağır makina ise genel bir çelik olabilir.
+
+20
+00:01:34,540 --> 00:01:36,900
+Makina değil mi?
+
+21
+00:01:36,900 --> 00:01:42,090
+Ondan sonra buna buna buna benzer şey buradan biz genelleme yapabilirim.
+
+22
+00:01:42,090 --> 00:01:54,010
+Ne hocam ben bir bakayım hani kaç farklı malzeme tipi ya da işte deniz gibi
+
+23
+00:01:54,010 --> 00:01:57,010
+ahşap plastik bunlarla alakalı şeyler var mı?
+
+24
+00:01:57,010 --> 00:01:59,010
+Bir oradan emin olup mu şimdi?
+
+25
+00:01:59,010 --> 00:02:04,489
+Bunları evet bunları bulduktan sonra yani bunları bulduktan sonra
+
+26
+00:02:04,489 --> 00:02:07,489
+her bir sene yalnızya probability of failure'ı mı veriyor?
+
+27
+00:02:07,489 --> 00:02:13,289
+Probability of failure'da.
+
+28
+00:02:13,289 --> 00:02:21,990
+Bu da bunun da yandığı süresi ve o işte bu Merve'nin söylemiş olduğu gibi
+
+29
+00:02:21,990 --> 00:02:25,990
+sistemin maruz kaldığı ısı veya sistemin ısı.
+
+30
+00:02:25,990 --> 00:02:29,210
+Bu ikisine göre.
+
+31
+00:02:29,210 --> 00:02:32,210
+Sistemin maruz kaldığı ısı zaten şey oluyor hocam o.
+
+32
+00:02:33,210 --> 00:02:38,460
+Yani çelin ısı yani çelin sıcaklığı dediğimiz sisteme gelen şey aslında.
+
+33
+00:02:38,460 --> 00:02:41,330
+Sıcaklık.
+
+34
+00:02:41,330 --> 00:02:42,330
+Şöyle bir şey var.
+
+35
+00:02:42,330 --> 00:02:44,330
+Şurada çelin sıcaklığı diyorsun ya sen.
+
+36
+00:02:44,330 --> 00:02:49,360
+O çelin sıcaklığı sonuçta yangın süresine bağlı.
+
+37
+00:02:49,360 --> 00:02:50,360
+Evet.
+
+38
+00:02:50,360 --> 00:02:51,360
+Değil mi?
+
+39
+00:02:51,360 --> 00:02:54,360
+Yangın süresinden çelin sıcaklığını buluyorsun.
+
+40
+00:02:54,360 --> 00:02:59,360
+Sonra ben şu dördüncü tabi hiç dikkate almıyorum şu aşamda.
+
+41
+00:03:00,360 --> 00:03:07,620
+Oradan da probability of collapse'ı veya failure'ı sana veriyorum.
+
+42
+00:03:07,620 --> 00:03:14,620
+Bu kadar yangın bu kadar süre içerisinde bu kadar ısı olursa bu kadar süre içerisinde
+
+43
+00:03:14,620 --> 00:03:19,620
+bunun bu şeyin göçme ihtimali yüzde 21 diyor değil mi?
+
+44
+00:03:19,620 --> 00:03:20,620
+Aynen sağlam.
+
+45
+00:03:20,620 --> 00:03:26,669
+Bu çelin çelik değil mi?
+
+46
+00:03:26,669 --> 00:03:32,139
+Malzemenin tankmak bilmiyor demek ki mist.
+
+47
+00:03:32,139 --> 00:03:33,139
+Mist bilmiyor değil mi?
+
+48
+00:03:33,139 --> 00:03:35,620
+Tankmak onları bilmiyor.
+
+49
+00:03:35,620 --> 00:03:37,620
+Hocam çelik diye hatırlıyorum.
+
+50
+00:03:37,620 --> 00:03:40,620
+Şu ısılar falan bunlar şeylerle alakalı.
+
+51
+00:03:40,620 --> 00:03:42,620
+Tamam ben de onu oraya gelmek üzere.
+
+52
+00:03:42,620 --> 00:03:49,199
+Yani bir elemanın o şeyleri bir çelik ta aşam ne bileyim.
+
+53
+00:03:49,199 --> 00:03:54,199
+Sert plastik bir şey yumuşak plastik bunları veriyor.
+
+54
+00:03:54,199 --> 00:03:57,969
+Tekrar emin olmak için bakarım hocam.
+
+55
+00:03:58,969 --> 00:04:07,740
+Yani sen sonuçta bunlara nisten öğrendiğin vakit diğer kısım birazcık bizim
+
+56
+00:04:07,740 --> 00:04:15,500
+kendi yöntem bularak gitmemiz gereken bir şey.
+
+57
+00:04:15,500 --> 00:04:23,620
+Mesela bu kız bana şey dedi bana fragiliteleri fragiliteleri fragiliteleri bak.
+
+58
+00:04:23,620 --> 00:04:31,149
+Bana çelin sıcaklığı veya süreye bağlı.
+
+59
+00:04:31,149 --> 00:04:33,180
+Birisi bana okey dedi.
+
+60
+00:04:33,180 --> 00:04:39,279
+Süreye bağlı çıkıyor burada ama yani dediğim gibi şu an benim baktığım makalelerde
+
+61
+00:04:39,279 --> 00:04:43,279
+de size önceden gösterdiğim makalelerde de P'ye göçme var.
+
+62
+00:04:43,279 --> 00:04:46,279
+Ben bundan sonra şey yani benim kafama şu takıldı.
+
+63
+00:04:46,279 --> 00:04:50,279
+Tamam bu sağlamken ben P'ye göçmesini çıkarabiliyorum burada mesela.
+
+64
+00:04:50,279 --> 00:04:51,279
+Çıkardık onu.
+
+65
+00:04:51,279 --> 00:04:53,279
+Yangın süresinde bağlı olarak.
+
+66
+00:04:53,279 --> 00:04:57,279
+Ben bunu hani 12 dakika dedim ama o sadece bir tane iterasyon gibi düşünelim onu.
+
+67
+00:04:57,279 --> 00:05:00,279
+Ben bunu farklı farklı süreleri için yaparsam zaten.
+
+68
+00:05:00,279 --> 00:05:03,279
+Bu şeyleri bulurum.
+
+69
+00:05:03,279 --> 00:05:05,730
+Probable to failure veriyor.
+
+70
+00:05:05,730 --> 00:05:08,920
+Sadece hocam benim orada.
+
+71
+00:05:08,920 --> 00:05:10,920
+Evet Probable to failure.
+
+72
+00:05:10,920 --> 00:05:15,920
+İşte benim şu an gördüğüm Probable to failure veriyor.
+
+73
+00:05:15,920 --> 00:05:23,939
+Ama eğer mesela şey oluştu da bu sağlamken kısmı diyor ki.
+
+74
+00:05:23,939 --> 00:05:26,939
+İşte slide'ken bir kısmı proba şey olabilir.
+
+75
+00:05:26,939 --> 00:05:29,939
+Failure olabilir gibi bir düşüncelere gitiliyor.
+
+76
+00:05:29,939 --> 00:05:34,939
+Ama o hani diğer şey için kısmı hasar durumu için.
+
+77
+00:05:34,939 --> 00:05:35,939
+Bir bakacağım hocam.
+
+78
+00:05:35,939 --> 00:05:36,939
+Yani şu an buraya kadar geldim.
+
+79
+00:05:36,939 --> 00:05:39,939
+Zaten size de söyledim hani geldim yere kadar anlatayım diye.
+
+80
+00:05:39,939 --> 00:05:43,319
+Bu şekilde.
+
+81
+00:05:43,319 --> 00:05:45,930
+Dediğim gibi bir iki tane makaleler var.
+
+82
+00:05:45,930 --> 00:05:56,439
+Probable to failure vardı.
+
+83
+00:05:56,439 --> 00:05:59,180
+Şimdi senden şunu rica edeceğim.
+
+84
+00:05:59,180 --> 00:06:04,689
+Bu nistimi defa malzeme bazlı.
+
+85
+00:06:04,689 --> 00:06:09,649
+Yalnızca Probable to failure'ı.
+
+86
+00:06:09,649 --> 00:06:13,649
+Ve bu Probable to failure'ı da fire duration.
+
+87
+00:06:13,649 --> 00:06:19,100
+Ve o malzemenin maruz kaldığı ısı üstünden.
+
+88
+00:06:19,100 --> 00:06:21,100
+Yani bundan bir emin olalım.
+
+89
+00:06:21,100 --> 00:06:23,100
+Kaç tane malzeme tipi için bunu yapıyor?
+
+90
+00:06:23,100 --> 00:06:25,449
+Bundan emin olalım.
+
+91
+00:06:25,449 --> 00:06:27,610
+Tamam mı?
+
+92
+00:06:27,610 --> 00:06:32,949
+Ve sonra yani gene bunu şey yapabilirsiniz.
+
+93
+00:06:32,949 --> 00:06:35,209
+Nistin üstünden.
+
+94
+00:06:35,209 --> 00:06:40,490
+Hayatta oradaki referanslara dikkatli olarak.
+
+95
+00:06:41,490 --> 00:06:45,649
+Mesela şimdi senin bana göstermiş olduğun şey var.
+
+96
+00:06:45,649 --> 00:06:49,060
+İşte bir makali istinadi.
+
+97
+00:06:49,060 --> 00:06:52,319
+Yangının sonucunda.
+
+98
+00:06:52,319 --> 00:06:57,620
+Yangın süresi versus.
+
+99
+00:06:57,620 --> 00:07:00,620
+Bu sefer yangın süresi versus.
+
+100
+00:07:00,620 --> 00:07:04,220
+Yangından dolayı.
+
+101
+00:07:04,220 --> 00:07:06,220
+Yangından dolayı.
+
+102
+00:07:06,220 --> 00:07:08,480
+İşte az şey.
+
+103
+00:07:08,480 --> 00:07:10,829
+Probable failure.
+
+104
+00:07:11,829 --> 00:07:14,930
+Belki de böyle bir şey yok.
+
+105
+00:07:14,930 --> 00:07:18,240
+Anlatabiliyor muyuz?
+
+106
+00:07:18,240 --> 00:07:19,240
+Nasıl yani?
+
+107
+00:07:19,240 --> 00:07:22,240
+Yani bizdeki gibi bir demik site tanımı olmak zorunda değil.
+
+108
+00:07:22,240 --> 00:07:24,240
+Yani evet.
+
+109
+00:07:24,240 --> 00:07:27,519
+Şimdi mesela bir şey yandı tamam mı?
+
+110
+00:07:27,519 --> 00:07:31,730
+Bir ev yandı tamam mı?
+
+111
+00:07:31,730 --> 00:07:34,689
+Bu ev yandığı vakit.
+
+112
+00:07:34,689 --> 00:07:37,779
+Sonra onun için poliçelere bakmak lazım.
+
+113
+00:07:37,779 --> 00:07:39,779
+Bu ev yandığı vakit adam eksper gelip de.
+
+114
+00:07:39,779 --> 00:07:41,779
+Şurası yüzde otuz yandığı filan demiyordu.
+
+115
+00:07:41,779 --> 00:07:49,980
+Yani de yanlış duydum.
+
+116
+00:07:49,980 --> 00:07:52,980
+İşte daha küçük konflikler için bunu yapmaya gerek var mı?
+
+117
+00:07:52,980 --> 00:07:54,980
+Bu noktada ben de onu düşünüyorum hocam.
+
+118
+00:07:54,980 --> 00:07:55,980
+Yani yamlısız zaten.
+
+119
+00:07:55,980 --> 00:07:56,980
+Ya verişim.
+
+120
+00:07:56,980 --> 00:07:59,050
+Şimdi bak böyle bir şey var.
+
+121
+00:07:59,050 --> 00:08:01,050
+Yani şöyle bir olay var.
+
+122
+00:08:01,050 --> 00:08:09,810
+Yani ben eğer burada işte ne bileyim ekipman yani
+
+123
+00:08:09,810 --> 00:08:14,029
+bir ağır sanayi tesisini veya da ne bileyim işte
+
+124
+00:08:14,029 --> 00:08:16,029
+bir başka bir tesisin.
+
+125
+00:08:16,029 --> 00:08:19,290
+Yani bir başka müfaret konunun içinde bir tesisin.
+
+126
+00:08:19,290 --> 00:08:21,379
+Ekipmanı yanabilir.
+
+127
+00:08:21,379 --> 00:08:23,959
+Yapının kendi yanabilir.
+
+128
+00:08:23,959 --> 00:08:26,180
+Ondan sonra işte ne olur?
+
+129
+00:08:26,180 --> 00:08:28,980
+İkisi de yanabilir.
+
+130
+00:08:28,980 --> 00:08:32,110
+Şimdi yani ben bu şeyi dikkate almak zorundayım.
+
+131
+00:08:32,110 --> 00:08:34,139
+Ekipmanın kendi yanarsa
+
+132
+00:08:34,139 --> 00:08:40,500
+belki orada vaynı bir şey.
+
+133
+00:08:40,500 --> 00:08:42,629
+Yandı.
+
+134
+00:08:42,629 --> 00:08:46,779
+Ama belki orada şöyle bir şey var işte.
+
+135
+00:08:46,779 --> 00:08:48,779
+Probability of failure.
+
+136
+00:08:48,779 --> 00:08:50,820
+Buradaki gibi.
+
+137
+00:08:50,820 --> 00:08:51,820
+Yani nisteki gibi.
+
+138
+00:08:51,820 --> 00:08:53,820
+Bir de otuz yüz otuz beş olursa
+
+139
+00:08:53,820 --> 00:08:55,820
+belki orada diyor ki adam
+
+140
+00:08:55,820 --> 00:08:57,850
+şeyde polisçede diyor ki
+
+141
+00:08:57,850 --> 00:09:00,850
+bu yangından yüzde otuz beş nispetinde
+
+142
+00:09:00,850 --> 00:09:01,850
+hasar görmüştür.
+
+143
+00:09:01,850 --> 00:09:03,850
+Ben bunun yüzde otuz beşini öderim.
+
+144
+00:09:03,850 --> 00:09:06,389
+Anlatabilir miyim?
+
+145
+00:09:06,389 --> 00:09:09,389
+Yani illa depremdeki gibi light damage,
+
+146
+00:09:09,389 --> 00:09:10,389
+severe damage,
+
+147
+00:09:10,389 --> 00:09:11,389
+jerk damage,
+
+148
+00:09:11,389 --> 00:09:16,779
+jerk damage olmasına gerek yok.
+
+149
+00:09:16,779 --> 00:09:18,779
+Tam bunu anlatıp anlayabilirsek biz
+
+150
+00:09:18,779 --> 00:09:22,360
+o zaman bunu depremin üstüne
+
+151
+00:09:22,360 --> 00:09:25,360
+yani değil mi biz zaten şey yapacağız.
+
+152
+00:09:25,360 --> 00:09:27,360
+Deprem oldu.
+
+153
+00:09:27,360 --> 00:09:29,360
+Bir defa yangın olmadıysa zaten yani
+
+154
+00:09:29,360 --> 00:09:30,360
+yangın var.
+
+155
+00:09:30,360 --> 00:09:32,360
+Bir de yangın olmaya ihtimali var.
+
+156
+00:09:32,360 --> 00:09:34,360
+Onun üstüne bunları bildirmeye başlayacağız.
+
+157
+00:09:34,360 --> 00:09:39,340
+O yüzden bence burada ilk önce
+
+158
+00:09:39,340 --> 00:09:40,340
+şeye bakalım yani.
+
+159
+00:09:40,340 --> 00:09:41,340
+Şu nistin,
+
+160
+00:09:41,340 --> 00:09:42,340
+hangi elemanlar için,
+
+161
+00:09:42,340 --> 00:09:44,340
+hangi malzeme tipleri için
+
+162
+00:09:44,340 --> 00:09:45,340
+bunu verdiği?
+
+163
+00:09:45,340 --> 00:09:47,460
+İlkincisi,
+
+164
+00:09:47,460 --> 00:09:48,460
+çünkü
+
+165
+00:09:48,460 --> 00:09:50,460
+bunların sonucunda yaldı probability of failure'ı
+
+166
+00:09:50,460 --> 00:09:51,460
+veriyor.
+
+167
+00:09:51,460 --> 00:09:53,460
+Bir terimpülden de bakalım.
+
+168
+00:09:53,460 --> 00:09:55,460
+Yani sen bakıyorum hocam.
+
+169
+00:09:55,460 --> 00:09:57,460
+Şu anda bakıyorum bir anda.
+
+170
+00:09:57,460 --> 00:09:59,500
+Yani şu an ben şey için
+
+171
+00:09:59,500 --> 00:10:01,500
+metodolojisini daha çok odaklandım.
+
+172
+00:10:01,500 --> 00:10:03,500
+Yani hangi komple yani
+
+173
+00:10:03,500 --> 00:10:05,500
+şöyle bir şey üstünden bak yani.
+
+174
+00:10:05,500 --> 00:10:07,500
+Şöyle bir şey üstünden bak yani.
+
+175
+00:10:07,500 --> 00:10:09,500
+Değil mi ki?
+
+176
+00:10:09,500 --> 00:10:11,500
+Yani hiç devremi karıştırmadan
+
+177
+00:10:11,500 --> 00:10:12,909
+şimdi.
+
+178
+00:10:12,909 --> 00:10:13,909
+Deprem bulduğu vakit
+
+179
+00:10:13,909 --> 00:10:15,909
+bunların kırıldanlıkları tamam mı?
+
+180
+00:10:15,909 --> 00:10:16,909
+Kırıldanlıkları.
+
+181
+00:10:16,909 --> 00:10:17,909
+Uğren of
+
+182
+00:10:17,909 --> 00:10:21,289
+probability of failure
+
+183
+00:10:21,289 --> 00:10:25,909
+probability of no failure.
+
+184
+00:10:25,909 --> 00:10:32,509
+Buna göre.
+
+185
+00:10:32,509 --> 00:10:34,509
+Hocam aslında
+
+186
+00:10:34,509 --> 00:10:35,509
+zaten bir eksper
+
+187
+00:10:35,509 --> 00:10:37,509
+deprem durumunda da gittiği
+
+188
+00:10:37,509 --> 00:10:39,509
+zaman sigorta anlamında eksper.
+
+189
+00:10:39,509 --> 00:10:41,509
+Yani o da gidip burası
+
+190
+00:10:41,509 --> 00:10:43,509
+light veya moderate
+
+191
+00:10:43,509 --> 00:10:45,509
+demiyor aslında. Hani o bizim
+
+192
+00:10:45,509 --> 00:10:47,539
+şey yani
+
+193
+00:10:47,539 --> 00:10:49,539
+yine eksperlerde gidiyor diyor ki
+
+194
+00:10:49,539 --> 00:10:51,539
+bu kadar paraya
+
+195
+00:10:51,539 --> 00:10:53,539
+maal olur. Bunu tamir etmek.
+
+196
+00:10:53,539 --> 00:10:55,539
+Yani o bir
+
+197
+00:10:55,539 --> 00:10:57,539
+light falan mevzusu biraz inşaat
+
+198
+00:10:57,539 --> 00:10:59,539
+mühendisliğinin tanımlaması
+
+199
+00:10:59,539 --> 00:11:01,539
+gibi oluyor.
+
+200
+00:11:01,539 --> 00:11:03,539
+Yapısal bir tanımlama oluyor aslında.
+
+201
+00:11:03,539 --> 00:11:07,059
+Ama bunu sen varsın diyorsun değil mi şu anda?
+
+202
+00:11:07,059 --> 00:11:09,440
+Hangisini hocam?
+
+203
+00:11:09,440 --> 00:11:11,860
+Biraz önce söyledim.
+
+204
+00:11:11,860 --> 00:11:14,690
+Yani böyle olmalı diye düşünüyoruz.
+
+205
+00:11:14,690 --> 00:11:16,690
+Yok eksperler böyle yapıyor hocam.
+
+206
+00:11:16,690 --> 00:11:18,690
+Direkt para belirtiyorlar.
+
+207
+00:11:18,690 --> 00:11:21,039
+Ama yani böyle bir yani
+
+208
+00:11:21,039 --> 00:11:23,039
+bunun mesela bir eksperle mi konuştun?
+
+209
+00:11:23,039 --> 00:11:25,389
+Bu şeyde hocam
+
+210
+00:11:25,389 --> 00:11:27,389
+nedir adı
+
+211
+00:11:27,389 --> 00:11:29,389
+duskla beraber yaptığımız
+
+212
+00:11:29,389 --> 00:11:31,389
+işte bu hasar verisi
+
+213
+00:11:31,389 --> 00:11:33,389
+falan konuları vardı ya.
+
+214
+00:11:33,389 --> 00:11:35,389
+O zamanlar bunu konuşmuştuk
+
+215
+00:11:35,389 --> 00:11:37,389
+oradaki şeylerle.
+
+216
+00:11:37,389 --> 00:11:39,389
+Yani onlar herhangi bir
+
+217
+00:11:39,389 --> 00:11:41,389
+Demich state ile ilgilen
+
+218
+00:11:41,389 --> 00:11:43,389
+ilgisiz bir şekilde
+
+219
+00:11:43,389 --> 00:11:45,389
+direkt para olarak bir
+
+220
+00:11:45,389 --> 00:11:47,389
+hesap yaptıklarını akdamışlar.
+
+221
+00:11:47,389 --> 00:11:49,389
+Orada onun altında bir şey var.
+
+222
+00:11:49,389 --> 00:11:51,389
+Yani belki o bilmiyor ama
+
+223
+00:11:51,389 --> 00:11:53,389
+onun altında o Demich state ile ilgili bir şey var.
+
+224
+00:11:53,389 --> 00:11:55,389
+Yani
+
+225
+00:11:55,389 --> 00:11:57,389
+o bir defa bir defa daha sıkın
+
+226
+00:11:57,389 --> 00:11:59,389
+eksperleri
+
+227
+00:11:59,389 --> 00:12:01,389
+bir bina hasarı üstünde parayı
+
+228
+00:12:01,389 --> 00:12:03,389
+çıkarıyorlar. Tabi evet.
+
+229
+00:12:03,389 --> 00:12:05,389
+Bina hasarı üstünde ve onun altında
+
+230
+00:12:05,389 --> 00:12:07,389
+yani onların
+
+231
+00:12:07,389 --> 00:12:09,389
+onlar mesela bir şey dolduruyorlar.
+
+232
+00:12:09,389 --> 00:12:11,389
+Anket dolduruyor.
+
+233
+00:12:11,389 --> 00:12:14,509
+Bu anket sonucunda
+
+234
+00:12:14,509 --> 00:12:16,509
+bir tuşa basıyor. Cert diye
+
+235
+00:12:16,509 --> 00:12:18,509
+bunun diyor işte 30.000 lir
+
+236
+00:12:18,509 --> 00:12:20,509
+ödemeli diyor mesela.
+
+237
+00:12:20,509 --> 00:12:22,509
+Toplam sigorta bedeli falan var.
+
+238
+00:12:22,509 --> 00:12:24,509
+Orada şeyleri yazıyorlar o zaman
+
+239
+00:12:24,509 --> 00:12:26,509
+Demich'i falan.
+
+240
+00:12:26,509 --> 00:12:28,509
+İşte ya arkadaşlar bir varsayım yapmıyor.
+
+241
+00:12:28,509 --> 00:12:30,509
+Yani bunun
+
+242
+00:12:30,509 --> 00:12:33,179
+Anket'teyiz.
+
+243
+00:12:33,179 --> 00:12:35,179
+Yani orada birtakım şeyler var.
+
+244
+00:12:35,179 --> 00:12:37,179
+Yani onun için
+
+245
+00:12:37,179 --> 00:12:40,240
+deprem hasarı
+
+246
+00:12:40,240 --> 00:12:42,240
+gaz gözüne bir defa yapısı alıyor.
+
+247
+00:12:42,240 --> 00:12:44,240
+Yani ne bir kontakt var ne bir şey.
+
+248
+00:12:44,240 --> 00:12:46,240
+Hiçbir şey yok yani. Orada adam gidiyor.
+
+249
+00:12:46,240 --> 00:12:48,240
+Zaten duvar hasarına bakıyor.
+
+250
+00:12:48,240 --> 00:12:50,820
+İşte birinci kattaki
+
+251
+00:12:50,820 --> 00:12:53,710
+daha çok şeye bakıyor.
+
+252
+00:12:53,710 --> 00:12:59,169
+Yoksa hasara bakıyor.
+
+253
+00:12:59,169 --> 00:13:02,159
+Yani onlar çıktı
+
+254
+00:13:02,159 --> 00:13:04,159
+bu afet kapsamındaki
+
+255
+00:13:04,159 --> 00:13:06,159
+büyük depremlerde.
+
+256
+00:13:06,159 --> 00:13:08,259
+Yani gidiyor
+
+257
+00:13:08,259 --> 00:13:10,259
+şeyin adamı ne diyorsa
+
+258
+00:13:10,259 --> 00:13:12,259
+çevri ve şehricilik bakanlığının
+
+259
+00:13:12,259 --> 00:13:14,259
+adamları buraya like demektir.
+
+260
+00:13:14,259 --> 00:13:16,259
+Like demektir kardeşim.
+
+261
+00:13:16,259 --> 00:13:18,259
+Şu kadar para ödüldü. Geçiyor gidiyor yani.
+
+262
+00:13:18,259 --> 00:13:20,259
+Bakamaz zaten. Kaç bin tane.
+
+263
+00:13:20,259 --> 00:13:22,259
+Bir daha kaç bin tane kont
+
+264
+00:13:22,259 --> 00:13:25,730
+var yani.
+
+265
+00:13:25,730 --> 00:13:28,019
+Bakamaz yani.
+
+266
+00:13:28,019 --> 00:13:30,019
+O yüzden
+
+267
+00:13:30,019 --> 00:13:32,019
+şimdi biz bir
+
+268
+00:13:32,019 --> 00:13:35,389
+şu listi tam bir anlayalım.
+
+269
+00:13:35,389 --> 00:13:37,389
+Sonra gidelim.
+
+270
+00:13:37,389 --> 00:13:42,340
+Bu konuyla alakalı
+
+271
+00:13:42,340 --> 00:13:44,340
+şu Ahmet Ünlü müdür neydi
+
+272
+00:13:44,340 --> 00:13:46,340
+üstüne. Hatta ben aslında şöyle bir şey söyleyeyim miyiz?
+
+273
+00:13:46,340 --> 00:13:48,340
+Eminim bu vardı.
+
+274
+00:13:48,340 --> 00:13:50,620
+Eminim vardı.
+
+275
+00:13:50,620 --> 00:13:52,620
+Bir tabi çeteşe yaz yani.
+
+276
+00:13:52,620 --> 00:13:56,129
+Nasıl eksperler
+
+277
+00:13:56,129 --> 00:14:00,080
+şey yapıyor.
+
+278
+00:14:00,080 --> 00:14:04,509
+Yangına sarıyor.
+
+279
+00:14:04,509 --> 00:14:06,509
+Aynen.
+
+280
+00:14:06,509 --> 00:14:09,820
+Yani temel parameteleri nedir?
+
+281
+00:14:09,820 --> 00:14:11,820
+Hatta bunu işte bu
+
+282
+00:14:11,820 --> 00:14:13,820
+şu şey kan meslek yani
+
+283
+00:14:13,820 --> 00:14:15,820
+gerçekten o çok siz de belki yapıyor
+
+284
+00:14:15,820 --> 00:14:17,820
+buldu.
+
+285
+00:14:17,820 --> 00:14:28,779
+Kontrol ediyor.
+
+286
+00:14:28,779 --> 00:14:30,779
+O projeyi alakalı.
+
+287
+00:14:30,779 --> 00:14:34,610
+Yani eminim siz de yapıyorsunuzdur büyük ihtimal.
+
+288
+00:14:34,610 --> 00:14:37,179
+Birbirlerinde kontrol edip
+
+289
+00:14:37,179 --> 00:14:39,179
+direktire bitiriyor.
+
+290
+00:14:39,179 --> 00:14:43,840
+Anlıyor musun?
+
+291
+00:14:43,840 --> 00:14:45,840
+Evet bence bunları
+
+292
+00:14:45,840 --> 00:14:47,840
+bunların üstünden daha bilinçli bir şey yapabiliriz.
+
+293
+00:14:47,840 --> 00:14:49,840
+Ama şu anda benim ilk etaptaki
+
+294
+00:14:49,840 --> 00:14:51,840
+şeyi ilk etaptaki düşünce
+
+295
+00:14:51,840 --> 00:14:53,940
+bana kavuşsak.
+
+296
+00:14:53,940 --> 00:14:56,129
+Şimdi birine bakalım.
+
+297
+00:14:56,129 --> 00:14:58,129
+Sonra şu Merve ile daha sonra
+
+298
+00:14:58,129 --> 00:15:00,129
+bir araya geliriz yani.
+
+299
+00:15:00,129 --> 00:15:02,129
+Bu
+
+300
+00:15:02,129 --> 00:15:05,409
+o o o bak
+
+301
+00:15:05,409 --> 00:15:07,659
+kendilerine şöyle çok emin bir şey söyledi.
+
+302
+00:15:07,659 --> 00:15:09,659
+Dedik ki
+
+303
+00:15:09,659 --> 00:15:11,820
+bana melis hırız kaldıları versin.
+
+304
+00:15:11,820 --> 00:15:14,049
+Bana okeydi.
+
+305
+00:15:14,049 --> 00:15:16,299
+Bunu isterse
+
+306
+00:15:16,299 --> 00:15:20,480
+şuraya bakma.
+
+307
+00:15:20,480 --> 00:15:22,769
+Veya da yangın sonrası
+
+308
+00:15:22,769 --> 00:15:24,769
+o ekipmanın maruz kaldığı
+
+309
+00:15:24,769 --> 00:15:27,570
+ısıya bağlılarız.
+
+310
+00:15:27,570 --> 00:15:33,919
+Hitflex.
+
+311
+00:15:33,919 --> 00:15:37,779
+Yani buradan demek gibi
+
+312
+00:15:37,779 --> 00:15:40,480
+bir şey araştırması yapmış o.
+
+313
+00:15:40,480 --> 00:15:43,019
+Hani onu anlıyoruz.
+
+314
+00:15:43,019 --> 00:15:45,019
+Yani ısıyı veya hitflex
+
+315
+00:15:45,019 --> 00:15:47,019
+kendi sistemi içerisinde
+
+316
+00:15:47,019 --> 00:15:54,139
+belsiz bir kabul edecektir.
+
+317
+00:15:54,139 --> 00:15:56,139
+Ki bence yangın sonrası veya hitflex
+
+318
+00:15:56,139 --> 00:15:58,139
+bunlar da birbirine bağlı ya.
+
+319
+00:15:58,139 --> 00:16:00,240
+Yani bunun
+
+320
+00:16:00,240 --> 00:16:02,240
+yani burada da ben diyorum bak
+
+321
+00:16:02,240 --> 00:16:04,240
+bir
+
+322
+00:16:04,240 --> 00:16:06,240
+şeyi araştırmasını yap.
+
+323
+00:16:06,240 --> 00:16:08,240
+Yani
+
+324
+00:16:08,240 --> 00:16:10,240
+büyük şehirlerde
+
+325
+00:16:10,240 --> 00:16:12,240
+belediye teşkilatı
+
+326
+00:16:12,240 --> 00:16:14,240
+tfayet teşkilatlarının eminim
+
+327
+00:16:14,240 --> 00:16:17,620
+raporları var.
+
+328
+00:16:17,620 --> 00:16:19,620
+İşte 5-6 tane yangın olduğu
+
+329
+00:16:19,620 --> 00:16:21,620
+5-6 tane yangından
+
+330
+00:16:21,620 --> 00:16:23,620
+3-6 tanesini şu kadar saatte
+
+331
+00:16:23,620 --> 00:16:25,620
+200 tanesini bu kadar saatte bilmem de
+
+332
+00:16:25,620 --> 00:16:27,620
+vardır yani.
+
+333
+00:16:27,620 --> 00:16:30,480
+Anlatabilir miyim?
+
+334
+00:16:30,480 --> 00:16:33,059
+Burada mesela yangın sürelerinin
+
+335
+00:16:33,059 --> 00:16:35,059
+söndürülmez sürelerinin
+
+336
+00:16:35,059 --> 00:16:39,360
+reincini bulabilirsiniz.
+
+337
+00:16:39,360 --> 00:16:41,360
+Evet hocam yani dediğim gibi ben şu an
+
+338
+00:16:41,360 --> 00:16:43,360
+niste neler yapabiliriz neler
+
+339
+00:16:43,360 --> 00:16:45,360
+alabiliriz konusuna
+
+340
+00:16:45,360 --> 00:16:47,360
+odaklandım evet.
+
+341
+00:16:47,360 --> 00:16:49,360
+Ama bir kısımda odaklanabilirim yani
+
+342
+00:16:49,360 --> 00:16:51,360
+Merve'nin dediği mutfağından onlar o formülere
+
+343
+00:16:51,360 --> 00:16:53,360
+göre işte yangın ne kadarı
+
+344
+00:16:53,360 --> 00:16:55,360
+sayıyor, uçellik ya da işte kompanat
+
+345
+00:16:55,360 --> 00:16:57,360
+bundan ne kadar etkileniyor.
+
+346
+00:16:57,360 --> 00:16:59,360
+Akabine de görüşün olasılığı nedir?
+
+347
+00:16:59,360 --> 00:17:01,360
+Yani şu an kadar buldukların bunlar benim liste.
+
+348
+00:17:03,620 --> 00:17:05,619
+Oradan da zaten bu böyle bir
+
+349
+00:17:05,619 --> 00:17:07,619
+grafik şey çıkıyor, eğri çıkıyor.
+
+350
+00:17:07,619 --> 00:17:09,619
+Tamam o dediklerimize de
+
+351
+00:17:09,619 --> 00:17:11,619
+bakacağım ben.
+
+352
+00:17:11,619 --> 00:17:13,619
+Onlar.
+
+353
+00:17:13,619 --> 00:17:15,619
+Ya hocam.
+
+354
+00:17:15,619 --> 00:17:17,619
+Başka malzemeler için
+
+355
+00:17:17,619 --> 00:17:19,619
+şeylere bakacağım.
+
+356
+00:17:19,619 --> 00:17:21,619
+Yangın mühendislerinin raporlarına
+
+357
+00:17:21,619 --> 00:17:23,619
+bakacağım dedi bir yaklaştık.
+
+358
+00:17:23,619 --> 00:17:25,619
+Yangın söndürülmez süreleri.
+
+359
+00:17:25,619 --> 00:17:27,650
+Hı hı.
+
+360
+00:17:27,650 --> 00:17:29,650
+Tamam. Bunları bir şey yapalım.
+
+361
+00:17:29,650 --> 00:17:31,650
+Sonra
+
+362
+00:17:31,650 --> 00:17:33,650
+bir
+
+363
+00:17:33,650 --> 00:17:35,650
+Şunar Bey ile bir arayayım.
+
+364
+00:17:35,650 --> 00:17:37,650
+Oldu mu? Belki dediğim gibi bak
+
+365
+00:17:37,650 --> 00:17:39,650
+Demek state yok yani bu
+
+366
+00:17:39,650 --> 00:17:41,650
+bizim anladığımız yani biz
+
+367
+00:17:41,650 --> 00:17:43,650
+her şey deprem mühendisi gözüyle
+
+368
+00:17:43,650 --> 00:17:45,650
+görüyoruz ama belki yangın mühendisi için
+
+369
+00:17:45,650 --> 00:17:47,940
+state yok değil mi?
+
+370
+00:17:47,940 --> 00:17:49,940
+Ya ben hani orada makallede böyle bir örnek
+
+371
+00:17:49,940 --> 00:17:51,940
+vardı. Oradan hani
+
+372
+00:17:51,940 --> 00:17:53,940
+bunu uyarladım aslında bu kendi örneğimi
+
+373
+00:17:53,940 --> 00:17:55,940
+öyle söyleyeyim.
+
+374
+00:17:55,940 --> 00:17:57,940
+Evet ama yani.
+
+375
+00:17:57,940 --> 00:17:59,940
+Öyle bir şey yok yani.
+
+376
+00:17:59,940 --> 00:18:03,380
+Belki onları
+
+377
+00:18:03,380 --> 00:18:05,380
+yani.
+
+378
+00:18:05,380 --> 00:18:07,380
+Bir de şöyle bir şey var.
+
+379
+00:18:07,380 --> 00:18:09,380
+Yani mesela hep ben böyle düşünüyorum
+
+380
+00:18:09,380 --> 00:18:11,380
+genelde.
+
+381
+00:18:11,380 --> 00:18:13,380
+Bu adam probability of failure'i vermiş.
+
+382
+00:18:13,380 --> 00:18:17,069
+Tamam mı?
+
+383
+00:18:17,069 --> 00:18:19,069
+Like'dan uçuyor.
+
+384
+00:18:19,069 --> 00:18:32,589
+Veya modürit demiş. Niye vermiyor ki?
+
+385
+00:18:32,589 --> 00:18:34,589
+Bir şey yaptı.
+
+386
+00:18:34,589 --> 00:18:38,579
+Yoruldu yazmadı yani.
+
+387
+00:18:38,579 --> 00:18:40,579
+Bu kadar kapsam mı?
+
+388
+00:18:40,579 --> 00:18:42,579
+Şey hani biz de
+
+389
+00:18:42,579 --> 00:18:44,579
+işte diriftlerle vesaire tanımlanıyor
+
+390
+00:18:44,579 --> 00:18:46,579
+o şey seviyeler.
+
+391
+00:18:46,579 --> 00:18:48,579
+Belki orada hiç yoktur.
+
+392
+00:18:48,579 --> 00:18:50,579
+Öyle bir tanım şey yoktur.
+
+393
+00:18:50,579 --> 00:18:52,579
+Öyle bir şey yok.
+
+394
+00:18:52,579 --> 00:18:54,579
+Belki orada diyor ki probability of failure
+
+395
+00:18:54,579 --> 00:18:56,579
+yüzde otuz beş tamam mı?
+
+396
+00:18:56,579 --> 00:18:58,579
+Bu sistemin failure
+
+397
+00:18:58,579 --> 00:19:00,829
+yüzde otuz beş tamam mı?
+
+398
+00:19:00,829 --> 00:19:02,829
+Failetleme ihtimalle yüzde altmış beş
+
+399
+00:19:02,829 --> 00:19:05,660
+oluyor.
+
+400
+00:19:05,660 --> 00:19:07,660
+Sigorta polise ona bakalım.
+
+401
+00:19:07,660 --> 00:19:09,660
+Onu da not ettiysem.
+
+402
+00:19:09,660 --> 00:19:11,660
+Yani iyi etmediysen şey.
+
+403
+00:19:11,660 --> 00:19:13,660
+Sonra gidip bunu bir şeyle de konuşayım.
+
+404
+00:19:13,660 --> 00:19:16,500
+Yani yangın eksperleri de konuşayım.
+
+405
+00:19:16,500 --> 00:19:18,750
+Ama bak bunu da tekrar söyleyeyim.
+
+406
+00:19:18,750 --> 00:19:21,359
+Eminim
+
+407
+00:19:21,359 --> 00:19:23,359
+chatten, medten yani
+
+408
+00:19:23,359 --> 00:19:25,359
+bunlar açık kaynak çünkü yani
+
+409
+00:19:25,359 --> 00:19:27,359
+polise bilgileri acayip
+
+410
+00:19:27,359 --> 00:19:29,460
+polise bilgilerinden ziyade
+
+411
+00:19:29,460 --> 00:19:31,460
+yangınla ilgili kesilmesi gereken
+
+412
+00:19:31,460 --> 00:19:33,460
+polisçelerde
+
+413
+00:19:33,460 --> 00:19:35,460
+temel kurallar bu açık kaynaktır.
+
+414
+00:19:35,460 --> 00:19:40,880
+Anlatabilir mi?
+
+415
+00:19:40,880 --> 00:19:42,880
+Yani adam kapıdan sıkamaz.
+
+416
+00:19:42,880 --> 00:19:45,460
+Yani bir takım şeyleri mutlaka
+
+417
+00:19:45,460 --> 00:19:47,460
+bunlara pardon.
+
+418
+00:19:47,460 --> 00:19:50,700
+Onlar o anlaşmayı özeldir.
+
+419
+00:19:50,700 --> 00:19:52,700
+Ama bazı kuralları da
+
+420
+00:19:52,700 --> 00:19:54,700
+hani kafadan
+
+421
+00:19:54,700 --> 00:19:56,700
+çıkamaz.
+
+422
+00:19:56,700 --> 00:19:58,700
+Orada ödemelere ne istinaydan
+
+423
+00:19:58,700 --> 00:20:00,700
+yapması gerektiği mutlaka bir
+
+424
+00:20:00,700 --> 00:20:04,660
+kurala şey olmuştur.
+
+425
+00:20:04,660 --> 00:20:06,880
+Bağlanmıştır.
+
+426
+00:20:06,880 --> 00:20:08,880
+Tamam hocam. Yani o aşamada evet
+
+427
+00:20:08,880 --> 00:20:10,880
+dediğim gibi.
+
+428
+00:20:10,880 --> 00:20:12,880
+Şu an için geldiği nokta burası.
+
+429
+00:20:12,880 --> 00:20:14,880
+Onları da bakacağım.
+
+430
+00:20:14,880 --> 00:20:17,359
+Bak bakalım.
+
+431
+00:20:17,359 --> 00:20:19,359
+Peki oldu. Teşekkürler sağol.
+
+432
+00:20:19,359 --> 00:20:21,359
+Bunlara bak.
+
+433
+00:20:21,359 --> 00:20:23,839
+Ondan sonra bir konuşalım tekrar söyle.
+
+434
+00:20:23,839 --> 00:20:26,509
+Tamam, tamam.
+
+435
+00:20:26,509 --> 00:20:29,250
+Önümüzdeki hafta
+
+436
+00:20:29,250 --> 00:20:31,789
+bunları deyip sizin bence salı gününe yapamazsın sen.
+
+437
+00:20:31,789 --> 00:20:33,980
+Yapabilir misin?
+
+438
+00:20:33,980 --> 00:20:36,109
+Yapamazsın.
+
+439
+00:20:36,109 --> 00:20:38,109
+Araş yapadık bilirim hocam.
+
+440
+00:20:38,109 --> 00:20:40,109
+En azından şu şeylere bakarım da.
+
+441
+00:20:40,109 --> 00:20:42,109
+Bana bu EY ile manyak bir kız var.
+
+442
+00:20:42,109 --> 00:20:44,109
+Tabii biraz onunla şeyleri...
+
+443
+00:20:44,109 --> 00:20:46,109
+Yani EY'de acayip bir kız var.
+
+444
+00:20:46,109 --> 00:20:48,109
+Hani iki saat üç saat konsantre olduğunda
+
+445
+00:20:48,109 --> 00:20:50,109
+çılgın sonuçlara çok rahat
+
+446
+00:20:50,109 --> 00:20:52,109
+elde edebiliyorsun.
+
+447
+00:20:52,109 --> 00:20:54,109
+Evet şeylere bakabilirim.
+
+448
+00:20:54,109 --> 00:20:56,109
+Bu şeyleri filan...
+
+449
+00:20:56,109 --> 00:20:58,109
+Yani şeyleri filan da
+
+450
+00:20:58,109 --> 00:21:00,240
+bakabilirsin.
+
+451
+00:21:00,240 --> 00:21:02,240
+Bu şeylere de bakabilirsin.
+
+452
+00:21:02,240 --> 00:21:04,369
+Yani eminim.
+
+453
+00:21:04,369 --> 00:21:06,369
+Bir sene söylediğin farklı ejintlerle
+
+454
+00:21:06,369 --> 00:21:08,369
+birkaç tane terski başkalarına
+
+455
+00:21:08,369 --> 00:21:10,369
+bir şey yapıp bölüştürüp
+
+456
+00:21:10,369 --> 00:21:12,369
+oradan da işte mesela
+
+457
+00:21:12,369 --> 00:21:14,369
+işte...
+
+458
+00:21:14,369 --> 00:21:16,369
+Yangın mühendisliğinde
+
+459
+00:21:16,369 --> 00:21:18,369
+farklı demirci teyitler vardır.
+
+460
+00:21:18,369 --> 00:21:20,369
+Ladjarjurdu.
+
+461
+00:21:20,369 --> 00:21:23,099
+Hepsini nistin
+
+462
+00:21:23,099 --> 00:21:25,099
+dokuvanını ver.
+
+463
+00:21:25,099 --> 00:21:27,460
+Tarasını sana hepsini anlatsın.
+
+464
+00:21:27,460 --> 00:21:29,460
+Hepsini yapıyoruz.
+
+465
+00:21:29,460 --> 00:21:31,460
+Salıda yapış şeyler çıkarılır geliyor.
+
+466
+00:21:31,460 --> 00:21:33,549
+Ama dediğim gibi ben bugün aslında şey olaklamıştım.
+
+467
+00:21:33,549 --> 00:21:35,549
+Yani işte arkasındaki matematik nasıl
+
+468
+00:21:35,549 --> 00:21:37,549
+ve nasıl oluşturabiliriz biz
+
+469
+00:21:37,549 --> 00:21:39,549
+bu şeyleri noktasında.
+
+470
+00:21:39,549 --> 00:21:41,549
+Böyle onu da anlattım zaten.
+
+471
+00:21:41,549 --> 00:21:43,549
+Size ayak saları
+
+472
+00:21:43,549 --> 00:21:45,549
+yavaşlı şeyleri
+
+473
+00:21:45,549 --> 00:21:47,549
+üstüne koyu koyu ilanacağım.
+
+474
+00:21:47,549 --> 00:21:49,549
+Yani şöyle bir şey yapmayalım o zaman.
+
+475
+00:21:49,549 --> 00:21:51,549
+Bir tane çelik tank için bulmuş olduğun
+
+476
+00:21:51,549 --> 00:21:53,549
+o dökümanın üstünden
+
+477
+00:21:53,549 --> 00:21:55,549
+bütün sistemi kurmayalım. Çünkü o şey yapabilir.
+
+478
+00:21:55,549 --> 00:21:57,549
+Bizi sıkıntıya düşürebilir.
+
+479
+00:21:57,549 --> 00:21:59,549
+Anlatabildim mi?
+
+480
+00:21:59,549 --> 00:22:01,549
+Zaten sonuçta da orada da sen
+
+481
+00:22:01,549 --> 00:22:03,549
+depremde light damage varsa
+
+482
+00:22:03,549 --> 00:22:05,549
+yangın olursa probability of failure
+
+483
+00:22:05,549 --> 00:22:07,549
+de olur.
+
+484
+00:22:09,549 --> 00:22:11,549
+Evet o çünkü de demek ki burada zaten onun
+
+485
+00:22:11,549 --> 00:22:13,549
+ötesine gidip geçemiyorsun.
+
+486
+00:22:13,549 --> 00:22:15,549
+Bir de hani benim kurduğum modelde şöyle bir şey var.
+
+487
+00:22:15,549 --> 00:22:17,549
+Eğer deprema bağlı
+
+488
+00:22:17,549 --> 00:22:19,549
+dört tane demiz state varsa
+
+489
+00:22:19,549 --> 00:22:21,549
+benim deprema bağlı frazitümde
+
+490
+00:22:21,549 --> 00:22:23,549
+ona göre aslında şey yapıyorum
+
+491
+00:22:23,549 --> 00:22:25,549
+üretiyorum ben yangına bağlı
+
+492
+00:22:25,549 --> 00:22:27,549
+yangına bağlı
+
+493
+00:22:27,549 --> 00:22:29,549
+şeyi hasar görebilirliydiğini
+
+494
+00:22:29,549 --> 00:22:31,549
+ama zaten şöyle bir şey
+
+495
+00:22:31,549 --> 00:22:33,549
+ama eğer iki tane varsa bir iki tane
+
+496
+00:22:33,549 --> 00:22:36,349
+şey yapacak burada.
+
+497
+00:22:36,349 --> 00:22:38,349
+Bir tane demiz state varsa bir tane
+
+498
+00:22:38,349 --> 00:22:40,349
+demiz state varsa benim de kurduğum modelde
+
+499
+00:22:40,349 --> 00:22:42,349
+ama olamadığım şey için içine devre
+
+500
+00:22:42,349 --> 00:22:44,349
+giriyor. İşte yangın poilçilerinde
+
+501
+00:22:44,349 --> 00:22:46,349
+işte hasar durumları nasıl
+
+502
+00:22:46,349 --> 00:22:48,349
+vesaire bunları öğrenirsek dediğiniz gibi
+
+503
+00:22:48,349 --> 00:22:50,349
+ona göre belki orada bir
+
+504
+00:22:50,349 --> 00:22:52,349
+düzenleme yapabiliriz yani belki
+
+505
+00:22:52,349 --> 00:22:54,349
+dört tane demiz state çıkmakta burada
+
+506
+00:22:54,349 --> 00:22:56,349
+daha farklı şeyler modelleri
+
+507
+00:22:56,349 --> 00:22:58,900
+yapacağız.
+
+508
+00:22:58,900 --> 00:23:00,900
+Şimdi biz o zaman sistemi bir bütün olarak
+
+509
+00:23:00,900 --> 00:23:02,900
+görmek lazım. Şimdi bizim burada
+
+510
+00:23:02,900 --> 00:23:04,900
+her bir sabit
+
+511
+00:23:04,900 --> 00:23:06,900
+traite için konuşuruz.
+
+512
+00:23:06,900 --> 00:23:08,900
+Her bir sabit tökü farklı bir te için
+
+513
+00:23:08,900 --> 00:23:10,900
+şeyimiz var.
+
+514
+00:23:10,900 --> 00:23:12,900
+Hasar görebilirlik modellerimiz var.
+
+515
+00:23:12,900 --> 00:23:14,900
+Titreşim etkisi altında.
+
+516
+00:23:14,900 --> 00:23:18,240
+Bunu da çok çalıştık biz.
+
+517
+00:23:18,240 --> 00:23:20,269
+Orada
+
+518
+00:23:20,269 --> 00:23:23,710
+ben
+
+519
+00:23:23,710 --> 00:23:27,180
+depre
+
+520
+00:23:27,180 --> 00:23:29,180
+artı yangın olursa bu hasar
+
+521
+00:23:29,180 --> 00:23:32,369
+görebilirlikler nasıl değişir
+
+522
+00:23:32,369 --> 00:23:35,519
+şekilde dikkate almam lazım.
+
+523
+00:23:35,519 --> 00:23:37,519
+Yani anlatabiliyor musun sistemi
+
+524
+00:23:37,519 --> 00:23:39,519
+onun üstünden benim
+
+525
+00:23:39,519 --> 00:23:44,880
+götürmem lazım.
+
+526
+00:23:44,880 --> 00:23:46,880
+Evet zaten benim de günün sonunda
+
+527
+00:23:46,880 --> 00:23:48,880
+ulaşmaya çalıştığım yer o yani ben
+
+528
+00:23:48,880 --> 00:23:50,880
+bu size şey gösterdim.
+
+529
+00:23:50,880 --> 00:23:52,880
+Orada hocam mantık aslında
+
+530
+00:23:52,880 --> 00:23:54,880
+probability of failure veriyorum ya
+
+531
+00:23:54,880 --> 00:23:56,880
+benim depremde değilim
+
+532
+00:23:56,880 --> 00:23:58,880
+slight yani given pj için
+
+533
+00:23:58,880 --> 00:24:00,880
+işte %40 olasılıklı
+
+534
+00:24:00,880 --> 00:24:03,039
+slight oluyor.
+
+535
+00:24:03,039 --> 00:24:05,039
+Benim şu an kurduğum model diyor ki
+
+536
+00:24:05,039 --> 00:24:07,039
+bir kısmı göçüyor yangınla birlikte
+
+537
+00:24:07,039 --> 00:24:09,039
+diyelim %40'ın 12'si
+
+538
+00:24:09,039 --> 00:24:11,039
+göçmeye gidiyor artık.
+
+539
+00:24:11,039 --> 00:24:13,099
+Model itse %
+
+540
+00:24:13,099 --> 00:24:15,099
+diyelim otuz modret çıktı.
+
+541
+00:24:15,099 --> 00:24:17,099
+Otuzun
+
+542
+00:24:17,099 --> 00:24:19,099
+sekizde artık göçüyor.
+
+543
+00:24:19,099 --> 00:24:21,809
+Göçmeye gidiyor.
+
+544
+00:24:21,809 --> 00:24:25,470
+O göçme
+
+545
+00:24:25,470 --> 00:24:27,730
+yani diğer demonstratörlerden
+
+546
+00:24:27,730 --> 00:24:29,730
+aldığım bir kısmı
+
+547
+00:24:29,730 --> 00:24:31,730
+göçüyor dedim ya.
+
+548
+00:24:31,730 --> 00:24:33,730
+Göçmeye gidiyoruz biz onu o şekilde
+
+549
+00:24:33,730 --> 00:24:36,180
+aslında öğretmiş oluyor.
+
+550
+00:24:36,180 --> 00:24:38,180
+Onu ona da bakacağım yani şu an
+
+551
+00:24:38,180 --> 00:24:40,180
+elimdeki makalelerden ve
+
+552
+00:24:40,180 --> 00:24:42,180
+şey yaptığım çıkardığım şey
+
+553
+00:24:42,180 --> 00:24:44,180
+göçme olasılıklarına bağlı
+
+554
+00:24:44,180 --> 00:24:46,180
+şey
+
+555
+00:24:46,180 --> 00:24:48,180
+modeller çıkarmışlar.
+
+556
+00:24:48,180 --> 00:24:50,180
+Ama şu da olabilir.
+
+557
+00:24:50,180 --> 00:24:52,180
+Mesela depremden slight demi çalıyor.
+
+558
+00:24:52,180 --> 00:24:54,180
+Tamam göçme olasılığı var ama
+
+559
+00:24:54,180 --> 00:24:56,180
+belki
+
+560
+00:24:56,180 --> 00:24:58,180
+yangınla birlikte
+
+561
+00:24:58,180 --> 00:25:00,180
+extensive oldu. Arabi demi
+
+562
+00:25:00,180 --> 00:25:03,299
+çalıldı. Bu soruya karşılık vermiyor
+
+563
+00:25:03,299 --> 00:25:06,829
+şu an.
+
+564
+00:25:06,829 --> 00:25:08,829
+Onun için de önce şu şeye bakmak lazım.
+
+565
+00:25:08,829 --> 00:25:10,900
+Bu yani
+
+566
+00:25:10,900 --> 00:25:12,900
+tekrarlamayalım artık birbirimizi.
+
+567
+00:25:12,900 --> 00:25:14,900
+Bir defa
+
+568
+00:25:14,900 --> 00:25:17,059
+yangın hasarında
+
+569
+00:25:17,059 --> 00:25:19,059
+demis state farklı demis state'ler var mı
+
+570
+00:25:19,059 --> 00:25:21,700
+yoksa ondan yok mu
+
+571
+00:25:21,700 --> 00:25:23,700
+ondan sonra bunu polise kapsamında
+
+572
+00:25:23,700 --> 00:25:25,700
+sigortajlar nasıl değerlendiriyor
+
+573
+00:25:25,700 --> 00:25:27,700
+bütün bunların cevabının
+
+574
+00:25:27,700 --> 00:25:29,700
+üstünden giderek yapalım.
+
+575
+00:25:29,700 --> 00:25:31,700
+Yani bu bilgileri elde etmeden
+
+576
+00:25:31,700 --> 00:25:33,700
+diğer tarafı
+
+577
+00:25:33,700 --> 00:25:35,700
+tam resmini çekemeyiz.
+
+578
+00:25:35,700 --> 00:25:37,700
+Yani diyönteli tam belirleyemeyiz.
+
+579
+00:25:37,700 --> 00:25:40,079
+Evet evet hocam.
+
+580
+00:25:40,079 --> 00:25:43,809
+Tamam ben onları bakacağım.
+
+581
+00:25:43,809 --> 00:25:45,809
+Onu göre netleştiririz.
+
+582
+00:25:45,809 --> 00:25:47,809
+Peki ondan sonra da
+
+583
+00:25:47,809 --> 00:25:49,809
+diğer arkadaşla bir görüşme gerçekleştiririz.
+
+584
+00:25:49,809 --> 00:25:52,029
+Tamam mı?
+
+585
+00:25:52,029 --> 00:25:54,029
+Hadi iyi yıllar herkese kolay gelsin.
+
+586
+00:25:54,029 --> 00:25:56,029
+Kolay gelsin hocam.
+
+587
+00:25:56,029 --> 00:25:58,029
+Görüşmek üzere.
+
+588
+00:25:58,029 --> 00:31:03,299
+Benim mesai bitti.
+
+589
+00:31:03,299 --> 00:31:13,900
+Evet.
+
+590
+00:31:13,900 --> 00:31:17,339
+Takılmaya.
+
+591
+00:31:17,339 --> 00:31:19,339
+Takılmaya diyorum.
+
